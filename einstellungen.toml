@@ -1,0 +1,264 @@
+# Einstellungen des Markt-Bots.
+# Zeilen mit # sind Kommentare. Nach einer Änderung einfach den nächsten Lauf abwarten.
+
+[zeitplan]
+zeitzone = "Europe/Berlin"
+mail_uhrzeit = "07:30"        # um diese Uhrzeit geht die Mail raus
+frueheste_erstellung = "06:00" # vorher wird nichts erstellt (wichtig für die Cloud)
+
+[ki]
+# Vorsortierung: liest ALLE Meldungen und wirft Unwichtiges raus (viele Texte, deshalb das günstige Modell).
+modell_vorsortierung = "claude-haiku-5-5"
+# Tagesbericht: schreibt die Einordnung.
+#   "claude-haiku-5-5"  -> ca. 1-2 Cent pro Bericht (Standard, gut)
+#   "claude-sonnet-5-5" -> ca. 30 Cent pro Bericht
+#   "claude-opus-5-5"   -> ca. 60 Cent pro Bericht (am gründlichsten)
+modell_bericht = "claude-haiku-5-5"
+denktiefe_bericht = "medium"   # low | medium | high
+# Tägliches Dazulernen: schreibt das Lagebild (Gedächtnis) fort. Haiku ca. 1 Cent/Tag, Opus ca. 15-20 Cent/Tag.
+modell_lernen = "claude-haiku-5-5"
+denktiefe_lernen = "medium"
+# Einmalige Startanalyse (30 Tage Überblick): gründlichstes Modell.
+modell_startanalyse = "claude-opus-5-5"
+denktiefe_startanalyse = "high"
+max_meldungen_start = 300       # so viele der wichtigsten Meldungen des Monats bekommt die Startanalyse
+meldungen_pro_paket = 60        # wie viele Meldungen pro Vorsortier-Aufruf
+min_relevanz = 3                # 1-5: Meldungen darunter fliegen raus
+max_meldungen_bericht = 80      # so viele der wichtigsten Meldungen bekommt der Bericht
+
+[news]
+max_alter_stunden = 30          # nur Meldungen der letzten 30 Stunden
+pro_feed = 25                   # höchstens so viele Einträge je Quelle
+ticker_news = true              # Yahoo-Schlagzeilen zu jeder Aktie der Watchlist
+
+[sec]
+# Die US-Börsenaufsicht verlangt eine Kennung im Abruf. Optional eigene Adresse in .env: SEC_KONTAKT=...
+meldungen_tage = 3              # neue Pflichtmitteilungen (8-K, 10-Q, 10-K ...) der letzten 3 Tage
+guru_neu_tage = 14              # Depotmeldung gilt so lange als "neu"
+
+# ---------- Schwellen für Risiken und Chancen (aus criteria.md) ----------
+[schwellen]
+cashflow_zu_gewinn_min = 0.8    # darunter: Gewinn nicht durch Cash gedeckt
+debt_to_equity_max = 150        # darüber: hohe Verschuldung (Yahoo gibt Prozent an)
+debt_to_equity_solide = 100     # darunter: solide Bilanz (für "überverkauft mit solider Bilanz")
+rsi_ueberkauft = 70
+rsi_ueberverkauft = 30
+rsi_btc_warnung = 75
+volumen_spike = 2.0             # Volumen mindestens 2x des 50-Tage-Schnitts
+ruecksetzer_pct = 25            # mindestens 25 % unter dem 52-Wochen-Hoch
+nahe_hoch_pct = 2               # höchstens 2 % unter dem 52-Wochen-Hoch
+angst_gier_hoch = 80
+angst_gier_tief = 20
+btc_absturz_7t_pct = -10        # BTC 7 Tage schlechter als -10 %
+vix_hoch = 25
+vix_sprung_pct = 15             # VIX steigt an einem Tag um mehr als 15 %
+
+# ---------- Märkte (Yahoo-Kürzel) ----------
+[maerkte]
+"S&P 500" = "^GSPC"
+"Nasdaq" = "^IXIC"
+"DAX" = "^GDAXI"
+"Euro Stoxx 50" = "^STOXX50E"
+"Nikkei 225" = "^N225"
+"Hang Seng" = "^HSI"
+"Gold" = "GC=F"
+"Silber" = "SI=F"
+"Öl (Brent)" = "BZ=F"
+"Kupfer" = "HG=F"
+"US-Dollar-Index" = "DX-Y.NYB"
+"EUR/USD" = "EURUSD=X"
+"US 10J-Rendite" = "^TNX"
+"VIX (Angstbarometer)" = "^VIX"
+
+[krypto]
+coingecko_ids = ["bitcoin", "ethereum", "solana", "ripple", "binancecoin"]
+
+# ---------- Große Investoren ("Gurus"): Depotmeldungen bei der SEC ----------
+[[gurus]]
+name = "Warren Buffett (Berkshire Hathaway)"
+cik = 1067983
+[[gurus]]
+name = "Ray Dalio (Bridgewater)"
+cik = 1350694
+[[gurus]]
+name = "Stanley Druckenmiller (Duquesne)"
+cik = 1536411
+[[gurus]]
+name = "David Tepper (Appaloosa)"
+cik = 1656456
+[[gurus]]
+name = "Bill Ackman (Pershing Square)"
+cik = 1336528
+[[gurus]]
+name = "Cathie Wood (ARK Invest)"
+cik = 1697748
+
+# ---------- Nachrichtenquellen (RSS) ----------
+# gruppe: maerkte | krypto | politik | notenbank | unternehmen | gurus
+[[feeds]]
+name = "Tagesschau Wirtschaft"
+url = "https://www.tagesschau.de/wirtschaft/index~rss2.xml"
+gruppe = "maerkte"
+[[feeds]]
+name = "Handelsblatt Finanzen"
+url = "https://www.handelsblatt.com/contentexport/feed/finanzen"
+gruppe = "maerkte"
+[[feeds]]
+name = "FAZ Finanzen"
+url = "https://www.faz.net/rss/aktuell/finanzen/"
+gruppe = "maerkte"
+[[feeds]]
+name = "Spiegel Wirtschaft"
+url = "https://www.spiegel.de/wirtschaft/index.rss"
+gruppe = "maerkte"
+[[feeds]]
+name = "CNBC Top News"
+url = "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+gruppe = "maerkte"
+[[feeds]]
+name = "CNBC Märkte"
+url = "https://www.cnbc.com/id/10000664/device/rss/rss.html"
+gruppe = "maerkte"
+[[feeds]]
+name = "Wall Street Journal Märkte"
+url = "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"
+gruppe = "maerkte"
+[[feeds]]
+name = "Financial Times Märkte"
+url = "https://www.ft.com/markets?format=rss"
+gruppe = "maerkte"
+[[feeds]]
+name = "MarketWatch"
+url = "https://feeds.marketwatch.com/marketwatch/topstories/"
+gruppe = "maerkte"
+[[feeds]]
+name = "BBC Business"
+url = "https://feeds.bbci.co.uk/news/business/rss.xml"
+gruppe = "maerkte"
+[[feeds]]
+name = "Guardian Business"
+url = "https://www.theguardian.com/uk/business/rss"
+gruppe = "maerkte"
+[[feeds]]
+name = "New York Times Business"
+url = "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+gruppe = "maerkte"
+[[feeds]]
+name = "Investing.com"
+url = "https://www.investing.com/rss/news.rss"
+gruppe = "maerkte"
+[[feeds]]
+name = "Seeking Alpha Kurzmeldungen"
+url = "https://seekingalpha.com/market_currents.xml"
+gruppe = "unternehmen"
+[[feeds]]
+name = "Cointelegraph"
+url = "https://cointelegraph.com/rss"
+gruppe = "krypto"
+[[feeds]]
+name = "Bitcoin Magazine"
+url = "https://bitcoinmagazine.com/feed"
+gruppe = "krypto"
+[[feeds]]
+name = "The Block"
+url = "https://www.theblock.co/rss.xml"
+gruppe = "krypto"
+[[feeds]]
+name = "Decrypt"
+url = "https://decrypt.co/feed"
+gruppe = "krypto"
+[[feeds]]
+name = "Donald Trump (Truth Social, Archiv trumpstruth.org)"
+url = "https://trumpstruth.org/feed"
+gruppe = "politik"
+[[feeds]]
+name = "Weißes Haus"
+url = "https://www.whitehouse.gov/news/feed/"
+gruppe = "politik"
+[[feeds]]
+name = "US-Börsenaufsicht SEC"
+url = "https://www.sec.gov/news/pressreleases.rss"
+gruppe = "politik"
+[[feeds]]
+name = "Fed Pressemitteilungen"
+url = "https://www.federalreserve.gov/feeds/press_all.xml"
+gruppe = "notenbank"
+[[feeds]]
+name = "Fed Reden"
+url = "https://www.federalreserve.gov/feeds/speeches.xml"
+gruppe = "notenbank"
+[[feeds]]
+name = "EZB Presse"
+url = "https://www.ecb.europa.eu/rss/press.html"
+gruppe = "notenbank"
+[[feeds]]
+name = "Bundesbank"
+url = "https://www.bundesbank.de/service/rss/de/633286/feed.rss"
+gruppe = "notenbank"
+[[feeds]]
+name = "Notenbank-Reden weltweit (BIZ)"
+url = "https://www.bis.org/doclist/cbspeeches.rss"
+gruppe = "notenbank"
+
+# ---------- Google-News-Suchen (kostenlos, fängt Aussagen von Politikern und Gurus ein) ----------
+# sprache: "en" oder "de"
+[[google_news]]
+name = "Trump und Krypto"
+suche = "Trump (Bitcoin OR crypto)"
+sprache = "en"
+gruppe = "politik"
+[[google_news]]
+name = "Trump: Zölle und Wirtschaft"
+suche = "Trump (tariffs OR economy OR Fed)"
+sprache = "en"
+gruppe = "politik"
+[[google_news]]
+name = "Fed-Chef und Zinsen"
+suche = "Federal Reserve chair interest rates"
+sprache = "en"
+gruppe = "notenbank"
+[[google_news]]
+name = "EZB und Lagarde"
+suche = "EZB Lagarde Zinsen"
+sprache = "de"
+gruppe = "notenbank"
+[[google_news]]
+name = "Krypto-Regulierung"
+suche = "crypto regulation SEC Congress"
+sprache = "en"
+gruppe = "politik"
+[[google_news]]
+name = "Bitcoin-ETF Zuflüsse"
+suche = "Bitcoin ETF flows"
+sprache = "en"
+gruppe = "krypto"
+[[google_news]]
+name = "Michael Saylor / Strategy"
+suche = "Michael Saylor Bitcoin"
+sprache = "en"
+gruppe = "gurus"
+[[google_news]]
+name = "Warren Buffett"
+suche = "Warren Buffett Berkshire"
+sprache = "en"
+gruppe = "gurus"
+[[google_news]]
+name = "Elon Musk Märkte"
+suche = "Elon Musk (Tesla OR Bitcoin OR Dogecoin) stock"
+sprache = "en"
+gruppe = "gurus"
+[[google_news]]
+name = "Große Investoren warnen"
+suche = "(Dalio OR Druckenmiller OR Dimon OR Burry OR \"Cathie Wood\") market warning"
+sprache = "en"
+gruppe = "gurus"
+[[google_news]]
+name = "Börse Deutschland"
+suche = "DAX Börse"
+sprache = "de"
+gruppe = "maerkte"
+[[google_news]]
+name = "Quartalszahlen"
+suche = "earnings results beat miss guidance"
+sprache = "en"
+gruppe = "unternehmen"

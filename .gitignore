@@ -1,0 +1,12 @@
+# Zugangsdaten: NIEMALS hochladen
+.env
+.env.txt
+*.env
+
+# Lokale Dateien
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+.claude/
+alt/

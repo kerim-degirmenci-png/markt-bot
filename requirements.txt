@@ -1,0 +1,6 @@
+anthropic>=2.0
+yfinance>=1.0
+feedparser
+requests
+pydantic>=2
+tzdata

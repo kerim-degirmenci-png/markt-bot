@@ -1,0 +1,32 @@
+# Ein Yahoo-Finance-Ticker pro Zeile. Zeilen mit # werden ignoriert.
+# Deutsche Aktien enden auf .DE (z. B. SAP.DE), Schweiz auf .SW (z. B. NESN.SW)
+# --- USA Tech & Wachstum
+AAPL
+MSFT
+NVDA
+GOOGL
+AMZN
+META
+TSLA
+# --- USA Finanzen, Gesundheit, Energie
+BRK-B
+JPM
+V
+LLY
+XOM
+# --- Europa
+SAP.DE
+ASML
+NESN.SW
+NVO
+MC.PA
+# --- Asien & Naher Osten
+TSM
+0700.HK
+005930.KS
+7203.T
+2222.SR
+# --- Bitcoin-nahe Aktien
+COIN
+MSTR
+# Bitcoin selbst läuft separat über CoinGecko (siehe CRYPTO im Skript)
