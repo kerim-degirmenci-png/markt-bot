@@ -1,4 +1,10 @@
 {
   "letzte_mail": "2026-12-12",
-  "gesendet_um": "2026-12-12T16:33"
+  "gesendet_um": "2026-12-12T16:33",
+  "letzter_fehler": {
+    "zeit": "2026-12-13T07:54+01:00",
+    "fehler": [
+      "Mail nicht eingerichtet: SMTP_HOST, SMTP_USER, SMTP_PASSWORT und MAIL_EMPFAENGER fehlen."
+    ]
+  }
 }
