@@ -1,236 +1,116 @@
 {
- "grosswetterlage": "Mitte Dezember 2026 befinden sich die Aktienmärkte in einer Korrektur: Der S&P 500 liegt 9,6 % und der Nasdaq 14,5 % unter dem 52-Wochen-Hoch, der VIX steht bei 23. Auslöser ist vor allem die US-Notenbank Fed, die am 09.12. die Zinsen um 0,25 Punkte erhöhte und für 2027 zwei weitere Schritte andeutet, weil die US-Inflation mit 3,7 % hoch bleibt. Am 13.12. warnte Fed-Vertreter Waller, dass weitere Erhöhungen nötig sein könnten. Seit Ende November kommen Zweifel an der Finanzierung des KI-Booms hinzu, verstärkt durch gestoppte Rechenzentren, eine Finanzierungspause bei Nscale und Warnungen von Nvidia. In Europa liegt die Inflation ebenfalls bei 3,7 %, die EZB dürfte am 17.12. auf 2,75 % erhöhen, und der DAX fiel im Monat um 5,4 %. Die 10-jährige US-Rendite steht bei 4,88 %, der Dollar-Index nahe dem Jahreshoch bei 105,5. Bitcoin erlebt den längsten Abschwung seiner Geschichte: von rund 81.000 $ Mitte November auf zeitweise etwa 40.000 $ Anfang Dezember und aktuell um 47.000 $ bei extremer Angst (Angst-Index 7). Gold und Silber boten keinen Schutz. Brent liegt bei rund 83 $ und ist im Jahr etwa 37 % teurer, nachdem der Ölpreis am Freitag um 7,9 % fiel; der Iran weitete Angriffe auf Golf-Exporte aus. Trump greift die Fed täglich an, hat aber an Einfluss verloren; der Senat sicherte heute die Finanzierung bis März 2027 und verhindert damit einen Regierungsstillstand.",
+ "grosswetterlage": "Mitte Dezember 2026 verbleiben die Weltmärkte in einer Korrekturphase, wobei der S&P 500 rund 9,6 % und der Nasdaq 14,5 % unter ihren Hochs notieren. Die US-Notenbank Fed bleibt der größte Belastungsfaktor, da Vertreter Waller am 13.12. weitere Zinserhöhungen für 2027 signalisierte, während Trump die Fed als „Marktkiller“ bezeichnete. Die Sorge vor einer KI-Schuldenkrise verschärft sich durch Nvidias Offenlegung von 118 Mrd. $ an Finanzgarantien und Warnungen vor zirkulärer Finanzierung. In der Geopolitik droht neue Eskalation, nachdem der Iran am 13.12. Angriffe auf drei Öltanker in der Straße von Hormus meldete. Bitcoin stagniert bei etwa 47.000 $ unter extremer Angst, obwohl erstmals seit sechs Wochen wieder nennenswerte ETF-Wochenzuflüsse verzeichnet wurden. Der US-Haushalt ist durch Trumps Unterschrift bis März 2027 gesichert, was ein kurzfristiges Risiko vom Markt nimmt. In Europa belastet die erwartete EZB-Zinserhöhung am 17.12. den DAX, der monatlich bereits 5,4 % verlor. Auffällig ist eine starke Umschichtung von Wachstums- in Value-Aktien, die Experten an die Dotcom-Blase erinnert.",
  "themen": [
   {
-   "name": "Fed erhöht Zinsen – weitere Schritte 2027 angekündigt",
+   "name": "Fed-Zinspfad 2027",
    "seit": "2026-11-18",
    "status": "wächst",
-   "zusammenfassung": "Fed-Protokoll vom 18.11. deutete höhere Zinsen an; am 09.12. Erhöhung um 0,25 Punkte, einstimmig, mit Ausblick auf zwei weitere Erhöhungen 2027. Am 11.12. sagte Goolsbee, die Inflation werde schlimmer. Am 13.12. warnte Waller, weitere Erhöhungen könnten nötig sein.",
-   "bedeutung": "Steigende Zinsen belasten Tech-Aktien, Bitcoin und hoch bewertete Wachstumswerte am stärksten; Indizes fielen in der Fed-Woche um rund 3 %.",
-   "beobachten": "Kippt, wenn Fed-Mitglieder von Pausen sprechen oder Inflationsdaten deutlich fallen; verschärft sich bei Gerede über 0,5-Punkte-Schritte.",
+   "zusammenfassung": "Nach der Erhöhung am 09.12. warnte Fed-Vertreter Waller am 13.12. vor weiteren Schritten; der Markt preist für 2027 nun zusätzliche Erhöhungen ein.",
+   "bedeutung": "Höhere Zinsen verteuern die KI-Finanzierung und drücken die Bewertung von Tech-Aktien sowie Bitcoin.",
+   "beobachten": "US-Inflationsdaten und Reden von Fed-Gouverneuren; Senkung der Anleiherenditen trotz Erhöhung.",
    "betrifft": [
     "Bitcoin",
-    "MSTR",
-    "COIN",
     "NVDA",
     "MSFT",
-    "GOOGL",
-    "AMZN",
-    "META",
-    "TSLA",
+    "MSTR",
     "JPM"
    ],
    "letzte_aenderung": "2026-12-13"
   },
   {
-   "name": "Hartnäckige Inflation USA und Europa",
-   "seit": "2026-11-23",
-   "status": "stabil",
-   "zusammenfassung": "US-Inflation November 3,7 %, Preise im Monat −0,1 % dank billigerem Benzin, Kernrate laut einer Quelle 2,9 %. Eurozone ebenfalls 3,7 % (Kernrate 2,4 %).",
-   "bedeutung": "Solange die Inflation deutlich über dem Ziel liegt, bleiben Notenbanken auf Erhöhungskurs. Fallender Ölpreis könnte die Inflation entlasten.",
-   "beobachten": "Nächste Inflationszahlen: deutlicher Rückgang der Kernrate wäre Entlastung; neue Zölle im Januar könnten Preise wieder treiben.",
-   "betrifft": [
-    "Bitcoin",
-    "JPM",
-    "V",
-    "NESN.SW",
-    "MC.PA"
-   ],
-   "letzte_aenderung": "2026-12-11"
-  },
-  {
-   "name": "Trump gegen die Fed",
-   "seit": "2026-12-06",
-   "status": "wächst",
-   "zusammenfassung": "Trump forderte eine „riesige“ Zinssenkung, Mitarbeiterin Natalie Harp schrieb Fed-Gouverneuren direkt E-Mails. Nach der Erhöhung nannte er die Fed-Politik „wahnsinnig“ und sagte, die Fed töte den Markt. Gegen Gouverneurin Lisa Cook, die er entlassen will, läuft eine Anhörung.",
-   "bedeutung": "Bisher ohne Wirkung: Warsh geht eigenen Weg, die Fed erhöhte einstimmig. Ein Angriff auf die Unabhängigkeit der Fed könnte aber Anleihen und Dollar verunsichern.",
-   "beobachten": "Ausgang der Cook-Anhörung, Versuche, Gouverneure abzusetzen, Reaktion der Anleiherenditen.",
-   "betrifft": [
-    "Bitcoin",
-    "JPM",
-    "AAPL",
-    "MSFT"
-   ],
-   "letzte_aenderung": "2026-12-12"
-  },
-  {
-   "name": "Zweifel an KI-Finanzierung / KI-Blase",
+   "name": "KI-Finanzierung und Schuldenrisiken",
    "seit": "2026-11-20",
    "status": "wächst",
-   "zusammenfassung": "Nasdaq rutschte am 20.11. ins Jahresminus. Am 10./11.12. lösten ein gestopptes US-Rechenzentrumsprojekt, Nscales Finanzierungspause und Nvidias Warnung zu Neoclouds einen weltweiten Ausverkauf aus. Gegenargumente: Morgan Stanley erwartet 2027 rund 1,6 Billionen $ Hyperscaler-Investitionen, Broadcom meldete am 13.12. ein Umsatzplus von 97 %.",
-   "bedeutung": "Wichtigster Treiber für Tech-Aktien, Chipwerte und indirekt Bitcoin. Hohe Investitionen drücken bereits den Free Cashflow von Alphabet, Amazon und Microsoft.",
-   "beobachten": "Oracle-Zahlen (14.12.) und Micron-Zahlen; weitere gestoppte Projekte oder Kreditprobleme bei Neoclouds wären Eskalation, bestätigte Investitionspläne Entspannung.",
+   "zusammenfassung": "Nvidia meldet 118 Mrd. $ Garantien für Kundenprojekte (u. a. OpenAI). Senator Schiff warnt vor einer KI-Schuldenkrise nach Vorbild 2008.",
+   "bedeutung": "Sollten KI-Projekte unrentabel werden, drohen Kreditausfälle, die Chiphersteller und Banken gleichermaßen treffen.",
+   "beobachten": "Quartalszahlen von Oracle und Micron (14.12.); Berichte über zirkuläre Finanzierungen.",
    "betrifft": [
     "NVDA",
-    "TSM",
-    "ASML",
-    "005930.KS",
     "MSFT",
     "GOOGL",
     "AMZN",
-    "META",
-    "SAP.DE"
+    "JPM"
    ],
    "letzte_aenderung": "2026-12-13"
   },
   {
-   "name": "Nvidia-Krise: Huang, Buchhaltung, China-Exporte",
-   "seit": "2026-11-21",
-   "status": "wächst",
-   "zusammenfassung": "Nvidia fiel bis zu 48 %; am 23.11. Rückkehr von CEO Jensen Huang, Aktie +30 % an einem Tag. Danach Fragen zur Buchhaltung, Megaspeed-Skandal um Chip-Lieferungen nach China und Entschuldigungen vor dem Kongress. Am 12.12. meldete Nvidia eine Investition von 10 Mrd. $ in Anthropic. Berichte nennen eine mögliche Kündigung eines Oracle-Chipvertrags durch Tencent.",
-   "bedeutung": "Nvidia ist das Herz des KI-Handels; seine Kursbewegung zieht TSMC, Samsung, ASML und den Nasdaq mit.",
-   "beobachten": "Bestätigung der historischen Zahlen durch den Prüfer, Ausgang der Kongress-Untersuchung, Umsetzung des neuen Modells.",
-   "betrifft": [
-    "NVDA",
-    "TSM",
-    "005930.KS",
-    "ASML"
-   ],
-   "letzte_aenderung": "2026-12-12"
-  },
-  {
-   "name": "Bitcoin-Crash: Quanten-Angst, ETF-Abflüsse, Fed",
-   "seit": "2026-11-14",
-   "status": "wächst",
-   "zusammenfassung": "Von rund 81.000 $ auf unter 60.000 $ (20.11.), am 03.12. −12 % nach Verschlüsselungs-Warnungen, zeitweise ~40.000 $. Erholung auf rund 48.600 $ nach ETF-Zuflüssen, danach Rückfall unter 47.000 $. Bitcoin-ETFs verloren im November rekordhohe 5,5–6,2 Mrd. $; diese Woche 571 Mio. $ Zuflüsse, am Freitag aber 197 Mio. $ Abflüsse. Scaramucci hält bis 30.000 $ für möglich.",
-   "bedeutung": "Bitcoin hat sich vom Hoch mehr als halbiert; Stimmung auf Rekordtief (Angst-Index 7).",
-   "beobachten": "ETF-Flüsse, neue Quanten-Meldungen, Halten oder Bruch der Zone um 40.000 $.",
-   "betrifft": [
-    "Bitcoin",
-    "MSTR",
-    "COIN"
-   ],
-   "letzte_aenderung": "2026-12-13"
-  },
-  {
-   "name": "Bitcoin-Treasury-Firmen unter Druck",
-   "seit": "2026-11-16",
-   "status": "wächst",
-   "zusammenfassung": "Strategy (MSTR) verlor nach MSCI-Ausschluss am 03.12. 16 % an einem Tag, im Monat rund 50 %; Buchverlust etwa 24–27 Mrd. $, 12 % Zahlungen auf STRC-Vorzugsaktien. Strategy kaufte am 12.12. nach zehn Wochen Pause wieder Bitcoin. Trump Media überwies insgesamt 450 BTC in acht Tagen an Binance.",
-   "bedeutung": "Zwangsverkäufe solcher Firmen könnten Bitcoin zusätzlich drücken; ihre Aktien fallen deutlich stärker als Bitcoin.",
-   "beobachten": "Verkauft Trump Media oder Strategy Bitcoin? Weitere Margin Calls oder Zahlungsprobleme?",
-   "betrifft": [
-    "MSTR",
-    "Bitcoin",
-    "COIN"
-   ],
-   "letzte_aenderung": "2026-12-13"
-  },
-  {
-   "name": "Iran-Krieg und Ölpreis",
+   "name": "Eskalation im Iran-Krieg",
    "seit": "2026-12-11",
    "status": "wächst",
-   "zusammenfassung": "Der Krieg läuft schon länger, Brent ist im Jahr etwa +37 %. Am 11.12. fiel Öl um bis zu 6–8 % auf ein Vier-Monats-Tief nach Friedenshoffnungen. Am 12.12. weitete Iran die Angriffe auf Golf-Exporte aus; die USA behaupten, Chinas Ölexporte seien abgeschnitten. Die Energiekrise verschärft sich laut Berichten.",
-   "bedeutung": "Ölpreis treibt Inflation und damit Zinsen; Energiewerte reagieren stark in beide Richtungen.",
-   "beobachten": "Friedensgespräche vs. neue Angriffe auf Tanker; Brent über 90 $ wäre Eskalationssignal, unter 80 $ Entspannung.",
+   "zusammenfassung": "Iran meldete am 13.12. Angriffe auf drei Öltanker in der Straße von Hormus trotz US-Schutz. Brent-Öl bleibt volatil bei ca. 83 $.",
+   "bedeutung": "Blockaden der Handelswege treiben Ölpreise und Inflation, was die Notenbanken zu weiteren Zinserhöhungen zwingt.",
+   "beobachten": "Unabhängige Bestätigung der Tankerangriffe; Brent-Kurs über 90 $.",
    "betrifft": [
     "XOM",
     "2222.SR",
-    "TSLA",
-    "7203.T"
-   ],
-   "letzte_aenderung": "2026-12-13"
-  },
-  {
-   "name": "Trump-Zölle und Handelskrieg",
-   "seit": "2026-11-24",
-   "status": "wächst",
-   "zusammenfassung": "Am 25.11. neue Zölle gegen 14 Partner (u. a. China, EU, Brasilien); Drohung mit bis zu 300 % für Firmen ohne US-Fabriken (06.12.); neue Zölle ab Januar 2027 geplant. Trump soll beim G20 in Florida ein Abkommen mit Vietnam unterzeichnen und Xi treffen; ein US-Mexiko-Abkommen gilt als unwahrscheinlich. Die Zollpause mit China endet im Januar.",
-   "bedeutung": "Belastet Exporteure (Europa, Asien), treibt Inflation und erschwert der Fed Senkungen.",
-   "beobachten": "Ergebnis Trump–Xi beim G20 in Mar-a-Lago, Verschiebung der Januar-Zölle, Kongress-Initiativen der Demokraten.",
-   "betrifft": [
-    "AAPL",
-    "TSLA",
-    "MC.PA",
-    "7203.T",
-    "0700.HK",
-    "SAP.DE",
-    "NESN.SW"
-   ],
-   "letzte_aenderung": "2026-12-13"
-  },
-  {
-   "name": "EZB: Zinserhöhung und Führungswechsel",
-   "seit": "2026-11-15",
-   "status": "wächst",
-   "zusammenfassung": "EZB hielt im November die Zinsen, Lagarde kündigte Rücktritt zum Februar an; Nachfolger wird voraussichtlich Hernández de Cos. Für 17.12. stellen Lagarde und Nagel eine Erhöhung auf 2,75 % in Aussicht (zu ca. 91 % eingepreist). Ein Bericht sieht eine weitere Erhöhung schon im März möglich.",
-   "bedeutung": "Höhere Zinsen belasten DAX und europäische Aktien, könnten den schwachen Euro stützen.",
-   "beobachten": "Ausmaß und Signale am 17.12.; Aussagen zum März; Kurs des neuen EZB-Chefs.",
-   "betrifft": [
-    "SAP.DE",
-    "MC.PA",
-    "NESN.SW",
-    "ASML"
-   ],
-   "letzte_aenderung": "2026-12-13"
-  },
-  {
-   "name": "Tesla–SpaceX-Fusion geplatzt",
-   "seit": "2026-12-07",
-   "status": "stabil",
-   "zusammenfassung": "Gespräche über eine 3,5-Billionen-$-Fusion endeten wegen Bewertungsstreit; Tesla verlor 10–12 %. BNP Paribas Exane stufte auf Underperform ab (Ziel 268 $). Musk nennt Fusionsberichte Fake News.",
-   "bedeutung": "Tesla wird jetzt wieder an eigenen, schwachen Zahlen gemessen (flacher Umsatz, sinkender Gewinn).",
-   "beobachten": "Neue Fusionsgerüchte, Fortschritte bei Robotaxi/Optimus, Batteriezoll-Prüfung.",
-   "betrifft": [
     "TSLA"
    ],
-   "letzte_aenderung": "2026-12-12"
+   "letzte_aenderung": "2026-12-13"
   },
   {
-   "name": "Tod von Warren Buffett",
-   "seit": "2026-12-01",
+   "name": "Bitcoin-ETF-Trendwende?",
+   "seit": "2026-11-14",
    "status": "stabil",
-   "zusammenfassung": "Buffett starb am 01.12. mit 96 Jahren. Laut WSJ (12.12.) fürchtet der Berkshire-Vorstand Angriffe aktivistischer Investoren.",
-   "bedeutung": "Berkshire ist größter Aktionär u. a. von Apple (25 % des Depots); Kursreaktion bisher gering (−5,4 % vom Hoch).",
-   "beobachten": "Aktivisten-Einstieg, Änderungen an großen Beteiligungen (Apple, American Express, Coca-Cola).",
-   "betrifft": [
-    "BRK-B",
-    "AAPL",
-    "GOOGL"
-   ],
-   "letzte_aenderung": "2026-12-12"
-  },
-  {
-   "name": "Starker Dollar, schwacher Yen und Euro",
-   "seit": "2026-12-11",
-   "status": "stabil",
-   "zusammenfassung": "Dollar-Index 105,5, nahe 52-Wochen-Hoch (+7,5 % im Jahr), stieg nach der Fed weiter. Interventionen von Finanzminister Bessent verpuffen. EUR/USD 1,076 (RSI 29).",
-   "bedeutung": "Starker Dollar belastet Bitcoin und Rohstoffe; Nikkei fiel am 11.12. um 3,8 %.",
-   "beobachten": "Dollar-Index über 106 = weiterer Gegenwind; neue Interventionen.",
+   "zusammenfassung": "Erste positive ETF-Woche (571 Mio. $) nach sechs Wochen Abflüssen. Dennoch gab es am Freitag wieder Abflüsse von 197 Mio. $.",
+   "bedeutung": "Die institutionelle Nachfrage ist wackelig; Großinvestoren verkauften zuletzt Bestände im Milliardenwert.",
+   "beobachten": "Tägliche ETF-Flow-Daten; Halten der 47.000 $-Marke.",
    "betrifft": [
     "Bitcoin",
-    "7203.T",
-    "SAP.DE",
-    "MC.PA"
-   ],
-   "letzte_aenderung": "2026-12-11"
-  },
-  {
-   "name": "Politische Schwäche Trumps und Europas, US-Haushalt",
-   "seit": "2026-11-25",
-   "status": "wächst",
-   "zusammenfassung": "Republikaner verloren die Zwischenwahlen; Zustimmung zu Trumps Inflationspolitik auf Rekordtief. Der Senat verabschiedete am 12.12. ein Finanzierungsgesetz, das einen Shutdown verhindert und die Finanzierung bis März 2027 sichert. G20-Gipfel in Mar-a-Lago. In Belgien zerbrach am 12.12. die Regierung.",
-   "bedeutung": "Ein geschwächter Präsident setzt eher auf Zölle und Fed-Druck; politische Unruhe in Europa kann Euro und Anleihen belasten.",
-   "beobachten": "Deals oder Eklats beim G20; Gesetzesinitiativen gegen Zölle; weitere Regierungskrisen in der EU.",
-   "betrifft": [
-    "Bitcoin",
-    "MC.PA",
-    "SAP.DE"
+    "MSTR",
+    "COIN"
    ],
    "letzte_aenderung": "2026-12-13"
   },
   {
-   "name": "Trump-Krypto-Projekte und Krypto-Regulierung",
-   "seit": "2026-11-28",
-   "status": "stabil",
-   "zusammenfassung": "Der Trump-nahe World-Liberty-Token fiel am 28.11. über Nacht um rund 50 %. Trump Media setzt dennoch auf Bitcoin, verschiebt aber Bestände an Binance. Der CLARITY Act ist gescheitert, ein Krypto-Gesetz käme frühestens 2028; Behörden arbeiten an Regeln für 2027.",
-   "bedeutung": "Politischer Rückenwind für Krypto ist geschwächt; Probleme bei Trump-Projekten beschädigen Vertrauen.",
-   "beobachten": "Fortschritt bei Krypto-Regeln, weitere Notverkäufe bei Trump-Firmen.",
+   "name": "Trump gegen die Unabhängigkeit der Fed",
+   "seit": "2026-12-06",
+   "status": "wächst",
+   "zusammenfassung": "Trump bezeichnete die Fed am 13.12. als „absoluten Marktkiller“ und fordert drastische Zinssenkungen.",
+   "bedeutung": "Politischer Druck auf die Fed kann das Vertrauen in den Dollar und US-Staatsanleihen untergraben.",
+   "beobachten": "Anhörung von Lisa Cook; Versuche, Fed-Gouverneure per Dekret abzusetzen.",
    "betrifft": [
     "Bitcoin",
-    "COIN",
-    "MSTR",
-    "V"
+    "JPM",
+    "AAPL"
+   ],
+   "letzte_aenderung": "2026-12-13"
+  },
+  {
+   "name": "US-Haushalt und Shutdown-Gefahr",
+   "seit": "2026-11-25",
+   "status": "stabil",
+   "zusammenfassung": "Trump unterzeichnete am 12.12./13.12. ein Finanzierungsgesetz, das die Regierung bis März 2027 absichert.",
+   "bedeutung": "Ein unmittelbares Risiko für die US-Wirtschaft ist vorerst gebannt.",
+   "beobachten": "Neue Haushaltsdebatten ab Februar 2027.",
+   "betrifft": [
+    "Bitcoin",
+    "JPM"
+   ],
+   "letzte_aenderung": "2026-12-13"
+  },
+  {
+   "name": "Quanten-Angst bei Krypto",
+   "seit": "2026-12-03",
+   "status": "stabil",
+   "zusammenfassung": "Diskussion über das Einfrieren von 6,9 Mio. gefährdeten BTC; Coinbase plant Quantenschutz für 85 % der Bestände bis Februar 2027.",
+   "bedeutung": "Technologische Zweifel belasten das langfristige Vertrauen in die Sicherheit von Bitcoin.",
+   "beobachten": "Fortschritte bei Quantenschutz-Vorschlägen der Bitcoin-Entwickler.",
+   "betrifft": [
+    "Bitcoin",
+    "COIN"
+   ],
+   "letzte_aenderung": "2026-12-13"
+  },
+  {
+   "name": "Lobby-Kampf um KI-Regulierung",
+   "seit": "2026-12-12",
+   "status": "neu",
+   "zusammenfassung": "Nvidia und Microsoft lobbyieren gegen geplante US-Einschränkungen für offene KI-Modelle.",
+   "bedeutung": "Regulierungen könnten das Geschäftsmodell von Nvidia (80 % Firmennutzung offener Modelle) gefährden.",
+   "beobachten": "Gesetzesentwürfe im US-Kongress zu KI-Beschränkungen.",
+   "betrifft": [
+    "NVDA",
+    "MSFT"
    ],
    "letzte_aenderung": "2026-12-13"
   }
@@ -238,217 +118,85 @@
  "profile": [
   {
    "wert": "Bitcoin",
-   "trend": "Rund 47.000 $ (Berichte nennen 46.930 bis 48.600 $), rund 58 % unter dem Allzeithoch und −47 % im Jahr; RSI 30, überverkauft.",
-   "geschichte": "Seit Mitte November Absturz von ~81.000 $, ausgelöst durch Quanten-/Verschlüsselungsängste, Rekord-ETF-Abflüsse im November und die Fed-Zinserhöhung. Erholung auf 48.600 $ nach 571 Mio. $ ETF-Zuflüssen der Woche, am Freitag aber 197 Mio. $ Abflüsse. Trump Media schob insgesamt 450 BTC zu Binance; Strategy kaufte wieder zu. Dominanz 54,5 %, Angst-Index 7.",
-   "risiken": "Weitere Zinserhöhungen 2027, starker Dollar und mögliche Zwangsverkäufe von Treasury-Firmen (Strategy, Trump Media); Scaramucci sieht Rückfall bis 30.000 $ möglich.",
-   "chancen": "Zwei Signale: extreme Angst (7) und RSI unter 30; ETF-Zuflüsse der Woche. Dagegen: Makrolage (Zinsen, Dollar) spricht klar gegen Bitcoin, Angst kann wochenlang anhalten."
-  },
-  {
-   "wert": "AAPL",
-   "trend": "338,65 $, nur 5,5 % unter dem 52-Wochen-Hoch, im Jahr +22 %; hält sich im Ausverkauf gut.",
-   "geschichte": "Geschäftsjahr 2026: Umsatz 478,8 Mrd. $ (+15 %), Gewinn 132,2 Mrd. $, operativer Cashflow 145,1 Mrd. $. Wenig KI-Investitionen, daher kaum von KI-Finanzierungssorgen betroffen. Größte Position im Berkshire-Depot (25 %). Insider-Meldung ohne Warnsignal.",
-   "risiken": "KGV 37,7 ist hoch für 12 % Umsatzwachstum; Zölle auf China könnten treffen.",
-   "chancen": "Gilt als relativ sicherer Hafen im Tech-Sektor, Free Cashflow ~106 Mrd. $."
-  },
-  {
-   "wert": "MSFT",
-   "trend": "439,91 $, −20,7 % vom Hoch, im Monat −15,4 %, RSI 33 (nahe überverkauft).",
-   "geschichte": "Q3 2026: Umsatz 92,3 Mrd. $ (+19 %), Gewinn 36,6 Mrd. $; aber Investitionen 39,4 Mrd. $ im Quartal, Free Cashflow nur noch ~3 Mrd. $. Anleger fordern Rendite auf die KI-Ausgaben. 11 Insider-Meldungen ohne Warnsignal.",
-   "risiken": "KI-Investitionen fressen den Cashflow; wenn sich KI-Erträge verzögern, droht weitere Abwertung.",
-   "chancen": "KGV 23,9 für 19 % Wachstum und 47 % operative Marge; Qualität im Rücksetzer, aber Free Cashflow fast null spricht dagegen."
+   "trend": "Stagnation um 47.600 $ (44.464 €), ca. 59 % unter Allzeithoch bei extremem Angst-Index (7).",
+   "geschichte": "Nach wochenlangem Absturz zeigen ETFs erste Zuflüsse (571 Mio. $), doch der Verkaufsdruck durch Großinvestoren (2 Mrd. $) bleibt hoch. Michael Saylor verteidigt die Verschlüsselung gegen Quanten-Sorgen, während Strategy wieder Käufe tätigt.",
+   "risiken": "Zinswarnungen der Fed, starker Dollar und potenzielle Quanten-Unsicherheit.",
+   "chancen": "Extremer Angst-Index (7) und überverkaufter RSI (30) gelten historisch oft als Bodensignale."
   },
   {
    "wert": "NVDA",
-   "trend": "127,53 $, −46,6 % vom Hoch, im Monat −26,5 %, am 12.12. +1,6 %; extrem schwankend.",
-   "geschichte": "Q3 2026 Umsatz 115,8 Mrd. $ (+103 %), Gewinn 65,3 Mrd. $. Krise: CEO Huang abgesetzt und am 23.11. zurückgeholt, Buchhaltungsfragen, China-Export-Skandal, Kongress-Anhörungen. 10 Mrd. $ Investition in Anthropic; 10-Q warnt vor Finanzierungsproblemen bei Neocloud-Kunden. 10 Insider-Meldungen ohne Warnsignal.",
-   "risiken": "Operativer Cashflow nur 0,7-fach des Gewinns (Warnsignal); Zweifel an Bilanz und Nachfrage, falls KI-Projekte gestoppt werden.",
-   "chancen": "KGV 13,7, erwartet 7,7 – sehr günstig bei 62 % Nettomarge und niedriger Verschuldung. Dagegen: ungelöste Buchhaltungs- und Rechtsfragen."
+   "trend": "127,53 $, extrem volatil, 46,6 % unter Hoch.",
+   "geschichte": "Massive Finanzgarantien (118 Mrd. $) für Kundenprojekte schüren Sorgen vor einer Kreditblase. Steve Eisman warnt vor zirkulärer Finanzierung ohne echten wirtschaftlichen Burggraben.",
+   "risiken": "Regulierung offener KI-Modelle und Ausfallrisiken bei Großkunden wie OpenAI.",
+   "chancen": "Niedriges KGV (13,7) bei extrem hohen Margen, falls die KI-Nachfrage die Kreditrisiken überlebt."
   },
   {
-   "wert": "GOOGL",
-   "trend": "268,85 $, −33,1 % vom Hoch, im Jahr −12,8 %.",
-   "geschichte": "Q3 2026 Umsatz 127,6 Mrd. $ (+25 %), Gewinn 26,5 Mrd. $. Hohe KI-Investitionen machen den Free Cashflow negativ (−1,2 Mrd. $). Pichai setzt auf Quantencomputing. Druckenmiller verkaufte komplett, Tepper −46 %, Ackman fast ganz raus.",
-   "risiken": "Negativer Free Cashflow trotz Gewinn, Cashflow-zu-Gewinn 0,76.",
-   "chancen": "KGV 14 bei 25 % Umsatzwachstum; ohne positiven Free Cashflow aber kein volles Qualitäts-Signal."
-  },
-  {
-   "wert": "AMZN",
-   "trend": "252,39 $, −11,1 % vom Hoch, im Jahr +11,6 %, am 12.12. +1,0 %.",
-   "geschichte": "Q3 2026 Umsatz 201,9 Mrd. $ (+12 %), Gewinn 20,7 Mrd. $. AWS wuchs zuletzt um 39 %; laut AWS-Chef übersteigt die KI-Nachfrage das Angebot. Investitionen drücken den Free Cashflow auf −34,7 Mrd. $.",
-   "risiken": "Negativer Free Cashflow trotz Gewinn; KI-Investitionen könnten sich verzögert auszahlen.",
-   "chancen": "AWS-Nachfrage spricht gegen KI-Überangebots-Ängste; operativer Cashflow 1,25-fach des Gewinns."
-  },
-  {
-   "wert": "META",
-   "trend": "687,34 $, im Monat +9,3 %, +5,85 % am 11.12.; RSI 80 (überkauft).",
-   "geschichte": "Einer der wenigen starken Tech-Werte im Ausverkauf. Q3 2026 Umsatz 64,6 Mrd. $ (+26 %), aber Gewinn nur 9,9 Mrd. $ (Q1: 26,8 Mrd. $). Insider-Meldung ohne Warnsignal.",
-   "risiken": "RSI 80 macht Rücksetzer wahrscheinlicher; sinkende Quartalsgewinne trotz Umsatzwachstum.",
-   "chancen": "Cashflow-zu-Gewinn 1,77, Free Cashflow 16,8 Mrd. $, KGV 23,9 – relative Stärke im schwachen Markt."
-  },
-  {
-   "wert": "TSLA",
-   "trend": "349,17 $, −28,7 % vom Hoch, im Monat −10,7 %, im Jahr −23,9 %.",
-   "geschichte": "Fusion mit SpaceX am 07.12. geplatzt, Kurs −10 bis −12 %; BNP stufte auf Underperform ab (Ziel 268 $). Umsatz stagniert (Q3 2026: 28,0 Mrd. $), Gewinn −43 % auf 0,8 Mrd. $. Batterieimporte werden auf Zölle geprüft.",
-   "risiken": "KGV 384 ohne Wachstum; mögliche Batteriezölle.",
-   "chancen": "Free Cashflow 5,2 Mrd. $, geringe Schulden – „Qualität im Ausverkauf“. Dagegen: Rücksetzer hat klare Gründe, Bewertung bleibt extrem."
-  },
-  {
-   "wert": "BRK-B",
-   "trend": "560,72 $, nur −5,4 % vom Hoch, im Jahr +12,3 %.",
-   "geschichte": "Gründer Warren Buffett starb am 01.12. mit 96 Jahren; der Vorstand fürchtet aktivistische Investoren (WSJ, 12.12.). Q3 2026 Gewinn 22,1 Mrd. $ (Vorjahr 30,8). Letztes Depot: Delta und Lennar aufgestockt, Verisign und Capital One reduziert.",
-   "risiken": "Cashflow-zu-Gewinn 0,59; Unsicherheit über Kurs nach Buffett.",
-   "chancen": "Niedrige Verschuldung, Free Cashflow 52 Mrd. $, defensiv im Ausverkauf."
-  },
-  {
-   "wert": "JPM",
-   "trend": "302,90 $, −16,6 % vom Hoch, im Monat −11,8 %.",
-   "geschichte": "Q3 2026 Gewinn 15,3 Mrd. $ (Vorjahr 14,4). Fiel mit dem Gesamtmarkt bei Zins- und KI-Kreditsorgen; Berichte sehen acht große US-Banken im Bärenmarkt. Bei Banken ist der operative Cashflow wenig aussagekräftig.",
-   "risiken": "Kreditrisiken aus KI-Finanzierungen und Konjunkturschwäche bei steigenden Zinsen.",
-   "chancen": "KGV 12,7 bei 10 % Gewinnwachstum und 35 % Nettomarge."
-  },
-  {
-   "wert": "V",
-   "trend": "429,40 $, nur −2,3 % vom Hoch, im Jahr +24,4 %; RSI 72 (fast überkauft).",
-   "geschichte": "Geschäftsjahr 2026: Umsatz 45,9 Mrd. $ (+15 %), Gewinn 23,5 Mrd. $, operative Marge 66 %. Hält sich im Ausverkauf stark. Chainalysis erwartet, dass Stablecoin-Zahlungen bis 2033 die Transaktionszahl von Visa und Mastercard erreichen.",
-   "risiken": "KGV 35 und RSI 72; langfristige Konkurrenz durch Stablecoins.",
-   "chancen": "Nahe Hoch mit stabilen Margen; Volumen derzeit unterdurchschnittlich."
-  },
-  {
-   "wert": "LLY",
-   "trend": "1.374,86 $, −4,8 % vom Hoch, im Jahr +34,6 %.",
-   "geschichte": "Q3 2026 Umsatz 24,4 Mrd. $ (+39 %), Gewinn 6,5 Mrd. $ (Q1: 7,4 Mrd. $). Klarer Gewinner gegenüber Novo Nordisk. Keine größeren Nachrichten heute.",
-   "risiken": "KGV 44,6 und Verschuldung 123 % des Eigenkapitals; Quartalsgewinne zuletzt rückläufig.",
-   "chancen": "Umsatzwachstum 39 %, operative Marge 51 %, defensiv gegenüber KI- und Zinsthemen."
-  },
-  {
-   "wert": "XOM",
-   "trend": "152,54 $, −18,0 % vom Hoch, am 11.12. −5,3 % bei hohem Volumen; im Jahr +31,8 %.",
-   "geschichte": "Profitiert vom Iran-Krieg: Q3 2026 Umsatz 113,2 Mrd. $ (+33 %), Gewinn 15,4 Mrd. $ (etwa verdoppelt). Friedenshoffnungen drückten Öl, die Aktie fiel mit. Ausweitung der Angriffe am Golf stützt den Ölpreis.",
-   "risiken": "Frieden im Nahen Osten würde Ölpreis und Gewinne deutlich senken.",
-   "chancen": "KGV 15,7 (erwartet 12,4), kaum Schulden, Cashflow-zu-Gewinn 1,74; Eskalation würde stützen."
-  },
-  {
-   "wert": "SAP.DE",
-   "trend": "183,12 €, −15,1 % vom Hoch, im Monat −13,8 %, im Jahr −11 %.",
-   "geschichte": "Fiel am 10.12. wegen Zins- und KI-Sorgen deutlich. Zahlen solide: 13 % Umsatzwachstum, operative Marge 29 %, Free Cashflow 10 Mrd. €. Kein eigener Nachrichten-Feed verfügbar.",
-   "risiken": "Software-Bewertungen leiden unter KI-Unsicherheit und steigenden Zinsen; EZB-Erhöhung am 17.12.",
-   "chancen": "KGV 26,5 (erwartet 21,7), Cashflow-zu-Gewinn 1,23, niedrige Schulden."
-  },
-  {
-   "wert": "ASML",
-   "trend": "1.313,11 $, −33,8 % vom Hoch, im Monat −14,4 %, am 11.12. +5,3 %.",
-   "geschichte": "Litt unter dem Chip-Ausverkauf trotz starker Zahlen (Umsatzwachstum 55 %, Nettomarge 34 %). Große Investoren kauften zum 30.9. Chip-Ausrüster. Kein eigener Nachrichten-Feed verfügbar.",
-   "risiken": "Abhängig von KI-Investitionen; Zölle und Exportbeschränkungen nach China.",
-   "chancen": "Qualität im Ausverkauf mit Free Cashflow 10,4 Mrd. und wenig Schulden. Dagegen: KI-Finanzierungssorgen ungelöst."
-  },
-  {
-   "wert": "NESN.SW",
-   "trend": "87,31 CHF, nur −1,2 % vom Hoch, im Jahr +16,6 %.",
-   "geschichte": "Defensiver Wert, der im Ausverkauf stabil bleibt. Umsatz −2,5 %, Gewinn −31,5 %, aber Cashflow-zu-Gewinn 2,2. Kein eigener Nachrichten-Feed verfügbar.",
-   "risiken": "Verschuldung 213 % des Eigenkapitals und schrumpfende Gewinne bei KGV 30.",
-   "chancen": "Stabil in unruhigen Märkten; erwartetes KGV 18 deutet auf Gewinnerholung hin."
-  },
-  {
-   "wert": "NVO",
-   "trend": "40,67 $, −33,3 % vom Hoch, im Jahr −14,9 %, zuletzt erholt (RSI 70).",
-   "geschichte": "Wachstum hat sich stark abgeschwächt: Umsatz +5,6 %, Gewinn −15,8 %, während Eli Lilly um 39 % wächst. Keine Nachrichten heute.",
-   "risiken": "Marktanteilsverluste gegen Lilly; Wachstum könnte weiter schrumpfen.",
-   "chancen": "Qualität im Ausverkauf: KGV 10,3, operative Marge 51 %, Free Cashflow positiv. Dagegen: Gründe für den Absturz bestehen weiter."
-  },
-  {
-   "wert": "MC.PA",
-   "trend": "388 €, −38,7 % vom Hoch, im Jahr −36 %.",
-   "geschichte": "Umsatz schrumpft (−2,9 %), Gewinn stagniert. Neue US-Zölle gegen die EU belasten Luxusexporte. Familie Arnault hält rund 50 %. Politische Unruhe in Belgien am 12.12.",
-   "risiken": "Zölle, schwache Nachfrage und politische Unruhe in Europa.",
-   "chancen": "Cashflow-zu-Gewinn 1,71, Free Cashflow 11,5 Mrd. €, KGV 17,9. Dagegen: Umsatz schrumpft."
-  },
-  {
-   "wert": "TSM",
-   "trend": "330,97 $, −31,7 % vom Hoch, im Monat −19,7 %, am 12.12. +2,1 %.",
-   "geschichte": "Im Sog von Nvidia und KI-Finanzierungssorgen gefallen, obwohl Umsatz +51 % und Nettomarge 51 %. Monatsumsatz-Meldung am 10.12.; 30 Insider-Meldungen ohne Warnsignal.",
-   "risiken": "Abhängig von Nvidia und KI-Investitionen; Taiwan-Geopolitik.",
-   "chancen": "Qualität im Ausverkauf: KGV 21 (erwartet 14), niedrige Schulden, Cashflow-zu-Gewinn 1,24."
-  },
-  {
-   "wert": "0700.HK",
-   "trend": "347,20 HKD, −44,5 % vom Hoch, im Jahr −41,6 %; Hang Seng −20,5 % vom Hoch.",
-   "geschichte": "Keine eigenen Nachrichten; leidet mit dem chinesischen Markt unter neuen US-Zöllen gegen China. Wachstum mäßig (Umsatz +7,5 %), operative Marge 32 %.",
-   "risiken": "Handelskrieg USA–China; Cashflow-zu-Gewinn 0,95 knapp unter 1.",
-   "chancen": "KGV 12,2, Free Cashflow 60 Mrd. HKD; Verlängerung der Zollpause beim G20 könnte helfen."
-  },
-  {
-   "wert": "005930.KS",
-   "trend": "175.900 KRW, −50,6 % vom Hoch, am 11.12. −5,9 %, im Jahr aber +68 %.",
-   "geschichte": "Am 11.12. führten südkoreanische Chipwerte den Ausverkauf an (Kospi −5,4 %) wegen KI-Finanzierungsängsten. Zahlen extrem stark: Umsatz +127 %, Gewinn x5,6, operative Marge 46 %. Kein eigener Nachrichten-Feed verfügbar.",
-   "risiken": "Speicherchip-Boom hängt an KI-Investitionen; hohe Schwankung.",
-   "chancen": "Erwartetes KGV 2,3, kaum Schulden. Dagegen: so niedrige Bewertung zeigt, dass der Markt einen Gewinneinbruch erwartet."
-  },
-  {
-   "wert": "7203.T",
-   "trend": "3.365 JPY, −11,9 % vom Hoch, im Jahr +11,7 %.",
-   "geschichte": "Keine eigenen Nachrichten. Gewinn −10 %, operative Marge 7,5 %. Nikkei fiel am 11.12. um 3,8 %; schwacher Yen hilft Exporten.",
-   "risiken": "Negativer Free Cashflow (−3 Bio. JPY) trotz Gewinn; Verschuldung 113 %; US-Zölle.",
-   "chancen": "KGV 9,7 – günstig, aber ohne klares zweites Signal."
-  },
-  {
-   "wert": "2222.SR",
-   "trend": "26,88 SAR, nur −0,4 % vom Hoch, im Monat +6,3 %, RSI 72 (überkauft).",
-   "geschichte": "Profitiert vom hohen Ölpreis durch den Iran-Krieg: Umsatz +26 %, Gewinn +42,5 %. Iran greift gezielt Golf-Ölexporte an.",
-   "risiken": "Frieden senkt Ölpreis; Angriffe könnten saudische Exporte direkt treffen; RSI 72.",
-   "chancen": "Free Cashflow 343 Mrd. SAR, kaum Schulden, KGV 14,5."
+   "wert": "MSFT",
+   "trend": "439,91 $, nahe am überverkauften Bereich (RSI 33).",
+   "geschichte": "Lobbyiert aktiv für freie KI-Modelle; der extrem niedrige Free Cashflow (3 Mrd. $) bei hohen Investitionen bleibt ein Fokus der Anleger.",
+   "risiken": "Kreditklemme im KI-Sektor könnte Investitionen bremsen.",
+   "chancen": "Dominante Stellung im Software-KI-Bereich; hohe operative Margen von 47 %."
   },
   {
    "wert": "COIN",
-   "trend": "97,53 $, −63,5 % vom Hoch und im Jahr, im Monat −28,4 %, am 12.12. −3 %.",
-   "geschichte": "Leidet mit dem Krypto-Crash: Umsatz Q3 2026 1,22 Mrd. $ (−35 %), CEO rief am 04.12. „Code Red“ aus. Q3 dennoch Gewinn 0,72 Mrd. $. Die Krypto-Regulierung kommt nur langsam voran.",
-   "risiken": "Handelsumsätze schrumpfen weiter, wenn Bitcoin fällt; operative Marge praktisch null; CLARITY Act gescheitert.",
-   "chancen": "Free Cashflow 3,7 Mrd. $ positiv; würde von einer Krypto-Erholung überdurchschnittlich profitieren."
+   "trend": "97,53 $, im Monat -28,4 %.",
+   "geschichte": "Juristischer Sieg in Washington (4 Mio. $-Strafe aufgehoben); plant umfassenden Quantenschutz für Bestände bis 2027.",
+   "risiken": "Abhängigkeit vom Bitcoin-Volumen; Konkurrenz durch Stablecoins.",
+   "chancen": "Starker Free Cashflow (3,7 Mrd. $) bietet Puffer im Krypto-Winter."
+  },
+  {
+   "wert": "JPM",
+   "trend": "302,90 $, leichter Rückgang im Sog des Marktes.",
+   "geschichte": "CEO Jamie Dimon signalisiert Vorsicht und ist aus vielen Rechenzentrum-Finanzierungen ausgestiegen. Acht Großbanken technisch im Bärenmarkt.",
+   "risiken": "Systemische Risiken durch KI-Schuldenkrise.",
+   "chancen": "Defensive Aufstellung durch rechtzeitigen Rückzug aus riskanten Tech-Deals."
   },
   {
    "wert": "MSTR",
-   "trend": "60,16 $, −69,3 % vom Hoch, im Monat −50,8 %, am 12.12. −6,5 %; fällt deutlich stärker als Bitcoin.",
-   "geschichte": "Hält Bitcoin als Hauptanlage, Buchverlust ~24–27 Mrd. $; 853.000 BTC liegen rund 37 % unter dem Kaufpreis. Am 03.12. Ausschluss aus dem MSCI-Index (−16 %), dazu 12 % Zahlungen auf STRC-Vorzugsaktien. Kaufte am 12.12. wieder Bitcoin.",
-   "risiken": "Steigende Zinsen verteuern die Finanzierung; Zwangsverkäufe von Bitcoin wären Katastrophensignal; negativer Free Cashflow.",
-   "chancen": "JPMorgan sah ein „Kapitulationssignal“; stärkster Hebel auf eine Bitcoin-Erholung – nur für sehr risikobereite Anleger."
+   "trend": "60,16 $, fällt deutlich stärker als Bitcoin (-50,8 % im Monat).",
+   "geschichte": "Michael Saylor hat die Bitcoin-Käufe nach zehn Wochen Pause wieder aufgenommen. Buchverluste betragen weiterhin über 24 Mrd. $.",
+   "risiken": "Hohe Zinslast auf Vorzugsaktien und drohende Zwangsverkäufe bei weiterem BTC-Verfall.",
+   "chancen": "Extremer Hebel auf eine potenzielle Bitcoin-Erholung."
+  },
+  {
+   "wert": "META",
+   "trend": "687,34 $, RSI 80,2 (stark überkauft).",
+   "geschichte": "Relative Stärke im Tech-Sektor, wird jedoch als potenzieller Teil einer KI-Blase (Gensler) kritisch beäugt.",
+   "risiken": "Hoher RSI signalisiert kurzfristiges Korrekturpotenzial.",
+   "chancen": "Sehr starker Cashflow-zu-Gewinn (1,77)."
   }
  ],
  "termine": [
   {
    "datum": "2026-12-14",
-   "was": "Oracle Quartalszahlen – Test für KI-Finanzierung und OpenAI-Aufträge"
+   "was": "Oracle & Micron Quartalszahlen – Belastungstest für KI-Finanzierung"
   },
   {
    "datum": "2026-12-14",
-   "was": "Woche ab 14.12.: G20-Gipfel in Mar-a-Lago, Trump–Xi-Gespräche über Zollpause und Vietnam-Abkommen (genauer Tag nicht bekannt)"
-  },
-  {
-   "datum": "2026-12-14",
-   "was": "Woche ab 14.12.: nicht öffentliche Anhörung zu Fed-Gouverneurin Lisa Cook (genauer Tag nicht bekannt)"
+   "was": "G20-Gipfel Mar-a-Lago: Trump-Xi Treffen zu Zöllen erwartet"
   },
   {
    "datum": "2026-12-17",
-   "was": "EZB-Zinsentscheid, Erhöhung auf 2,75 % erwartet"
+   "was": "EZB-Zinsentscheid (Erhöhung auf 2,75 % erwartet)"
+  },
+  {
+   "datum": "2026-12-18",
+   "was": "Großer Verfallstag an den Terminbörsen (Hexensabbat)"
   },
   {
    "datum": "2027-01-01",
-   "was": "Ende der Zollpause USA–China (Monat Januar) und geplante neue US-Zölle"
-  },
-  {
-   "datum": "2027-02-01",
-   "was": "Rücktritt von EZB-Chefin Lagarde (Monat Februar), Nachfolger voraussichtlich Hernández de Cos"
+   "was": "Ende der Zollpause USA-China"
   }
  ],
  "lernnotizen": [
-  "Fed-Signale schlagen voll auf Bitcoin durch: Nach der Zinserhöhung am 09.12. fiel Bitcoin binnen zwei Tagen von ~51.000 $ auf unter 46.000 $.",
-  "Trumps Angriffe auf die Fed (Posts, E-Mails an Gouverneure) haben weder die Fed beeinflusst noch die Märkte gestützt; die Fed erhöhte einstimmig.",
-  "Bitcoin verhält sich derzeit wie eine riskante Tech-Anlage: Er fiel am 11.12. zusammen mit asiatischen Chipwerten wegen KI-Finanzierungssorgen.",
-  "Bitcoin-Aktien hebeln die Bewegung: Strategy −50,8 % im Monat gegenüber Bitcoin −20 %; Miner wie MARA fielen etwa doppelt so stark wie Strategy.",
-  "Quanten-/Verschlüsselungswarnungen lösten die heftigsten Bitcoin-Tagesverluste aus (−12 % am 03.12.).",
-  "Gold bot im Ausverkauf keinen Schutz: Es fiel nach der Fed zusammen mit Bitcoin und liegt fast 30 % unter dem Hoch.",
-  "Der Ölpreis reagiert heftig auf Iran-Nachrichten in beide Richtungen (−6 % an einem Tag auf Friedenshoffnung); Exxon fiel am selben Tag um 5,3 %.",
-  "Personal- und Skandalnachrichten bewegen Nvidia extrem: +30 % an einem Tag bei Huangs Rückkehr, danach −11 % an einem Morgen.",
-  "Extreme Angst hält seit Ende November an (Angst-Index 2 bis 9), ohne dass ein Boden sicher ist: Eine 22-%-Erholung wurde binnen Tagen wieder abgegeben.",
-  "ETF-Flüsse drehen schnell: Nach Rekordabflüssen im November gab es Wochenzuflüsse von 571 Mio. $, die Serie riss aber direkt nach der Fed-Erhöhung."
+  "Value-Aktien schlagen Wachstumsaktien in der aktuellen Zinsangst-Phase massiv, ein Muster wie im Jahr 2000.",
+  "Zirkuläre Finanzierung (Hersteller finanziert Kunden) wird vom Markt als Warnsignal für eine KI-Blase gewertet (Eisman).",
+  "Positive Bitcoin-ETF-Wochenzuflüsse verhindern keinen Kursrutsch, wenn Großinvestoren gleichzeitig Milliarden abstoßen.",
+  "Die Unabhängigkeit der Fed wird durch Trumps tägliche Angriffe (‚Marktkiller‘) zu einem politischen Risikofaktor.",
+  "Anleiherenditen können trotz Leitzinserhöhungen sinken, wenn der Markt eine spätere Rezession einpreist.",
+  "Quanten-Angst ist ein psychologischer Faktor, der Bitcoin-Erholungen bisher bei ca. 49.000 $ deckelt.",
+  "Der US-Haushaltssieg (Shutdown-Abwendung) verpuffte wirkungslos gegenüber der Zinsangst.",
+  "Ölfirmen wie Exxon reagieren extrem sensibel auf Iran-Meldungen, auch wenn diese noch unbestätigt sind."
  ],
  "stand": "2026-12-13"
 }

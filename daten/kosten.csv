@@ -100,3 +100,13 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-13;Bericht;claude-sonnet-5-5;57354;14583;0.26054
 2026-12-13;Lagebild;claude-haiku-5-5;45489;16506;0.0128
 2026-12-13;Auswirkungen;claude-sonnet-5-5;8725;1841;0.03586
+2026-12-13;Vorsortierung;frei:google/gemini-3-flash-preview;4381;2202;0.0
+2026-12-13;Vorsortierung;frei:google/gemini-3.5-flash-lite;4754;1396;0.0
+2026-12-13;Vorsortierung;frei:google/gemini-flash-lite-latest;4378;833;0.0
+2026-12-13;Vorsortierung;frei:google/gemini-flash-latest;4519;841;0.0
+2026-12-13;Vorsortierung;frei:google/gemini-flash-lite-latest;4855;1062;0.0
+2026-12-13;Vorsortierung;frei:google/gemini-3.5-flash-lite;1742;654;0.0
+2026-12-13;Vorsortierung;frei:google/gemini-3.5-flash-lite;4567;894;0.0
+2026-12-13;Bericht;abo:sonnet;57675;16607;0.0
+2026-12-13;Auswirkungen;abo:sonnet;10872;2315;0.0
+2026-12-13;Lagebild;frei:google/gemini-3-flash-preview;29167;3442;0.0
