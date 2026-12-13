@@ -1,20 +1,39 @@
 # Einstellungen des Markt-Bots.
 # Zeilen mit # sind Kommentare. Nach einer Änderung einfach den nächsten Lauf abwarten.
 
+[webseite]
+url = "https://kerim-degirmenci-png.github.io/markt-bot/"  # Link in der Mail (statt Anhang)
+
 [zeitplan]
 zeitzone = "Europe/Berlin"
 mail_uhrzeit = "07:30"        # um diese Uhrzeit geht die Mail raus
-frueheste_erstellung = "06:00" # vorher wird nichts erstellt (wichtig für die Cloud)
+frueheste_erstellung = "03:00" # ab hier darf erstellt werden; der Versand wartet bis mail_uhrzeit
+                                # (GitHub startet geplante Läufe oft 1-2 Stunden zu spät)
 
 [ki]
+# "frei" = kostenlos über FreeLLMAPI (startet in der GitHub-Cloud mit), "claude" = Claude (kostet Guthaben)
+anbieter = "frei"
+# Wer schreibt Bericht und "Was das auslöst"? "claude-abo" = Claude über dein Claude-Pro-Abo (Claude Code,
+# Secret CLAUDE_CODE_OAUTH_TOKEN, kein Guthaben). Klappt das nicht, schreibt automatisch die kostenlose KI.
+# "frei" = immer die kostenlose KI. Vorsortierung und Lagebild macht immer die kostenlose KI.
+schreiber = "claude-abo"
+abo_modell = "sonnet"
+abo_zeitlimit_s = 900
+frei_modell_klug = "auto:smart"     # Bericht, "Was das auslöst", Lagebild: klügstes freies Modell
+frei_modell_schnell = "auto:fast"   # Vorsortierung der Meldungen: schnellstes freies Modell
+# Die folgenden Claude-Einstellungen gelten nur bei anbieter = "claude".
 # Vorsortierung: liest ALLE Meldungen und wirft Unwichtiges raus (viele Texte, deshalb das günstige Modell).
 modell_vorsortierung = "claude-haiku-5-5"
 # Tagesbericht: schreibt die Einordnung.
 #   "claude-haiku-5-5"  -> ca. 1-2 Cent pro Bericht (Standard, gut)
 #   "claude-sonnet-5-5" -> ca. 30 Cent pro Bericht
 #   "claude-opus-5-5"   -> ca. 60 Cent pro Bericht (am gründlichsten)
-modell_bericht = "claude-haiku-5-5"
+modell_bericht = "claude-sonnet-5-5"
 denktiefe_bericht = "medium"   # low | medium | high
+# Kostendeckel: höchstens so viele Ausgabe-Tokens für den Bericht (Sonnet: 24.000 = höchstens 0,24 $ Ausgabe).
+# Wird der Deckel erreicht oder ist das Modell nicht erreichbar, schreibt das Reserve-Modell den Bericht.
+max_ausgabe_bericht = 24000
+modell_reserve = "claude-haiku-5-5"
 # Tägliches Dazulernen: schreibt das Lagebild (Gedächtnis) fort. Haiku ca. 1 Cent/Tag, Opus ca. 15-20 Cent/Tag.
 modell_lernen = "claude-haiku-5-5"
 denktiefe_lernen = "medium"

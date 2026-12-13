@@ -92,3 +92,11 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-12;Vorsortierung;claude-haiku-5-5;8077;4484;0.00305
 2026-12-12;Bericht;claude-haiku-5-5;59866;9647;0.01081
 2026-12-12;Lagebild;claude-haiku-5-5;42622;17953;0.01324
+2026-12-13;Vorsortierung;claude-haiku-5-5;7778;2537;0.00205
+2026-12-13;Vorsortierung;claude-haiku-5-5;7217;5010;0.00323
+2026-12-13;Vorsortierung;claude-haiku-5-5;6334;5224;0.00325
+2026-12-13;Vorsortierung;claude-haiku-5-5;8344;5521;0.00359
+2026-12-13;Vorsortierung;claude-haiku-5-5;8075;5879;0.00375
+2026-12-13;Bericht;claude-sonnet-5-5;57354;14583;0.26054
+2026-12-13;Lagebild;claude-haiku-5-5;45489;16506;0.0128
+2026-12-13;Auswirkungen;claude-sonnet-5-5;8725;1841;0.03586

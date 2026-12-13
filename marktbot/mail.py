@@ -6,6 +6,7 @@ import os
 import smtplib
 import ssl
 from email.message import EmailMessage
+from email.utils import formatdate
 from pathlib import Path
 
 log = logging.getLogger(__name__)
@@ -36,13 +37,18 @@ def senden(betreff: str, html_text: str, text: str, anhang: Path | None = None) 
             for an in empfaenger():
                 msg = EmailMessage()
                 msg["Subject"], msg["From"], msg["To"] = betreff, f"Markt-Bot <{user}>", an
+                msg["Date"] = formatdate(localtime=True)
+                msg["Reply-To"] = user
                 msg.set_content(text)
                 msg.add_alternative(html_text, subtype="html")
                 if anhang and anhang.exists():
                     msg.add_attachment(anhang.read_bytes(), maintype="text", subtype="html", filename=anhang.name)
                 try:
-                    server.send_message(msg)
-                    log.info("Mail gesendet an %s***", an[:3])
+                    abgelehnt = server.send_message(msg)
+                    if abgelehnt:
+                        fehler.append(f"Versand an {an[:3]}*** abgelehnt: {abgelehnt}")
+                    else:
+                        log.info("Mail an %s*** vom Mailserver angenommen", an[:3])
                 except Exception as e:  # noqa: BLE001
                     fehler.append(f"Versand an {an[:3]}*** fehlgeschlagen: {e}")
     except Exception as e:  # noqa: BLE001

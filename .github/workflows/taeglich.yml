@@ -1,15 +1,22 @@
 # Läuft jeden Morgen in der GitHub-Cloud (kostenlos), auch wenn dein PC aus ist.
-# GitHub rechnet in UTC. Zwei Startzeiten decken Winter- und Sommerzeit ab:
-#   Winter: 05:50 Berlin (zu früh -> beendet sich sofort), 06:50 Berlin (erstellt und sendet um 07:30)
-#   Sommer: 06:50 Berlin (erstellt und sendet um 07:30), 07:50 Berlin (schon gesendet -> nichts zu tun)
-# Fällt ein Lauf aus, holt der nächste ihn nach ("verspätet zugestellt"). Pro Tag kommt genau eine Mail.
+# GitHub rechnet in UTC und startet geplante Läufe oft 1-2 Stunden zu spät. Deshalb startet der erste Lauf
+# schon um 03:00 (Winter) bzw. 04:00 (Sommer) deutscher Zeit: Er erstellt den Bericht und wartet mit dem
+# Versand bis 07:30. Die späteren Startzeiten sind Reserve: Ist die Mail schon raus, tun sie nichts;
+# fällt der erste Lauf aus, holen sie ihn nach. Pro Tag kommt genau eine Mail.
 name: Täglicher Marktbericht
 
 on:
   schedule:
-    - cron: "50 4 * * *"
+    - cron: "0 2 * * *"
+    - cron: "0 4 * * *"
     - cron: "50 5 * * *"
   workflow_dispatch:   # im Tab "Actions" auch per Knopf startbar
+    inputs:
+      modus:
+        description: "normal = Bericht + Mail um 07:30, test = nur Bericht und Webseite, keine Mail"
+        type: choice
+        options: [normal, test]
+        default: normal
 
 permissions:
   contents: write
@@ -23,7 +30,7 @@ concurrency:
 jobs:
   bericht:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 330   # Warten bis 07:30 kann bis zu 4,5 Stunden dauern
     steps:
       - uses: actions/checkout@v4
 
@@ -34,9 +41,49 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Bericht erstellen und um 07:30 senden
+      # Claude Code (feste Version): schreibt Bericht und "Was das auslöst" über das Claude-Abo.
+      - name: Claude Code installieren
+        run: npm install -g @anthropic-ai/claude-code@2.1.346
+
+      # Kostenlose KI: FreeLLMAPI startet nur für diesen Lauf (feste Version) und bekommt die
+      # kostenlosen Schlüssel aus den Secrets. Der Bot erhält nur einen Sammel-Schlüssel.
+      - name: Kostenlose KI starten (FreeLLMAPI)
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FREI_GOOGLE: ${{ secrets.FREI_GOOGLE }}
+          FREI_GROQ: ${{ secrets.FREI_GROQ }}
+          FREI_OPENROUTER: ${{ secrets.FREI_OPENROUTER }}
+          FREI_MISTRAL: ${{ secrets.FREI_MISTRAL }}
+          FREI_CEREBRAS: ${{ secrets.FREI_CEREBRAS }}
+        run: |
+          set -euo pipefail
+          PW="$(openssl rand -hex 24)"; echo "::add-mask::$PW"
+          ENC="$(openssl rand -hex 32)"; echo "::add-mask::$ENC"
+          CONFIG="$(jq -n --arg pw "$PW" \
+            --arg google "${FREI_GOOGLE:-}" --arg groq "${FREI_GROQ:-}" --arg openrouter "${FREI_OPENROUTER:-}" \
+            --arg mistral "${FREI_MISTRAL:-}" --arg cerebras "${FREI_CEREBRAS:-}" '
+            {admin: {email: "bot@example.com", password: $pw},
+             keys: ([{platform: "google", key: $google}, {platform: "groq", key: $groq},
+                     {platform: "openrouter", key: $openrouter}, {platform: "mistral", key: $mistral},
+                     {platform: "cerebras", key: $cerebras}] | map(select(.key != "")))}')"
+          if [ "$(jq '.keys | length' <<< "$CONFIG")" = "0" ]; then
+            echo "::warning::Keine FREI_*-Secrets eingetragen: Bericht läuft ohne KI."; exit 0
+          fi
+          docker run -d --name freellmapi -p 127.0.0.1:3001:3001 \
+            -e ENCRYPTION_KEY="$ENC" -e FREEAPI_CONFIG_JSON="$CONFIG" \
+            ghcr.io/tashfeenahmed/freellmapi:v0.16.72 > /dev/null
+          for i in $(seq 60); do curl -fs http://127.0.0.1:3001/api/ping > /dev/null && break; sleep 2; done
+          TOKEN="$(curl -fs -X POST http://127.0.0.1:3001/api/auth/login -H 'content-type: application/json' \
+            -d "$(jq -n --arg pw "$PW" '{email: "bot@example.com", password: $pw}')" | jq -r .token)"
+          echo "::add-mask::$TOKEN"
+          KEY="$(curl -fs -H "Authorization: Bearer $TOKEN" http://127.0.0.1:3001/api/settings/api-key | jq -r .apiKey)"
+          echo "::add-mask::$KEY"
+          echo "FREI_BASIS_URL=http://127.0.0.1:3001/v1" >> "$GITHUB_ENV"
+          echo "FREI_SCHLUESSEL=$KEY" >> "$GITHUB_ENV"
+          echo "Kostenlose KI bereit ($(jq '.keys | length' <<< "$CONFIG") Anbieter)."
+
+      - name: Bericht erstellen (und um 07:30 senden)
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -44,7 +91,12 @@ jobs:
           MAIL_EMPFAENGER: ${{ secrets.MAIL_EMPFAENGER }}
           SEC_KONTAKT: ${{ secrets.SEC_KONTAKT }}
           SITE_URL: ${{ vars.SITE_URL }}
-        run: python run.py --zeitplan
+        run: |
+          if [ "${{ inputs.modus }}" = "test" ]; then python run.py --ohne-mail; else python run.py --zeitplan; fi
+
+      - name: Kostenlose KI beenden
+        if: always()
+        run: docker rm -f freellmapi > /dev/null 2>&1 || true
 
       - name: Bericht und Status im Repository speichern
         if: always()
@@ -58,6 +110,7 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v5
+        if: always()
       - uses: actions/upload-pages-artifact@v3
         if: always()
         with:

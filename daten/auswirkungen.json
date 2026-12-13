@@ -1,0 +1,41 @@
+[
+ {
+  "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
+  "status": "neu",
+  "ausloeser": "Fed-Vertreter Waller warnt vor weiteren Zinserhöhungen, und die EZB könnte laut Bericht schon im März erneut erhöhen.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Die Fed hat am 09.12. erhöht, die EZB soll am 17.12. auf 2,75 % folgen. Eine Fortsetzung bis in den März würde Kredite für Unternehmen länger teuer halten. Die US-10J-Rendite liegt schon bei 4,88 %. Cloud-Anbieter wie Microsoft, Amazon und Alphabet verbrennen oder sparen Cash (Alphabet −1,2 Mrd. $, Amazon −34,7 Mrd. $ Free Cashflow). Sie könnten ihre KI-Investitionen stärker kürzen als erwartet, was Chip-Firmen wie Nvidia, TSMC und ASML treffen könnte.",
+  "alltag": "Baufinanzierungen und Kredite in Deutschland bleiben teuer, bei der Inflation von 3,7 % im Euroraum gibt es kaum Entlastung. Tagesgeld und Festgeld könnten etwas mehr Zinsen bringen.",
+  "geldanlage": "Unter Druck stehen eher Tech-Aktien (Nasdaq 14,5 % unter dem Hoch), Nvidia, Microsoft und Bitcoin. Relativ robust wirken Firmen mit hohem Cashflow wie Meta und Visa.",
+  "beobachten": "Die EZB-Entscheidung am 17.12. und ob die US-10J-Rendite über 4,88 % steigt.",
+  "wahrscheinlichkeit": "wahrscheinlich",
+  "seit": "2026-12-13",
+  "zuletzt": "2026-12-13"
+ },
+ {
+  "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
+  "status": "neu",
+  "ausloeser": "Oracle soll einen 7-Mrd.-$-Chipvertrag mit Tencent gekündigt haben, und OpenAIs Umsatz wuchs im November nur um 1 %.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Schwaches Umsatzwachstum bei OpenAI stellt in Frage, ob die großen Rechenzentrums-Aufträge bezahlt werden können. Oracle erwartet einen Free Cashflow von −37,7 Mrd. $ und hängt stark an solchen Aufträgen. Ein gekündigter Vertrag verstärkt die Sorge, dass die Nachfrage nach KI-Rechenleistung langsamer wächst. Das könnte die Zahlen am 14.12. zum Stimmungstest machen. Enttäuscht Oracle, könnten Chip-Aktien weiter fallen, auch wenn TSMC und ASML selbst solide wirtschaften.",
+  "alltag": "Direkt spürt das kaum jemand. Es könnte aber Kurse in Sparplänen und ETFs auf den Nasdaq belasten, und Tech-Jobs könnten unsicherer werden.",
+  "geldanlage": "Belastet werden könnten Oracle, Nvidia, Microsoft sowie Chip-Ausrüster. Gold und defensive Werte könnten relativ besser dastehen.",
+  "beobachten": "Oracle-Quartalszahlen am 14.12.: Ausblick zu Investitionen und Aufträgen.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-13",
+  "zuletzt": "2026-12-13"
+ },
+ {
+  "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
+  "status": "neu",
+  "ausloeser": "Trump Media schob 450 BTC zu Binance, Strategy kaufte nach 10 Wochen wieder, und ETFs hatten am Freitag 197,2 Mio. $ Abflüsse.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Bitcoin-Einzahlungen bei einer Börse deuten oft auf mögliche Verkäufe hin. Strategys 853.000 BTC liegen etwa 37 % im Minus, und die Aktie fiel im Monat um 50,8 %. Fällt Bitcoin weiter, könnte der Druck auf Strategy steigen, mit Aktienausgaben oder Verkäufen zu reagieren. Das wiederum könnte den Kurs weiter drücken. Der Wiedereinstieg von Strategy und 571 Mio. $ Wochenzuflüsse wirken dagegen stützend.",
+  "alltag": "Für Privatanleger bedeutet das hohe Schwankungen bei Bitcoin. Für die meisten Menschen in Deutschland ändert sich im Alltag nichts.",
+  "geldanlage": "Bitcoin und die Aktien von Strategy (MSTR) und Coinbase sind am stärksten betroffen. Extreme Angst (Index 7) und RSI 30,2 können aber auch Gegenbewegungen auslösen.",
+  "beobachten": "Ob die ETF-Zuflüsse in der nächsten Woche positiv bleiben und ob Bitcoin unter 46.000 $ fällt.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-13",
+  "zuletzt": "2026-12-13"
+ }
+]

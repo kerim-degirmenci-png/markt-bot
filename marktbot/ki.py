@@ -1,4 +1,4 @@
-"""KI-Einordnung mit Claude.
+"""KI-Einordnung: kostenlos über FreeLLMAPI (Standard) oder mit Claude.
 
 Schritt 1 (Vorsortierung, günstiges Modell): liest alle Meldungen, bewertet Relevanz, Richtung (Risiko/Chance)
 und schreibt je Meldung einen deutschen Kurzsatz.
@@ -11,11 +11,15 @@ from __future__ import annotations
 
 import json
 import logging
+import os
+import re
+import shutil
+import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from typing import Literal
 
 import anthropic
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 log = logging.getLogger(__name__)
 
@@ -44,7 +48,9 @@ class Punkt(BaseModel):
     titel: str
     einfach: str
     details: str
+    warum: str
     dagegen: str
+    verbunden_mit: list[str]
     betrifft: list[str]
     staerke: Literal["hoch", "mittel", "niedrig"]
     quellen: list[str]
@@ -100,8 +106,133 @@ class KiFehler(RuntimeError):
     pass
 
 
+# ---------- Anbieter: kostenlos (FreeLLMAPI) oder Claude ----------
+class FreiKI:
+    """Verbindung zu FreeLLMAPI (OpenAI-kompatibel). klug = Modell für Bericht & Co., schnell = für die Vorsortierung."""
+
+    def __init__(self, openai_client, klug: str = "auto:smart", schnell: str = "auto:fast"):
+        self.openai, self.klug, self.schnell = openai_client, klug, schnell
+
+
+def verfuegbar(cfg: dict) -> tuple[bool, str]:
+    """Ist der gewählte KI-Anbieter eingerichtet? (ok, Grund falls nicht)"""
+    if cfg.get("anbieter", "frei") == "claude":
+        return (True, "") if os.getenv("ANTHROPIC_API_KEY") else (False, "Kein ANTHROPIC_API_KEY eingerichtet.")
+    if os.getenv("FREI_BASIS_URL") and os.getenv("FREI_SCHLUESSEL"):
+        return True, ""
+    return False, "Kostenlose KI nicht erreichbar: FREI_BASIS_URL/FREI_SCHLUESSEL fehlen (FreeLLMAPI nicht gestartet)."
+
+
+def neuer_client(cfg: dict):
+    if cfg.get("anbieter", "frei") == "claude":
+        return anthropic.Anthropic()  # Schlüssel aus ANTHROPIC_API_KEY
+    import openai
+    oc = openai.OpenAI(base_url=os.environ["FREI_BASIS_URL"], api_key=os.environ["FREI_SCHLUESSEL"],
+                       timeout=600, max_retries=2)
+    return FreiKI(oc, cfg.get("frei_modell_klug", "auto:smart"), cfg.get("frei_modell_schnell", "auto:fast"))
+
+
+# ---------- Claude über das Abo (Claude Code mit CLAUDE_CODE_OAUTH_TOKEN, kein API-Guthaben) ----------
+ABO_PRUEFUNG = ("\n\nGEGENPRÜFUNG VOR DER ABGABE: Prüfe jede Zahl, jedes Datum, jeden Namen und jede Quellen-ID "
+                "gegen DATEN. Was dort nicht belegt ist, streichst du oder lässt das Feld leer. Nichts erfinden.")
+
+
+def abo_verfuegbar(cfg: dict) -> bool:
+    """Soll und kann Claude über das Abo schreiben? Sonst schreibt die kostenlose KI."""
+    return (cfg.get("schreiber", "frei") == "claude-abo" and bool(os.getenv("CLAUDE_CODE_OAUTH_TOKEN"))
+            and shutil.which("claude") is not None)
+
+
+def _aufruf_abo(cfg: dict, system: str, inhalt: str, model: type[BaseModel], schritt: str,
+                kosten: list[dict], ausfuehren=None) -> BaseModel:
+    """Ein Aufruf über Claude Code im Druckmodus: eigene Systemanweisung, keine Werkzeuge, Antwort nach Schema."""
+    modell = cfg.get("abo_modell", "sonnet")
+    befehl = [shutil.which("claude") or "claude", "-p", "--model", modell, "--output-format", "json",
+              "--json-schema", json.dumps(_schema(model), ensure_ascii=False), "--system-prompt", system + ABO_PRUEFUNG,
+              "--tools", "", "--strict-mcp-config", "--no-session-persistence", "--max-turns", "3"]
+    try:
+        # API-Schlüssel ausblenden: sonst würde Claude Code ihn vor dem Abo nehmen und Guthaben verbrauchen
+        umgebung = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
+        r = (ausfuehren or subprocess.run)(befehl, input=inhalt, capture_output=True, text=True, encoding="utf-8",
+                                           timeout=cfg.get("abo_zeitlimit_s", 900), env=umgebung)
+    except subprocess.TimeoutExpired:
+        raise KiFehler(f"{schritt}: Claude (Abo) hat nicht rechtzeitig geantwortet") from None
+    except OSError as ex:
+        raise KiFehler(f"{schritt}: Claude Code ließ sich nicht starten ({ex.__class__.__name__})") from None
+    try:
+        antwort = json.loads(r.stdout)
+    except (json.JSONDecodeError, TypeError):
+        raise KiFehler(f"{schritt}: Claude (Abo) lieferte keine lesbare Antwort (Code {r.returncode})") from None
+    u = antwort.get("usage") or {}
+    kosten.append({"schritt": schritt, "modell": f"abo:{modell}",
+                   "eingabe_tokens": sum(int(u.get(k) or 0) for k in ("input_tokens", "cache_creation_input_tokens",
+                                                                       "cache_read_input_tokens")),
+                   "ausgabe_tokens": int(u.get("output_tokens") or 0), "kosten_usd": 0.0})
+    if antwort.get("is_error") or r.returncode:
+        raise KiFehler(f"{schritt}: Claude (Abo) meldet: {str(antwort.get('result') or antwort.get('subtype'))[:200]}")
+    ergebnis = antwort.get("structured_output")
+    try:
+        if ergebnis is None:
+            return model.model_validate_json(_json_text(str(antwort.get("result") or "")))
+        return model.model_validate(ergebnis)
+    except ValidationError as ex:
+        raise KiFehler(f"{schritt}: Claude (Abo) lieferte kein gültiges Format ({ex.error_count()} Fehler)") from None
+
+
+def _schreiben(cfg: dict, system: str, inhalt: str, model: type[BaseModel], schritt: str,
+               kosten: list[dict], fehler: list[str] | None, frei_weg):
+    """Erst Claude über das Abo; klappt das nicht (Kontingent voll, kein Token, Fehler), schreibt die kostenlose KI."""
+    if abo_verfuegbar(cfg):
+        try:
+            return _aufruf_abo(cfg, system, inhalt, model, schritt, kosten)
+        except KiFehler as ex:
+            log.warning("%s – die kostenlose KI übernimmt", ex)
+            if fehler is not None:
+                fehler.append(f"{ex}. Die kostenlose KI hat diesen Teil geschrieben.")
+    return frei_weg()
+
+
+def _json_text(text: str) -> str:
+    """JSON aus einer Antwort holen, auch wenn ein freies Modell es in ```json-Zäune oder Text einpackt."""
+    m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.S)
+    if m:
+        return m.group(1)
+    start, ende = text.find("{"), text.rfind("}")
+    return text[start:ende + 1] if start != -1 and ende > start else text
+
+
+def _aufruf_frei(client: FreiKI, system: str, inhalt: str, model: type[BaseModel], max_tokens: int,
+                 kosten: list[dict], schritt: str) -> BaseModel:
+    modell = client.schnell if schritt.startswith("Vorsortierung") else client.klug
+    letzter = None
+    for versuch in (1, 2):  # freie Modelle halten das Format nicht immer ein: einmal wiederholen
+        roh = client.openai.chat.completions.with_raw_response.create(
+            model=modell, max_tokens=max_tokens,
+            messages=[{"role": "system", "content": system}, {"role": "user", "content": inhalt}],
+            response_format={"type": "json_schema",
+                             "json_schema": {"name": model.__name__, "schema": _schema(model), "strict": True}},
+        )
+        antwort = roh.parse()
+        genutzt = roh.headers.get("x-routed-via") or modell
+        u = antwort.usage
+        kosten.append({"schritt": schritt, "modell": f"frei:{genutzt}", "eingabe_tokens": getattr(u, "prompt_tokens", 0) or 0,
+                       "ausgabe_tokens": getattr(u, "completion_tokens", 0) or 0, "kosten_usd": 0.0})
+        wahl = antwort.choices[0]
+        if wahl.finish_reason == "length":
+            letzter = KiFehler(f"{schritt}: Antwort von {genutzt} abgeschnitten")
+        else:
+            try:
+                return model.model_validate_json(_json_text(wahl.message.content or ""))
+            except ValidationError as ex:
+                letzter = KiFehler(f"{schritt}: {genutzt} lieferte kein gültiges Format ({ex.error_count()} Fehler)")
+        log.warning("%s (Versuch %d)", letzter, versuch)
+    raise letzter
+
+
 def _aufruf(client: anthropic.Anthropic, modell: str, system: str, inhalt: str, model: type[BaseModel],
             denktiefe: str, max_tokens: int, kosten: list[dict], schritt: str) -> BaseModel:
+    if isinstance(client, FreiKI):
+        return _aufruf_frei(client, system, inhalt, model, max_tokens, kosten, schritt)
     with client.messages.stream(
         model=modell,
         max_tokens=max_tokens,
@@ -155,7 +286,7 @@ def vorsortieren(client, meldungen: list[dict], cfg: dict, kosten: list[dict]) -
 
     nach_id = {m["id"]: m for m in meldungen}
     ausgewaehlt: list[dict] = []
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=2 if isinstance(client, FreiKI) else 6) as pool:
         for p, fut in zip(pakete, [pool.submit(ein_paket, p) for p in pakete]):
             try:
                 for e in fut.result().meldungen:
@@ -188,10 +319,17 @@ Regeln:
   (z. B. "RSI (zeigt, ob ein Kurs zu schnell gestiegen ist)"). Zahlen im deutschen Format (1.234,5).
 - Konkret statt vage: Jeder Punkt nennt die passenden Fakten aus den Daten (Kurs, Veränderung in Prozent,
   Datum, Betrag, Quartalszahl, Name). "Bitcoin fiel in 7 Tagen um 8,2 % auf 74.300 €" statt "Bitcoin fiel deutlich".
-- Umfang: Der Morgenbericht soll in etwa 5 Minuten lesbar sein. "einfach" = 2-3 Sätze mit Zahlen,
-  "details" = 3-5 Sätze Hintergrund und Einordnung.
-- "einfach" = 1-2 Sätze für die Morgenmail. "details" = ausführliche Einordnung für die Webseite (3-8 Sätze):
-  was ist passiert, warum ist es wichtig, wie hängt es mit anderem zusammen, was ist unsicher.
+- Felder je Punkt:
+  "einfach" = 2-3 Sätze mit Zahlen für die Morgenmail (der Bericht soll in etwa 5 Minuten lesbar sein).
+  "details" = 3-6 Sätze für die Webseite: was ist genau passiert, welche Zahlen, was ist unsicher.
+  "warum" = die Ursache-Wirkungs-Kette, wie ein guter Lehrer sie einem Anfänger erklärt, 4-7 Sätze:
+    der wirtschaftliche Mechanismus Schritt für Schritt (z. B. höhere Leitzinsen -> Kredite teurer ->
+    Firmen investieren weniger, Verbraucher kaufen weniger -> künftige Gewinne sind heute weniger wert, weil
+    sichere Anleihen mehr Zins bringen -> Aktien mit Gewinnen weit in der Zukunft, z. B. Tech, fallen stärker;
+    Bitcoin bringt keine Zinsen und verliert gegenüber Anleihen an Reiz). Ende mit einem Satz: "Für dich als
+    Anleger heißt das: ...". Erkläre Mechanismen allgemein gültig; Zahlen nur aus den Daten.
+  "verbunden_mit" = Titel ANDERER Punkte dieses Berichts (wörtlich), die mit diesem Punkt zusammenhängen.
+    Leere Liste nur, wenn es wirklich keinen Zusammenhang gibt.
 - Trenne Fakten von Meinungen. Bei Aussagen von Politikern (z. B. Trump-Posts) und Investoren: was wurde gesagt,
   welche Wirkung auf Märkte ist möglich, wie verlässlich ist das bisher gewesen.
 - Risiken: die wichtigsten 3-6, die stärksten zuerst. Chancen: 2-5, jede mit "dagegen" (was spricht dagegen).
@@ -245,12 +383,28 @@ def _kompakt(daten: dict, meldungen: list[dict], max_meldungen: int, lagebild: d
 def bericht_erstellen(daten: dict, cfg: dict, kriterien: str, kosten: list[dict],
                       lagebild: dict | None = None) -> tuple[dict, list[dict], list[str]]:
     """Gibt (Bericht, ausgewählte Meldungen, Fehler) zurück. Wirft KiFehler, wenn gar nichts geht."""
-    client = anthropic.Anthropic()  # Schlüssel aus ANTHROPIC_API_KEY
+    client = neuer_client(cfg)
     ausgewaehlt, fehler = vorsortieren(client, daten.get("meldungen", []), cfg, kosten)
     inhalt = (f"PRÜFKRITERIEN:\n{kriterien}\n\nDATEN:\n"
               f"{_kompakt(daten, ausgewaehlt, cfg.get('max_meldungen_bericht', 80), lagebild or {'hinweis': 'noch kein Lagebild vorhanden'})}")
-    bericht = _aufruf(client, cfg["modell_bericht"], SYSTEM_BERICHT, inhalt, Bericht,
-                      cfg.get("denktiefe_bericht", "medium"), 48000, kosten, "Bericht")
+    def frei_weg():
+        nonlocal inhalt
+        try:
+            bericht = _aufruf(client, cfg["modell_bericht"], SYSTEM_BERICHT, inhalt, Bericht,
+                              cfg.get("denktiefe_bericht", "medium"), cfg.get("max_ausgabe_bericht", 24000), kosten, "Bericht")
+        except Exception as ex:  # noqa: BLE001 - Kostendeckel erreicht oder Modell nicht erreichbar
+            reserve = cfg.get("modell_reserve")
+            if not isinstance(client, FreiKI) and (not reserve or reserve == cfg["modell_bericht"]):
+                raise
+            log.warning("Bericht mit %s fehlgeschlagen (%s), Reserve %s übernimmt", cfg["modell_bericht"], ex, reserve)
+            fehler.append(f"Hauptmodell fehlgeschlagen ({ex}); Reserve-Modell {reserve} hat den Bericht geschrieben.")
+            if isinstance(client, FreiKI):  # zweiter Versuch mit halb so vielen Meldungen (kleineres Paket)
+                inhalt = (f"PRÜFKRITERIEN:\n{kriterien}\n\nDATEN:\n"
+                          f"{_kompakt(daten, ausgewaehlt, cfg.get('max_meldungen_bericht', 80) // 2, lagebild or {})}")
+            bericht = _aufruf(client, reserve, SYSTEM_BERICHT, inhalt, Bericht, "medium", 32000, kosten, "Bericht (Reserve)")
+        return bericht
+
+    bericht = _schreiben(cfg, SYSTEM_BERICHT, inhalt, Bericht, "Bericht", kosten, fehler, frei_weg)
     erlaubt = {m["id"] for m in ausgewaehlt}
     b = bericht.model_dump()
     # Quellen-IDs prüfen: nur echte IDs behalten (keine erfundenen Verweise)
@@ -262,12 +416,98 @@ def bericht_erstellen(daten: dict, cfg: dict, kriterien: str, kosten: list[dict]
     return b, ausgewaehlt, fehler
 
 
+# ---------- Schritt 3: Was das auslöst (Folgen der Neuigkeiten) ----------
+class Auswirkung(BaseModel):
+    titel: str
+    status: Literal["neu", "fortgeschrieben"]
+    ausloeser: str
+    was_sich_geaendert_hat: str
+    kette: str
+    alltag: str
+    geldanlage: str
+    beobachten: str
+    wahrscheinlichkeit: Literal["wahrscheinlich", "möglich", "eher unwahrscheinlich"]
+
+
+class Auswirkungen(BaseModel):
+    punkte: list[Auswirkung]
+
+
+SYSTEM_AUSWIRKUNGEN = """Du bist ein erfahrener Volkswirt und Markt-Analyst. Du erklärst einem privaten Anleger in Deutschland
+(Anfänger, Schwerpunkt Bitcoin und große Unternehmen), was die NEUEN Ereignisse seit gestern auslösen können.
+Politik und Wirtschaft hängen zusammen: Denke jede wichtige Neuigkeit bis zu ihren spürbaren Folgen durch.
+
+Du bekommst: NEU_SEIT_GESTERN, die Punkte des heutigen Berichts, aktuelle Kennzahlen und BISHERIGE_AUSWIRKUNGEN
+(was du an den Vortagen schon beschrieben hast).
+
+Aufgabe: 0-4 Auswirkungen, die wichtigste zuerst.
+- Nur Neuigkeiten mit echten, nicht offensichtlichen Folgen. Eine leere Liste ist richtig, wenn nichts Neues
+  etwas auslöst. Nichts aufblähen, nichts erfinden.
+- Hat eine Neuigkeit mit einer BISHERIGEN Auswirkung zu tun, schreibe diese fort: gleicher "titel" wörtlich,
+  status "fortgeschrieben", und in "was_sich_geaendert_hat" 1 Satz, was sich gegenüber vorher geändert hat
+  (z. B. "Tanker fahren wieder, der Ölpreis gibt nach"). Sonst status "neu" und "was_sich_geaendert_hat" leer.
+- "titel": kurz und konkret, z. B. "Iran-Israel: Straße von Hormus in Gefahr".
+- "ausloeser": die Neuigkeit in einem kurzen Satz.
+- "kette": 3-5 kurze Sätze. Der Wirkungsweg Schritt für Schritt, jeder Schritt folgt aus dem vorherigen, mit
+  konkreten Zahlen aus den Daten. Keine Allgemeinplätze wie "Höhere Zinsen machen Kredite teurer" ohne Bezug zum
+  heutigen Ereignis. Unsicheres im Konjunktiv ("könnte"). Stelle dir die Frage: Was passiert als Nächstes, und dann?
+- "alltag": 1-2 Sätze, was das für Menschen in Deutschland bedeuten kann (z. B. Sprit, Heizöl, Strom, Lebensmittel,
+  Kreditzinsen, Baufinanzierung, Tagesgeld, Arbeitsplätze, Urlaub).
+- "geldanlage": 1-2 Sätze, welche Anlagen eher profitieren und welche leiden (Bitcoin, Aktien der Watchlist
+  mit Namen, Gold, Anleihen). Keine Kauf- oder Verkaufsempfehlung.
+- "beobachten": 1 Satz mit einer konkreten Schwelle oder einem Termin, an dem man sieht, ob es eintritt.
+- "wahrscheinlichkeit": wie wahrscheinlich die beschriebene Folge ist.
+- Aktuelle Kurse, Daten und Ereignisse nur aus den gelieferten Daten. Allgemein bekannte, feste Strukturfakten
+  (z. B. dass etwa ein Fünftel des weltweit gehandelten Öls durch die Straße von Hormus fährt) darfst du nennen,
+  wenn du sie sicher weißt, immer mit "etwa".
+- Deutsch, einfach, kurze Sätze, Zahlen im deutschen Format."""
+
+
+def auswirkungen_inhalt(tag: dict, bisher: list[dict]) -> str:
+    """Kleines Datenpaket für 'Was das auslöst' (deutlich kleiner als der ganze Bericht)."""
+    b, d = tag["bericht"], tag.get("daten", {})
+    punkte = [{"bereich": teil, "titel": p["titel"], "einfach": p["einfach"], "details": p.get("details", "")}
+              for teil in ("risiken", "chancen", "politik", "unternehmen", "gurus") for p in b.get(teil, [])]
+    maerkte = {n: {k: m.get(k) for k in ("kurs", "tag_pct", "woche_pct")} for n, m in (d.get("maerkte") or {}).items() if m}
+    btc = next((c for c in (d.get("krypto") or {}).get("coins", []) if c.get("id") == "bitcoin"), {})
+    return json.dumps({
+        "datum": tag["datum"],
+        "NEU_SEIT_GESTERN": b.get("neu_seit_gestern") or b.get("kurzfassung", []),
+        "kurzfassung": b.get("kurzfassung", []),
+        "berichtspunkte": punkte,
+        "kennzahlen": {"maerkte": maerkte, "bitcoin": {k: btc.get(k) for k in ("preis_eur", "aenderung_24h_pct", "aenderung_7d_pct")}},
+        "termine": (tag.get("lagebild") or {}).get("termine", []),
+        "BISHERIGE_AUSWIRKUNGEN": [{k: a.get(k) for k in ("titel", "seit", "zuletzt", "kette", "alltag", "geldanlage")} for a in bisher],
+    }, ensure_ascii=False, default=str)
+
+
+def auswirkungen_erstellen(tag: dict, bisher: list[dict], cfg: dict, kosten: list[dict]) -> list[dict]:
+    """Was die Neuigkeiten seit gestern auslösen: Wirkungsweg, Alltag in Deutschland, Geldanlage."""
+    client = neuer_client(cfg)
+    inhalt = auswirkungen_inhalt(tag, bisher)
+    modell = cfg.get("modell_auswirkungen", cfg["modell_bericht"])
+    def frei_weg():
+        try:
+            r = _aufruf(client, modell, SYSTEM_AUSWIRKUNGEN, inhalt, Auswirkungen,
+                        cfg.get("denktiefe_auswirkungen", "medium"), cfg.get("max_ausgabe_auswirkungen", 8000), kosten, "Auswirkungen")
+        except Exception as ex:  # noqa: BLE001
+            reserve = cfg.get("modell_reserve")
+            if not isinstance(client, FreiKI) and (not reserve or reserve == modell):
+                raise
+            log.warning("Auswirkungen mit %s fehlgeschlagen (%s), Reserve %s übernimmt", modell, ex, reserve)
+            r = _aufruf(client, reserve, SYSTEM_AUSWIRKUNGEN, inhalt, Auswirkungen, "medium", 12000, kosten, "Auswirkungen (Reserve)")
+        return r
+
+    r = _schreiben(cfg, SYSTEM_AUSWIRKUNGEN, inhalt, Auswirkungen, "Auswirkungen", kosten, None, frei_weg)
+    return [a.model_dump() for a in r.punkte[:4]]
+
+
 # ---------- Rückfall ohne KI ----------
 def regel_bericht(daten: dict) -> dict:
     """Bericht nur aus Zahlen und Regeln, wenn Claude nicht erreichbar ist."""
     def punkt(s):
         return {"titel": f"{s['bereich']}: {s['titel']}", "einfach": s["text"], "details": s["text"],
-                "dagegen": s.get("dagegen", ""), "betrifft": [s["bereich"]], "staerke": s["staerke"], "quellen": []}
+                "warum": "", "verbunden_mit": [], "dagegen": s.get("dagegen", ""), "betrifft": [s["bereich"]], "staerke": s["staerke"], "quellen": []}
 
     signale = daten.get("signale", [])
     risiken = [punkt(s) for s in signale if s["art"] == "risiko"][:8]
@@ -369,7 +609,7 @@ der heutige Tag etwas Neues gezeigt hat. Heute ist {heute}."""
 
 def startanalyse(daten: dict, cfg: dict, kriterien: str, kosten: list[dict]) -> tuple[dict, list[dict], list[str]]:
     """Erstes Lagebild aus 30 Tagen. Gibt (Lagebild, ausgewählte Meldungen, Fehler) zurück."""
-    client = anthropic.Anthropic()
+    client = neuer_client(cfg)
     ausgewaehlt, fehler = vorsortieren(client, daten.get("meldungen", []), cfg, kosten)
     inhalt = (f"PRÜFKRITERIEN:\n{kriterien}\n\nDATEN:\n"
               f"{_kompakt(daten, ausgewaehlt, cfg.get('max_meldungen_start', 300))}")
@@ -392,7 +632,7 @@ def lagebild_fortschreiben(lagebild: dict, tag: dict, cfg: dict, kosten: list[di
         "watchlist_kurse": [{k: a.get(k) for k in ("ticker", "kurs", "tag_pct", "monat_pct", "rsi14", "abstand_52w_hoch_pct")}
                             for a in d.get("aktien", [])],
     }
-    lb = _aufruf(anthropic.Anthropic(), cfg.get("modell_lernen", cfg["modell_bericht"]),
+    lb = _aufruf(neuer_client(cfg), cfg.get("modell_lernen", cfg["modell_bericht"]),
                  SYSTEM_LERNEN.replace("{heute}", heute), json.dumps(paket, ensure_ascii=False, default=str),
                  Lagebild, cfg.get("denktiefe_lernen", "medium"), 48000, kosten, "Lagebild")
     return lb.model_dump()

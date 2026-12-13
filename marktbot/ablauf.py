@@ -112,8 +112,8 @@ def erstellen(cfg: dict, heute: dt.date, mit_ki: bool = True, verspaetet: bool =
            "verspaetet": verspaetet, "ki_ok": False, "ki_fehler": "", "ausgewaehlt": []}
     if not mit_ki:
         tag["ki_fehler"] = "KI wurde für diesen Lauf abgeschaltet."
-    elif not os.getenv("ANTHROPIC_API_KEY"):
-        tag["ki_fehler"] = "Kein ANTHROPIC_API_KEY eingerichtet."
+    elif not ki.verfuegbar(cfg["ki"])[0]:
+        tag["ki_fehler"] = ki.verfuegbar(cfg["ki"])[1]
     else:
         try:
             b, ausgewaehlt, fehler = ki.bericht_erstellen(daten, cfg["ki"], config.kriterien(), kosten, lagebild)
@@ -129,6 +129,7 @@ def erstellen(cfg: dict, heute: dt.date, mit_ki: bool = True, verspaetet: bool =
 
     if tag["ki_ok"]:
         gedaechtnis.merken(alle_meldungen, heute)  # gelesen -> morgen nicht noch einmal
+        auswirkungen_ergaenzen(tag, daten, lagebild, cfg, kosten, heute)
         try:  # Dazulernen: Lagebild fortschreiben
             lagebild = ki.lagebild_fortschreiben(lagebild or {}, {**tag, "daten": daten}, cfg["ki"], kosten, heute.isoformat())
             gedaechtnis.lagebild_speichern(lagebild, heute)
@@ -139,6 +140,7 @@ def erstellen(cfg: dict, heute: dt.date, mit_ki: bool = True, verspaetet: bool =
     tag["lagebild"] = lagebild
 
     tag["kosten_usd"] = round(kosten_speichern(tag["datum"], kosten), 4)
+    tag["ki_modelle"] = sorted({k["modell"] for k in kosten})
     tag["quellen_statistik"] = daten.pop("quellen_statistik", {})
     daten["anzahl_meldungen"] = len(daten.pop("meldungen"))  # Rohmeldungen nicht dauerhaft speichern
     tag["daten"] = daten
@@ -150,9 +152,22 @@ def erstellen(cfg: dict, heute: dt.date, mit_ki: bool = True, verspaetet: bool =
     return tag
 
 
+def auswirkungen_ergaenzen(tag: dict, daten: dict, lagebild: dict | None, cfg: dict, kosten: list[dict],
+                           heute: dt.date) -> None:
+    """'Was das auslöst': die Folgen der Neuigkeiten, fortgeschrieben aus dem Gedächtnis."""
+    try:
+        neue = ki.auswirkungen_erstellen({**tag, "daten": daten, "lagebild": lagebild},
+                                         gedaechtnis.auswirkungen_laden(heute), cfg["ki"], kosten)
+        tag["auswirkungen"] = gedaechtnis.auswirkungen_speichern(neue, heute)
+    except Exception as e:  # noqa: BLE001 - Bericht kommt trotzdem
+        log.exception("Auswirkungen konnten nicht erstellt werden")
+        daten["fehler"].append(f"'Was das auslöst' fehlt heute: {type(e).__name__}")
+
+
 # ---------- 3. Mail ----------
 def link_fuer(datum: str) -> str | None:
-    basis = os.getenv("SITE_URL", "").strip().rstrip("/")
+    basis = (os.getenv("SITE_URL", "").strip()
+             or config.einstellungen().get("webseite", {}).get("url", "")).rstrip("/")
     return f"{basis}/berichte/{datum}.html" if basis else None
 
 
@@ -164,8 +179,8 @@ def verschicken(tag: dict) -> list[str]:
         betreff += " [ohne KI]"
     if tag.get("verspaetet"):
         betreff += " (verspätet zugestellt)"
-    anhang = None if link else config.SITE / "berichte" / f"{tag['datum']}.html"
-    return mail.senden(betreff[:200], bericht.mail(tag, link), bericht.mail_text(tag, link), anhang)
+    # Kein HTML-Anhang: Firmen-Mailserver (z. B. ver.di) halten solche Anhänge oft als Phishing zurück.
+    return mail.senden(betreff[:200], bericht.mail(tag, link), bericht.mail_text(tag, link))
 
 
 def heute_laden(heute: dt.date) -> dict | None:

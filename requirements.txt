@@ -1,4 +1,5 @@
 anthropic>=2.0
+openai>=1.50
 yfinance>=1.0
 feedparser
 requests

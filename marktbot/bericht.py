@@ -4,7 +4,10 @@ from __future__ import annotations
 import datetime as dt
 import html
 import json
+import re
 from pathlib import Path
+
+from . import glossar
 
 WOCHENTAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
@@ -150,6 +153,19 @@ details.block summary{cursor:pointer;font-weight:600}details.block ul{padding-le
 .warnung{background:var(--schlecht-bg);color:var(--text);border:1px solid var(--schlecht);border-radius:12px;padding:12px 16px;margin-bottom:16px}
 .archiv{display:grid;gap:8px}.archiv a{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;background:var(--flaeche);border:1px solid var(--rand);border-radius:12px;color:var(--text)}
 footer{max-width:1120px;margin:0 auto;padding:24px 20px 40px;color:var(--leise);font-size:13px;border-top:1px solid var(--rand)}
+.begriff{border-bottom:1.5px dotted var(--link);cursor:pointer;outline:none}
+.begriff:hover{background:var(--neutral-bg)}
+.begriff .erkl{display:none}
+.begriff:focus .erkl{display:block}
+.erkl{margin:6px 0;padding:10px 12px;background:var(--flaeche2);border:1px solid var(--rand);border-left:3px solid var(--link);
+border-radius:8px;font-size:14px;font-weight:400;color:var(--text);line-height:1.5;white-space:normal;text-align:left}
+.kette{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}
+.glied{background:var(--flaeche2);border:1px solid var(--rand);border-radius:10px;padding:6px 10px;font-size:14px}
+.pfeil{color:var(--leise);font-weight:700}
+.verbunden{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px}
+.verbunden a.chip{color:var(--link)}.verbunden a.chip:hover{text-decoration:none;border-color:var(--link)}
+details.warum summary{color:var(--akzent)}
+.grundlagen{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}.grundlagen p{margin:6px 0 0}
 @media(max-width:760px){.zwei{grid-template-columns:1fr;gap:36px}.held{padding:20px}main{padding:16px 14px 30px}.leiste-innen{padding:10px 14px 0}
 .kacheln{grid-template-columns:repeat(2,1fr)}.kopf-links a{margin-left:10px}section{margin-top:36px}}
 """
@@ -166,7 +182,7 @@ def _seite(titel: str, leiste: str, inhalt: str) -> str:
 def _kopf(wurzel: str, nav: list[tuple[str, str]] | None = None) -> str:
     links = "".join(f'<a href="#{a}">{e(t)}</a>' for a, t in (nav or []))
     return (f'<div class="marke-kopf"><a class="logo" href="{wurzel}index.html">Markt<span>bericht</span></a>'
-            f'<div class="kopf-links"><a href="{wurzel}lagebild.html">Lagebild</a><a href="{wurzel}index.html#archiv">Archiv</a></div></div>'
+            f'<div class="kopf-links"><a href="{wurzel}grundlagen.html">Grundlagen</a><a href="{wurzel}lagebild.html">Lagebild</a><a href="{wurzel}index.html#archiv">Archiv</a></div></div>'
             + (f'<nav class="abschnitte">{links}</nav>' if links else '<div style="height:10px"></div>'))
 
 
@@ -181,24 +197,69 @@ def _staerke_chip(s: str | None, art: str) -> str:
     return f'<span class="chip {klasse}">Stärke {e(s)}</span>' if s else ""
 
 
-def _punkte(punkte: list[dict], art: str, meldungen: dict, leer: str = "Heute nichts Auffälliges.") -> str:
+def anker(titel: str) -> str:
+    """Sprungmarke aus einem Titel: 'Bitcoin unter Druck' -> 'p-bitcoin-unter-druck'."""
+    t = titel.lower()
+    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")):
+        t = t.replace(a, b)
+    return "p-" + (re.sub(r"[^a-z0-9]+", "-", t).strip("-") or "punkt")
+
+
+def _g(text, schon: set[str]) -> str:
+    """Text HTML-sicher machen und Fachwörter aus dem Finanz-ABC markieren."""
+    return glossar.markieren(e(text), schon)
+
+
+def _punkte(punkte: list[dict], art: str, meldungen: dict, leer: str = "Heute nichts Auffälliges.",
+            titel_anker: dict[str, str] | None = None) -> str:
     if not punkte:
         return f'<p class="klein">{leer}</p>'
+    titel_anker = titel_anker or {}
     karten = []
     for p in punkte:
+        schon: set[str] = set()
         dagegen = ""
         if p.get("dagegen"):
             label = "Was dagegen spricht" if art == "chance" else "Was es relativiert"
-            dagegen = f'<p class="dagegen"><b>{label}:</b> {e(p["dagegen"])}</p>'
+            dagegen = f'<p class="dagegen"><b>{label}:</b> {_g(p["dagegen"], schon)}</p>'
         betrifft = "".join(f'<span class="chip leicht">{e(b)}</span>' for b in p.get("betrifft", [])[:4])
+        warum = (f'<details class="mehr warum"><summary>Warum ist das so?</summary><p>{_g(p["warum"], schon)}</p></details>'
+                 if p.get("warum") else "")
+        links = [f'<a class="chip leicht" href="#{titel_anker[t]}">{e(t)}</a>'
+                 for t in p.get("verbunden_mit", []) if t in titel_anker and t != p["titel"]]
+        verbunden = f'<div class="verbunden"><span class="klein">Hängt zusammen mit:</span>{"".join(links)}</div>' if links else ""
         karten.append(
-            f'<article class="karte punkt {art}"><h3>{e(p["titel"])}</h3>'
+            f'<article class="karte punkt {art}" id="{anker(p["titel"])}"><h3>{e(p["titel"])}</h3>'
             f'<div class="chips">{_staerke_chip(p.get("staerke"), art)}{betrifft}</div>'
-            f'<p>{e(p["einfach"])}</p>'
-            f'<details class="mehr"><summary>Mehr lesen</summary><p>{e(p["details"])}</p>{dagegen}'
-            f'{_quellen_links(p.get("quellen", []), meldungen)}</details></article>'
+            f'<p>{_g(p["einfach"], schon)}</p>{warum}'
+            f'<details class="mehr"><summary>Mehr lesen</summary><p>{_g(p["details"], schon)}</p>{dagegen}'
+            f'{_quellen_links(p.get("quellen", []), meldungen)}</details>{verbunden}</article>'
         )
     return f'<div class="liste">{"".join(karten)}</div>'
+
+
+WAHRSCHEINLICH = {"wahrscheinlich": "schlecht", "möglich": "warn", "eher unwahrscheinlich": "leicht"}
+
+
+def _seit(a: dict) -> str:
+    if a.get("status") != "fortgeschrieben" or not a.get("seit"):
+        return "neu"
+    j, m, t = a["seit"].split("-")
+    return f"fortgeschrieben, seit {t}.{m}."
+
+
+def _auswirkung_karte(a: dict) -> str:
+    schon: set[str] = set()
+    geaendert = (f'<div class="box" style="margin:8px 0"><b>Neu dazu:</b> {_g(a["was_sich_geaendert_hat"], schon)}</div>'
+                 if a.get("was_sich_geaendert_hat") else "")
+    return (f'<article class="karte punkt info"><h3>{e(a["titel"])}</h3>'
+            f'<div class="chips"><span class="chip {"leicht" if a.get("status") != "fortgeschrieben" else "warn"}">{e(_seit(a))}</span>'
+            f'<span class="chip {WAHRSCHEINLICH.get(a.get("wahrscheinlichkeit"), "")}">{e(a.get("wahrscheinlichkeit"))}</span></div>'
+            f'<p class="klein" style="margin:0 0 6px">Auslöser: {e(a.get("ausloeser"))}</p>{geaendert}'
+            f'<p>{_g(a.get("kette"), schon)}</p>'
+            f'<p><b>🏠 Im Alltag:</b> {_g(a.get("alltag"), schon)}</p>'
+            f'<p><b>📈 Bei der Geldanlage:</b> {_g(a.get("geldanlage"), schon)}</p>'
+            f'<p class="dagegen" style="margin:0"><b>👀 Worauf achten:</b> {_g(a.get("beobachten"), schon)}</p></article>')
 
 
 def _kacheln_html(d: dict) -> str:
@@ -322,8 +383,8 @@ def lagebild_html(lb: dict | None, kurz: bool = False) -> str:
         f'<article class="karte punkt info"><h3>{e(t["name"])}</h3>'
         f'<div class="chips"><span class="chip {STATUS.get(t.get("status"), "")}">{e(t.get("status"))}</span>'
         f'<span class="chip leicht">seit {e(t.get("seit"))}</span></div>'
-        f'<p>{e(t.get("zusammenfassung"))}</p>'
-        f'<details class="mehr"><summary>Bedeutung &amp; worauf achten</summary><p>{e(t.get("bedeutung"))}</p>'
+        f'<p>{_g(t.get("zusammenfassung"), (schon := set()))}</p>'
+        f'<details class="mehr"><summary>Bedeutung &amp; worauf achten</summary><p>{_g(t.get("bedeutung"), schon)}</p>'
         f'<p class="dagegen"><b>Beobachten:</b> {e(t.get("beobachten"))} <span class="klein">(zuletzt {e(t.get("letzte_aenderung"))})</span></p></details></article>'
         for t in themen
     )
@@ -353,6 +414,26 @@ def lagebild_seite(lb: dict | None) -> str:
     return _seite("Lagebild", _kopf(""), inhalt)
 
 
+def _modell_name(m: str) -> str:
+    """Kostenzeilen-Modell lesbar machen: abo:sonnet -> Claude sonnet (Abo), frei:x -> x."""
+    if m.startswith("abo:"):
+        return f"Claude {m[4:]} (Abo)"
+    return m.removeprefix("frei:")
+
+
+def grundlagen_seite() -> str:
+    """Finanz-ABC: alle Begriffe mit Erklärung, alphabetisch."""
+    karten = "".join(
+        f'<article class="karte punkt info" id="g-{anker(name)[2:]}"><h3>{e(name)}</h3><p>{e(b["kurz"])}</p>'
+        f'<p class="dagegen"><b>Warum wichtig:</b> {e(b["warum_wichtig"])}</p></article>'
+        for name, b in sorted(glossar.BEGRIFFE.items(), key=lambda x: x[0].casefold())
+    )
+    inhalt = ('<div class="karte held"><h1>Grundlagen</h1><p class="klein" style="margin:0">Die wichtigsten Begriffe aus den '
+              'Berichten, einfach erklärt. Im Bericht sind sie gepunktet unterstrichen: einfach antippen oder anklicken.'
+              f'</p></div><section><div class="grundlagen">{karten}</div></section>')
+    return _seite("Grundlagen", _kopf(""), inhalt)
+
+
 def lagebild_schreiben(site: Path, lb: dict | None) -> None:
     site.mkdir(parents=True, exist_ok=True)
     (site / "lagebild.html").write_text(lagebild_seite(lb), encoding="utf-8")
@@ -373,8 +454,9 @@ def webseite(tag: dict, archiv: list[dict] | None = None, ist_index: bool = Fals
     if tag.get("verspaetet"):
         hinweise += '<div class="warnung">Dieser Bericht wurde verspätet erstellt.</div>'
 
-    kurz = "".join(f"<li>{e(s)}</li>" for s in b.get("kurzfassung", []))
-    neu = "".join(f"<li>{e(s)}</li>" for s in b.get("neu_seit_gestern", []))
+    schon_held: set[str] = set()
+    kurz = "".join(f"<li>{_g(s, schon_held)}</li>" for s in b.get("kurzfassung", []))
+    neu = "".join(f"<li>{_g(s, schon_held)}</li>" for s in b.get("neu_seit_gestern", []))
     beachten = "".join(f"<li>{e(s)}</li>" for s in b.get("heute_beachten", []))
     held = (f'<div class="karte held"><div class="chips" style="margin:0"><span class="datum">{e(datum_lang(tag["datum"]))}</span>'
             f'<span class="chip {STIMMUNG.get(stimmung, "")}">Stimmung: {e(stimmung)}</span></div>'
@@ -385,8 +467,32 @@ def webseite(tag: dict, archiv: list[dict] | None = None, ist_index: bool = Fals
     def abschnitt_text(a: dict) -> str:
         if not a:
             return ""
-        return (f'<div class="karte punkt info"><p>{e(a.get("einfach"))}</p><details class="mehr"><summary>Mehr lesen</summary>'
-                f'<p>{e(a.get("details"))}</p>{_quellen_links(a.get("quellen", []), meldungen)}</details></div>')
+        schon: set[str] = set()
+        return (f'<div class="karte punkt info"><p>{_g(a.get("einfach"), schon)}</p><details class="mehr"><summary>Mehr lesen</summary>'
+                f'<p>{_g(a.get("details"), schon)}</p>{_quellen_links(a.get("quellen", []), meldungen)}</details></div>')
+
+    titel_anker = {p["titel"]: anker(p["titel"]) for teil in ("risiken", "chancen", "politik", "unternehmen", "gurus")
+                   for p in b.get(teil, [])}
+
+    def punkte(teil: str, art: str) -> str:
+        return _punkte(b.get(teil, []), art, meldungen, titel_anker=titel_anker)
+
+    ketten = []
+    for k in b.get("zusammenhaenge") or []:
+        schon_k: set[str] = set()
+        glieder = '<span class="pfeil" aria-hidden="true">→</span>'.join(
+            f'<span class="glied">{e(s)}</span>' for s in k.get("schritte", []))
+        ketten.append(f'<article class="karte punkt info"><h3>{e(k.get("titel"))}</h3><div class="kette">{glieder}</div>'
+                      f'<p class="dagegen" style="margin:0"><b>Was man daraus lernt:</b> {_g(k.get("bedeutung"), schon_k)}</p></article>')
+    zusammenhang = ('<section id="zusammenhang"><h2>🔗 Wie alles zusammenhängt</h2><p class="unter">Ursache und Wirkung: '
+                    'wie die Ereignisse des Tages aufeinander wirken.</p><div class="liste">' + "".join(ketten) + "</div></section>"
+                    if ketten else "")
+    if "auswirkungen" in tag:
+        zusammenhang = ('<section id="zusammenhang"><h2>🔗 Was das auslöst</h2><p class="unter">Was die Neuigkeiten seit gestern '
+                        'bewirken können: im Alltag in Deutschland und bei der Geldanlage.</p>'
+                        + (f'<div class="liste">{"".join(_auswirkung_karte(x) for x in tag["auswirkungen"])}</div>'
+                           if tag["auswirkungen"] else '<p class="klein">Heute gibt es nichts, was neue Folgen auslöst.</p>')
+                        + "</section>")
 
     signale = "".join(
         f'<li><span class="chip {"schlecht" if s["art"] == "risiko" else "gut"}">{"Risiko" if s["art"] == "risiko" else "Chance"}</span> '
@@ -401,26 +507,27 @@ def webseite(tag: dict, archiv: list[dict] | None = None, ist_index: bool = Fals
             f'<a href="berichte/{e(t["datum"])}.html"><span>{e(t["schlagzeile"])}</span><span class="klein">{e(datum_lang(t["datum"]))}</span></a>'
             for t in archiv) + "</div></section>")
 
-    nav = [("risiken", "Risiken & Chancen"), ("bitcoin", "Bitcoin"), ("maerkte", "Märkte"), ("politik", "Politik"),
+    nav = ([("zusammenhang", "Was das auslöst" if "auswirkungen" in tag else "Zusammenhänge")] if zusammenhang else []) + [("risiken", "Risiken & Chancen"), ("bitcoin", "Bitcoin"), ("maerkte", "Märkte"), ("politik", "Politik"),
            ("unternehmen", "Unternehmen"), ("gurus", "Investoren"), ("watchlist", "Watchlist"), ("themen", "Themen"), ("anhang", "Anhang")]
     if archiv:
         nav.append(("archiv", "Archiv"))
 
     inhalt = f"""{hinweise}{held}
 {_kacheln_html(d)}
+{zusammenhang}
 <section id="risiken"><div class="zwei">
-<div><h2>⚠️ Risiken</h2><p class="unter">Was gerade gefährlich werden kann.</p>{_punkte(b.get('risiken', []), 'risiko', meldungen)}</div>
-<div><h2>💡 Chancen</h2><p class="unter">Jeweils mit dem, was dagegen spricht.</p>{_punkte(b.get('chancen', []), 'chance', meldungen)}</div>
+<div><h2>⚠️ Risiken</h2><p class="unter">Was gerade gefährlich werden kann.</p>{punkte('risiken', 'risiko')}</div>
+<div><h2>💡 Chancen</h2><p class="unter">Jeweils mit dem, was dagegen spricht.</p>{punkte('chancen', 'chance')}</div>
 </div></section>
 <section id="bitcoin"><h2>₿ Bitcoin &amp; Krypto</h2><p class="unter">Kurse von CoinGecko, Stimmung von alternative.me.</p>
 {abschnitt_text(b.get('bitcoin', {}))}<div style="margin-top:12px">{_krypto_tabelle(d.get('krypto', {}), d.get('bitcoin_kurse', {}))}</div></section>
 <section id="maerkte"><h2>📈 Märkte</h2><p class="unter">Schlusskurse des letzten vollständigen Handelstags (Yahoo Finance).</p>
 {abschnitt_text(b.get('maerkte', {}))}<div style="margin-top:12px">{_markt_tabelle(d.get('maerkte', {}))}</div></section>
-<section id="politik"><h2>🏛️ Politik &amp; Notenbanken</h2><p class="unter">Regierungen, Notenbanken, Regulierung.</p>{_punkte(b.get('politik', []), 'info', meldungen)}</section>
-<section id="unternehmen"><h2>🏢 Unternehmen</h2><p class="unter">Zahlen, Pflichtmeldungen und Firmennachrichten.</p>{_punkte(b.get('unternehmen', []), 'info', meldungen)}
+<section id="politik"><h2>🏛️ Politik &amp; Notenbanken</h2><p class="unter">Regierungen, Notenbanken, Regulierung.</p>{punkte('politik', 'info')}</section>
+<section id="unternehmen"><h2>🏢 Unternehmen</h2><p class="unter">Zahlen, Pflichtmeldungen und Firmennachrichten.</p>{punkte('unternehmen', 'info')}
 <details class="block"><summary>Neue Pflichtmeldungen bei der US-Börsenaufsicht ({len(d.get('sec_meldungen', []))})</summary>{_sec_liste(d.get('sec_meldungen', []))}</details></section>
 <section id="gurus"><h2>🧭 Große Investoren</h2><p class="unter">Aussagen und Depotänderungen (Quartalsmeldungen, bis zu 45 Tage verzögert).</p>
-{_punkte(b.get('gurus', []), 'info', meldungen)}{_gurus(d.get('gurus', []))}</section>
+{punkte('gurus', 'info')}{_gurus(d.get('gurus', []))}</section>
 <section id="watchlist"><h2>📋 Watchlist</h2><p class="unter">Ampel nach deinen Prüfkriterien, Rot zuerst.</p>{_watchlist(d.get('aktien', []), ampeln)}</section>
 <section id="themen"><h2>🧠 Laufende Themen</h2><p class="unter">Aus dem Gedächtnis des Bots. <a href="{wurzel}lagebild.html">Vollständiges Lagebild mit Profilen und Terminen</a></p>
 {lagebild_html(tag.get('lagebild'), kurz=True)}</section>
@@ -429,7 +536,7 @@ def webseite(tag: dict, archiv: list[dict] | None = None, ist_index: bool = Fals
 <details class="block"><summary>Regelbasierte Signale nach criteria.md ({len(d.get('signale', []))})</summary><ul>{signale}</ul></details>
 {_alle_meldungen(tag.get('ausgewaehlt', []))}
 <details class="block"><summary>Datenlücken &amp; Fehler</summary><ul>{luecken}</ul></details>
-<p class="klein">Erstellt {e(tag.get('erstellt', ''))}.</p></section>
+<p class="klein">Erstellt {e(tag.get('erstellt', ''))}.{(' KI-Modelle: ' + e(', '.join(_modell_name(m) for m in tag['ki_modelle'])) + '.') if tag.get('ki_modelle') else ''}</p></section>
 {archiv_html}"""
     return _seite(f"Marktbericht {tag['datum']}", _kopf(wurzel, nav), inhalt)
 
@@ -451,7 +558,8 @@ def _m_h2(text: str, anker: str, link: str | None) -> str:
     return f'<h2 style="font-size:18px;margin:28px 0 8px;padding-top:18px;border-top:1px solid {FARBE["rand"]}">{text}{mehr}</h2>'
 
 
-def _m_punkte(punkte: list[dict], farbe: str, n: int, mit_details: int = 0, dagegen: bool = False) -> str:
+def _m_punkte(punkte: list[dict], farbe: str, n: int, mit_details: int = 0, dagegen: bool = False,
+              warum: bool = False) -> str:
     if not punkte:
         return f'<p style="color:{FARBE["leise"]};margin:4px 0">Heute nichts Auffälliges.</p>'
     out = []
@@ -459,9 +567,24 @@ def _m_punkte(punkte: list[dict], farbe: str, n: int, mit_details: int = 0, dage
         text = e(p["einfach"]) + (f' {e(p["details"])}' if i < mit_details else "")
         gegen = (f'<div style="color:{FARBE["leise"]};font-size:14px;margin-top:4px">Dagegen spricht: {e(p["dagegen"])}</div>'
                  if dagegen and p.get("dagegen") else "")
+        grund = (f'<div style="margin-top:4px;font-size:14.5px"><b>Warum:</b> {e(erster_satz(p["warum"]))}</div>'
+                 if warum and p.get("warum") else "")
         out.append(f'<div style="border-left:3px solid {farbe};padding:2px 0 2px 12px;margin:12px 0">'
-                   f'<div style="font-weight:600">{e(p["titel"])}</div><div>{text}</div>{gegen}</div>')
+                   f'<div style="font-weight:600">{e(p["titel"])}</div><div>{text}</div>{grund}{gegen}</div>')
     return "".join(out)
+
+
+def _m_auswirkung(a: dict) -> str:
+    leise = FARBE["leise"]
+    geaendert = (f'<div style="background:#fff7e6;border-radius:6px;padding:6px 10px;margin:6px 0"><b>Neu dazu:</b> '
+                 f'{e(a["was_sich_geaendert_hat"])}</div>' if a.get("was_sich_geaendert_hat") else "")
+    return (f'<div style="border-left:3px solid {FARBE["akzent"]};padding:2px 0 2px 12px;margin:14px 0">'
+            f'<div style="font-weight:600">{e(a["titel"])}</div>'
+            f'<div style="color:{leise};font-size:13px">{e(_seit(a))} · {e(a.get("wahrscheinlichkeit"))}</div>{geaendert}'
+            f'<div style="margin:4px 0">{e(a.get("kette"))}</div>'
+            f'<div style="margin:4px 0">🏠 <b>Im Alltag:</b> {e(a.get("alltag"))}</div>'
+            f'<div style="margin:4px 0">📈 <b>Geldanlage:</b> {e(a.get("geldanlage"))}</div>'
+            f'<div style="margin:4px 0;color:{leise};font-size:14px">👀 Worauf achten: {e(a.get("beobachten"))}</div></div>')
 
 
 def erster_satz(text: str | None) -> str:
@@ -544,15 +667,25 @@ def mail(tag: dict, link: str | None) -> str:
         f'<h1 style="font-size:23px;line-height:1.25;margin:8px 0 6px">{e(b.get("schlagzeile"))}</h1>',
         f'<div style="font-size:13px;color:{st_farbe}">Stimmung: {e(stimmung)}</div>',
         warnung,
-        f'<h2 style="font-size:18px;margin:22px 0 6px">Das Wichtigste</h2>{_m_liste(b.get("kurzfassung", []))}',
     ]
+    # Oben steht nur, was neu ist; das Neue ist automatisch das Wichtigste.
     if b.get("neu_seit_gestern"):
-        teile.append('<div style="background:#f6f8fb;border-radius:8px;padding:10px 14px;margin:14px 0"><b>🆕 Neu seit gestern</b>'
-                     + _m_liste(b["neu_seit_gestern"]) + "</div>")
+        teile.append(f'<h2 style="font-size:18px;margin:22px 0 6px">🆕 Neu seit gestern</h2>{_m_liste(b["neu_seit_gestern"])}')
+    else:
+        teile.append(f'<h2 style="font-size:18px;margin:22px 0 6px">Das Wichtigste</h2>{_m_liste(b.get("kurzfassung", []))}')
+    if "auswirkungen" in tag:
+        teile.append(_m_h2("🔗 Was das auslöst", "zusammenhang", link) + (
+            "".join(_m_auswirkung(x) for x in tag["auswirkungen"]) or
+            f'<p style="color:{FARBE["leise"]};margin:4px 0">Heute gibt es nichts, was neue Folgen auslöst.</p>'))
+    elif b.get("zusammenhaenge"):
+        teile.append(_m_h2("🔗 Wie alles zusammenhängt", "zusammenhang", link) + "".join(
+            f'<div style="margin:10px 0"><b>{e(k.get("titel"))}</b><br>'
+            f'<span style="color:#333">{" → ".join(e(s) for s in k.get("schritte", []))}</span></div>'
+            for k in b["zusammenhaenge"][:3]))
     teile += [
         _m_h2("📊 Die Zahlen", "maerkte", link), zahlen,
         f'<p style="margin:8px 0">{e(maerkte.get("einfach"))}</p>' if maerkte.get("einfach") else "",
-        _m_h2("⚠️ Risiken", "risiken", link), _m_punkte(b.get("risiken", []), FARBE["schlecht"], 4, mit_details=1),
+        _m_h2("⚠️ Risiken", "risiken", link), _m_punkte(b.get("risiken", []), FARBE["schlecht"], 4),
         _m_h2("💡 Chancen", "risiken", link), _m_punkte(b.get("chancen", []), FARBE["gut"], 3, dagegen=True),
         _m_h2("₿ Bitcoin &amp; Krypto", "bitcoin", link),
         f'<p style="margin:6px 0">{e(bitcoin.get("einfach"))} {e(bitcoin.get("details"))}</p>',
@@ -578,9 +711,16 @@ def mail(tag: dict, link: str | None) -> str:
 def mail_text(tag: dict, link: str | None) -> str:
     """Reine Text-Version für Mailprogramme ohne HTML."""
     b = tag["bericht"]
-    zeilen = [b.get("schlagzeile", ""), ""] + [f"- {s}" for s in b.get("kurzfassung", [])]
+    zeilen = [b.get("schlagzeile", ""), ""]
     if b.get("neu_seit_gestern"):
-        zeilen += ["", "NEU SEIT GESTERN"] + [f"- {s}" for s in b["neu_seit_gestern"]]
+        zeilen += ["NEU SEIT GESTERN"] + [f"- {s}" for s in b["neu_seit_gestern"]]
+    else:
+        zeilen += ["DAS WICHTIGSTE"] + [f"- {s}" for s in b.get("kurzfassung", [])]
+    if tag.get("auswirkungen"):
+        zeilen += ["", "WAS DAS AUSLÖST"]
+        for a in tag["auswirkungen"]:
+            zeilen += [f"* {a['titel']} ({_seit(a)})", a.get("kette", ""), f"Alltag: {a.get('alltag', '')}",
+                       f"Geldanlage: {a.get('geldanlage', '')}", f"Worauf achten: {a.get('beobachten', '')}", ""]
     zeilen += ["", "RISIKEN"] + [f"- {p['titel']}: {p['einfach']}" for p in b.get("risiken", [])[:4]]
     zeilen += ["", "CHANCEN"] + [f"- {p['titel']}: {p['einfach']}" for p in b.get("chancen", [])[:3]]
     zeilen += ["", "BITCOIN", (b.get("bitcoin") or {}).get("einfach", "")]
@@ -605,6 +745,7 @@ def seite_schreiben(site: Path, tage_ordner: Path, tag: dict) -> Path:
     tagesseite.write_text(webseite(tag), encoding="utf-8")
     (site / "index.html").write_text(webseite(tag, archiv, ist_index=True), encoding="utf-8")
     (site / ".nojekyll").write_text("", encoding="utf-8")
+    (site / "grundlagen.html").write_text(grundlagen_seite(), encoding="utf-8")
     if tag.get("lagebild"):
         lagebild_schreiben(site, tag["lagebild"])
     return tagesseite
