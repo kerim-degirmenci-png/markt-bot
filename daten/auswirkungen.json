@@ -2,15 +2,15 @@
  {
   "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
   "status": "fortgeschrieben",
-  "ausloeser": "Fed-Vertreter Waller warnt vor weiteren Zinserhöhungen, Trump fordert dagegen eine „riesige“ Zinssenkung.",
-  "was_sich_geaendert_hat": "Waller macht weitere Erhöhungen wahrscheinlicher, Trumps Druck hat die Fed bisher nicht bewegt.",
-  "kette": "Die Fed erhöhte am 09.12. einstimmig, trotz Trumps Kritik. Waller signalisiert, dass es nicht das Ende war. Die US-Inflation liegt bei 3,7 %, die 10J-Rendite bei 4,883 %. Die EZB dürfte am 17.12. auf 2,75 % erhöhen. Teurere Kredite könnten Unternehmen mit hohen KI-Schulden zusätzlich belasten.",
+  "ausloeser": "Waller sagte, er habe Trumps E-Mail mit der Forderung nach Zinssenkungen gelöscht. Der Fall Lisa Cook könnte Fed-Chef Warsh bald zu einer Entscheidung zwingen.",
+  "was_sich_geaendert_hat": "Der politische Druck auf die Fed steigt, und der Streit um Lisa Cook könnte Warsh zu einer Entscheidung zwingen.",
+  "kette": "Die Fed hob am 9.12. auf 4,25 % an und stellte zwei weitere Erhöhungen für 2027 in Aussicht. Trump greift sie dafür offen an. Entscheidet Warsh im Fall Cook gegen Trump, könnte der Markt eine unabhängige, harte Fed einpreisen. Das könnte Dollar (Index 105,5) und Renditen (10 Jahre: 4,883 %) hoch halten. Die EZB dürfte am 17.12. auf 2,75 % erhöhen. Das belastet Aktien mit hohen Bewertungen und Schulden.",
   "alltag": "Baufinanzierungen bleiben in Deutschland teuer. Sparer könnten etwas höhere Zinsen auf Tagesgeld bekommen.",
   "geldanlage": "Unter Druck stehen eher Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden attraktiver.",
-  "beobachten": "EZB-Entscheid am 17.12. und ob die 10J-Rendite über 5 % steigt.",
-  "wahrscheinlichkeit": "wahrscheinlich",
+  "beobachten": "Der EZB-Entscheid am 17.12. und jede Entscheidung von Warsh im Fall Cook.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-13"
+  "zuletzt": "2026-12-14"
  },
  {
   "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
@@ -28,15 +28,15 @@
  {
   "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
   "status": "fortgeschrieben",
-  "ausloeser": "Die US-Bitcoin-ETFs beendeten mit 571 Mio. $ Wochenzuflüssen eine Abflussserie, am Freitag flossen aber wieder 197 Mio. $ ab.",
-  "was_sich_geaendert_hat": "Die Zuflüsse der Woche sind ein erstes Stützungssignal, die Abflüsse am Freitag und der Kurs unter 47.000 $ zeigen aber, dass die Wende nicht sicher ist.",
-  "kette": "Das Handelsvolumen liegt nur beim 0,46-Fachen des 50-Tage-Schnitts. Bei dünnem Handel können wenige Verkäufe den Kurs stark bewegen. Fällt Bitcoin weiter, könnte der Druck auf Strategy steigen, deren Aktie im Monat 50,8 % verlor. Extreme Angst (Index 7) und RSI 30,2 sprechen zugleich für eine mögliche Gegenbewegung.",
-  "alltag": "Für Privatanleger bedeutet das hohe Schwankungen. Im Alltag ändert sich für die meisten nichts.",
-  "geldanlage": "Bitcoin, Strategy (MSTR) und Coinbase sind am stärksten betroffen. Bei Zuflüssen könnten sie sich erholen, bei neuen Abflüssen weiter fallen.",
-  "beobachten": "Ob die ETF-Flüsse in der Woche ab 14.12. positiv bleiben.",
+  "ausloeser": "Strategy gab im vierten Quartal 2,02 Mrd. $ für Rückkäufe von Vorzugsaktien aus, aber nur 378,3 Mio. $ für Bitcoin.",
+  "was_sich_geaendert_hat": "Die ETFs hatten erstmals seit sechs Wochen Zuflüsse (570,9 Mio. $), doch Strategy steckt sein Geld vor allem in Rückkäufe statt in Bitcoin.",
+  "kette": "Strategy braucht Geld, um die Vorzugsaktien (STRC) zu stützen. Laut The Block gingen rund 92 % des Geldes aus Aktienverkäufen in der Woche bis 6.12. in STRC-Rückkäufe. Bitcoin bekommt davon nur einen kleinen Teil. Der größte Einzelkäufer fällt damit als Stütze eher aus. Das Handelsvolumen liegt nur beim 0,46-Fachen des 50-Tage-Schnitts, deshalb könnten wenige Verkäufe den Kurs stark bewegen. Der unrealisierte Verlust von 23,55 Mrd. $ und der negative Free Cashflow (-3,24 Mrd. $) könnten den Druck erhöhen, falls Bitcoin weiter fällt.",
+  "alltag": "Im Alltag ändert sich für die meisten wenig. Wer Bitcoin-Sparpläne hat, muss weiter mit starken Schwankungen rechnen.",
+  "geldanlage": "Strategy (MSTR, im Monat -50,8 %) und Bitcoin sind am stärksten betroffen. Die ETF-Zuflüsse könnten Bitcoin stützen, Coinbase hängt am Handelsvolumen.",
+  "beobachten": "Ob Strategy in den nächsten Meldungen wieder deutlich mehr als die 378,3 Mio. $ in Bitcoin steckt und ob Bitcoin über die Marke von etwa 49.000 $ kommt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-13"
+  "zuletzt": "2026-12-14"
  },
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
@@ -50,5 +50,18 @@
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
   "zuletzt": "2026-12-13"
+ },
+ {
+  "titel": "Krypto in US-Rentenplänen: möglicher Rückenwind ab 2027",
+  "status": "neu",
+  "ausloeser": "Das US-Arbeitsministerium schafft eine Regel, die ab Februar 2027 Krypto in Rentenpläne bringen könnte. Senatorin Lummis fordert, dass die USA 1 Million Bitcoin kaufen.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Bisher bremsen Rechtsrisiken Anbieter von Rentenplänen bei Krypto. Fällt die Regel weg, könnten Anbieter Bitcoin-Produkte anbieten. Das könnte langfristig stetige ETF-Zuflüsse bringen. Bis Februar 2027 ist es aber noch hin, und der Staatskauf ist nur eine Forderung. Kurzfristig überwiegen Zinsangst und Verkäufe.",
+  "alltag": "Wer in den USA arbeitet, könnte später Krypto im Rentenplan haben. In Deutschland ändert sich dadurch direkt nichts.",
+  "geldanlage": "Bitcoin-ETFs und Coinbase könnten langfristig profitieren. Kurzfristig ist die Wirkung gering.",
+  "beobachten": "Der Beginn der Regel im Februar 2027 und weitere ETF-Zuflüsse nach den 570,9 Mio. $ der letzten Woche.",
+  "wahrscheinlichkeit": "eher unwahrscheinlich",
+  "seit": "2026-12-14",
+  "zuletzt": "2026-12-14"
  }
 ]

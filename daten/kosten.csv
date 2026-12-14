@@ -110,3 +110,11 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-13;Bericht;abo:sonnet;57675;16607;0.0
 2026-12-13;Auswirkungen;abo:sonnet;10872;2315;0.0
 2026-12-13;Lagebild;frei:google/gemini-3-flash-preview;29167;3442;0.0
+2026-12-14;Vorsortierung;frei:google/gemini-3.6-flash;4649;2539;0.0
+2026-12-14;Vorsortierung;frei:google/gemini-3.5-flash;4887;2416;0.0
+2026-12-14;Vorsortierung;frei:google/gemini-3.6-flash;3917;1180;0.0
+2026-12-14;Vorsortierung;frei:google/gemini-3.6-flash;4774;2678;0.0
+2026-12-14;Vorsortierung;frei:google/gemini-3.6-flash;2968;1381;0.0
+2026-12-14;Bericht;abo:sonnet;47703;14625;0.0
+2026-12-14;Auswirkungen;abo:sonnet;11205;1976;0.0
+2026-12-14;Lagebild;frei:ovh/Qwen3.5-397B-A17B;22299;5950;0.0

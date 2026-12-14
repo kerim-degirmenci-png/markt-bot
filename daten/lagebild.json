@@ -1,11 +1,11 @@
 {
- "grosswetterlage": "Mitte Dezember 2026 verbleiben die Weltmärkte in einer Korrekturphase, wobei der S&P 500 rund 9,6 % und der Nasdaq 14,5 % unter ihren Hochs notieren. Die US-Notenbank Fed bleibt der größte Belastungsfaktor, da Vertreter Waller am 13.12. weitere Zinserhöhungen für 2027 signalisierte, während Trump die Fed als „Marktkiller“ bezeichnete. Die Sorge vor einer KI-Schuldenkrise verschärft sich durch Nvidias Offenlegung von 118 Mrd. $ an Finanzgarantien und Warnungen vor zirkulärer Finanzierung. In der Geopolitik droht neue Eskalation, nachdem der Iran am 13.12. Angriffe auf drei Öltanker in der Straße von Hormus meldete. Bitcoin stagniert bei etwa 47.000 $ unter extremer Angst, obwohl erstmals seit sechs Wochen wieder nennenswerte ETF-Wochenzuflüsse verzeichnet wurden. Der US-Haushalt ist durch Trumps Unterschrift bis März 2027 gesichert, was ein kurzfristiges Risiko vom Markt nimmt. In Europa belastet die erwartete EZB-Zinserhöhung am 17.12. den DAX, der monatlich bereits 5,4 % verlor. Auffällig ist eine starke Umschichtung von Wachstums- in Value-Aktien, die Experten an die Dotcom-Blase erinnert.",
+ "grosswetterlage": "Mitte Dezember 2026 verbleiben die Weltmärkte in einer Korrekturphase, wobei der S&P 500 rund 9,6 % und der Nasdaq 14,5 % unter ihren Hochs notieren. Die US-Notenbank Fed erhöhte am 09.12. die Zinsen auf 4,25 % und stellte zwei weitere Erhöhungen für 2027 in Aussicht, während Trump die Fed öffentlich als „Marktkiller",
  "themen": [
   {
    "name": "Fed-Zinspfad 2027",
    "seit": "2026-11-18",
    "status": "wächst",
-   "zusammenfassung": "Nach der Erhöhung am 09.12. warnte Fed-Vertreter Waller am 13.12. vor weiteren Schritten; der Markt preist für 2027 nun zusätzliche Erhöhungen ein.",
+   "zusammenfassung": "Fed erhöhte am 09.12. auf 4,25 %, zwei weitere Erhöhungen für 2027 signalisiert. Waller löschte Trumps E-Mail mit Zinssenkungsforderung. Der Fall Lisa Cook könnte Fed-Chef Warsh zu einer Entscheidung zwingen.",
    "bedeutung": "Höhere Zinsen verteuern die KI-Finanzierung und drücken die Bewertung von Tech-Aktien sowie Bitcoin.",
    "beobachten": "US-Inflationsdaten und Reden von Fed-Gouverneuren; Senkung der Anleiherenditen trotz Erhöhung.",
    "betrifft": [
@@ -15,13 +15,13 @@
     "MSTR",
     "JPM"
    ],
-   "letzte_aenderung": "2026-12-13"
+   "letzte_aenderung": "2026-12-14"
   },
   {
    "name": "KI-Finanzierung und Schuldenrisiken",
    "seit": "2026-11-20",
    "status": "wächst",
-   "zusammenfassung": "Nvidia meldet 118 Mrd. $ Garantien für Kundenprojekte (u. a. OpenAI). Senator Schiff warnt vor einer KI-Schuldenkrise nach Vorbild 2008.",
+   "zusammenfassung": "Nvidia meldet 118 Mrd. $ Garantien für Kundenprojekte. Nvidia fiel auf Jahrestief trotz Umsatzverdoppelung. Oracle- und Micron-Zahlen heute als Gradmesser für KI-Ausgaben.",
    "bedeutung": "Sollten KI-Projekte unrentabel werden, drohen Kreditausfälle, die Chiphersteller und Banken gleichermaßen treffen.",
    "beobachten": "Quartalszahlen von Oracle und Micron (14.12.); Berichte über zirkuläre Finanzierungen.",
    "betrifft": [
@@ -31,13 +31,13 @@
     "AMZN",
     "JPM"
    ],
-   "letzte_aenderung": "2026-12-13"
+   "letzte_aenderung": "2026-12-14"
   },
   {
    "name": "Eskalation im Iran-Krieg",
    "seit": "2026-12-11",
-   "status": "wächst",
-   "zusammenfassung": "Iran meldete am 13.12. Angriffe auf drei Öltanker in der Straße von Hormus trotz US-Schutz. Brent-Öl bleibt volatil bei ca. 83 $.",
+   "status": "stabil",
+   "zusammenfassung": "Iran meldete Angriffe auf drei Öltanker in der Straße von Hormus. Keine unabhängige Bestätigung in neuen Meldungen. Brent bei 83,82 $ (Woche -6,8 %).",
    "bedeutung": "Blockaden der Handelswege treiben Ölpreise und Inflation, was die Notenbanken zu weiteren Zinserhöhungen zwingt.",
    "beobachten": "Unabhängige Bestätigung der Tankerangriffe; Brent-Kurs über 90 $.",
    "betrifft": [
@@ -50,8 +50,8 @@
   {
    "name": "Bitcoin-ETF-Trendwende?",
    "seit": "2026-11-14",
-   "status": "stabil",
-   "zusammenfassung": "Erste positive ETF-Woche (571 Mio. $) nach sechs Wochen Abflüssen. Dennoch gab es am Freitag wieder Abflüsse von 197 Mio. $.",
+   "status": "wächst",
+   "zusammenfassung": "Erste positive ETF-Woche (571 Mio. $) nach sechs Wochen Abflüssen. Bitcoin beendete neunwöchige Verlustserie mit 3 % Wochenplus. Dennoch verkauften Wale über 2 Mrd. $.",
    "bedeutung": "Die institutionelle Nachfrage ist wackelig; Großinvestoren verkauften zuletzt Bestände im Milliardenwert.",
    "beobachten": "Tägliche ETF-Flow-Daten; Halten der 47.000 $-Marke.",
    "betrifft": [
@@ -59,13 +59,13 @@
     "MSTR",
     "COIN"
    ],
-   "letzte_aenderung": "2026-12-13"
+   "letzte_aenderung": "2026-12-14"
   },
   {
    "name": "Trump gegen die Unabhängigkeit der Fed",
    "seit": "2026-12-06",
    "status": "wächst",
-   "zusammenfassung": "Trump bezeichnete die Fed am 13.12. als „absoluten Marktkiller“ und fordert drastische Zinssenkungen.",
+   "zusammenfassung": "Trump bezeichnete die Fed als „absoluten Marktkiller",
    "bedeutung": "Politischer Druck auf die Fed kann das Vertrauen in den Dollar und US-Staatsanleihen untergraben.",
    "beobachten": "Anhörung von Lisa Cook; Versuche, Fed-Gouverneure per Dekret abzusetzen.",
    "betrifft": [
@@ -73,13 +73,13 @@
     "JPM",
     "AAPL"
    ],
-   "letzte_aenderung": "2026-12-13"
+   "letzte_aenderung": "2026-12-14"
   },
   {
    "name": "US-Haushalt und Shutdown-Gefahr",
    "seit": "2026-11-25",
    "status": "stabil",
-   "zusammenfassung": "Trump unterzeichnete am 12.12./13.12. ein Finanzierungsgesetz, das die Regierung bis März 2027 absichert.",
+   "zusammenfassung": "Trump unterzeichnete ein Finanzierungsgesetz, das die Regierung bis März 2027 absichert.",
    "bedeutung": "Ein unmittelbares Risiko für die US-Wirtschaft ist vorerst gebannt.",
    "beobachten": "Neue Haushaltsdebatten ab Februar 2027.",
    "betrifft": [
@@ -91,21 +91,21 @@
   {
    "name": "Quanten-Angst bei Krypto",
    "seit": "2026-12-03",
-   "status": "stabil",
-   "zusammenfassung": "Diskussion über das Einfrieren von 6,9 Mio. gefährdeten BTC; Coinbase plant Quantenschutz für 85 % der Bestände bis Februar 2027.",
+   "status": "wächst",
+   "zusammenfassung": "Bitcoin-Halter zogen in einer Woche 30 Mrd. $ aus Adressen ab, die als anfällig für Quantencomputer gelten. Coinbase plant Quantenschutz für 85 % der Bestände bis Februar 2027.",
    "bedeutung": "Technologische Zweifel belasten das langfristige Vertrauen in die Sicherheit von Bitcoin.",
    "beobachten": "Fortschritte bei Quantenschutz-Vorschlägen der Bitcoin-Entwickler.",
    "betrifft": [
     "Bitcoin",
     "COIN"
    ],
-   "letzte_aenderung": "2026-12-13"
+   "letzte_aenderung": "2026-12-14"
   },
   {
    "name": "Lobby-Kampf um KI-Regulierung",
    "seit": "2026-12-12",
    "status": "neu",
-   "zusammenfassung": "Nvidia und Microsoft lobbyieren gegen geplante US-Einschränkungen für offene KI-Modelle.",
+   "zusammenfassung": "Nvidia und Microsoft lobbyieren gegen geplante US-Einschränkungen für offene KI-Modelle. TRACE Act (09.12.) würde Plattformen zur Meldung von Nutzern verpflichten.",
    "bedeutung": "Regulierungen könnten das Geschäftsmodell von Nvidia (80 % Firmennutzung offener Modelle) gefährden.",
    "beobachten": "Gesetzesentwürfe im US-Kongress zu KI-Beschränkungen.",
    "betrifft": [
@@ -113,57 +113,98 @@
     "MSFT"
    ],
    "letzte_aenderung": "2026-12-13"
+  },
+  {
+   "name": "G20: Trump-Xi zu Zöllen und Seltenen Erden",
+   "seit": "2026-12-14",
+   "status": "neu",
+   "zusammenfassung": "Trump und Xi treffen sich heute beim G20-Gipfel in Florida. Engpässe bei Seltenen Erden könnten Nvidia bedrohen. Vietnam will Zölle auf US-Industriegüter auf null senken.",
+   "bedeutung": "Zölle und Engpässe bei Seltenen Erden können Chip-Produktion und Lieferketten stören.",
+   "beobachten": "Ergebnis des G20-Treffens; Zollpause endet 01.01.2027.",
+   "betrifft": [
+    "NVDA",
+    "TSM",
+    "ASML"
+   ],
+   "letzte_aenderung": "2026-12-14"
+  },
+  {
+   "name": "Krypto in US-Rentenplänen",
+   "seit": "2026-12-13",
+   "status": "neu",
+   "zusammenfassung": "US-Arbeitsministerium schafft Regel, die ab Februar 2027 Krypto in Rentenpläne ermöglichen könnte. Senatorin Lummis fordert Kauf von 1 Million Bitcoin durch die USA.",
+   "bedeutung": "Öffnung des 10,8 Billionen $-Rentenmarkts könnte langfristige Nachfrage nach Krypto schaffen.",
+   "beobachten": "Umsetzung der Regel ab Februar 2027; Senatorin Lummis fordert 1 Million Bitcoin-Kauf durch USA.",
+   "betrifft": [
+    "Bitcoin",
+    "COIN",
+    "MSTR"
+   ],
+   "letzte_aenderung": "2026-12-14"
+  },
+  {
+   "name": "Strategy: Rückkäufe vor Bitcoin-Käufen",
+   "seit": "2026-12-13",
+   "status": "neu",
+   "zusammenfassung": "Strategy gab im Q4 2,02 Mrd. $ für Rückkäufe von Vorzugsaktien aus, nur 378 Mio. $ für Bitcoin. Saylor signalisiert weitere Käufe trotz 23 Mrd. $ unrealisierter Verluste.",
+   "bedeutung": "Strategy priorisiert Vorzugsaktien-Rückkäufe vor Bitcoin-Käufen, was Finanzierungsrisiken erhöht.",
+   "beobachten": "Weitere Quartalszahlen von Strategy; Bitcoin-Kaufankündigungen von Saylor.",
+   "betrifft": [
+    "MSTR",
+    "Bitcoin"
+   ],
+   "letzte_aenderung": "2026-12-14"
   }
  ],
  "profile": [
   {
    "wert": "Bitcoin",
-   "trend": "Stagnation um 47.600 $ (44.464 €), ca. 59 % unter Allzeithoch bei extremem Angst-Index (7).",
-   "geschichte": "Nach wochenlangem Absturz zeigen ETFs erste Zuflüsse (571 Mio. $), doch der Verkaufsdruck durch Großinvestoren (2 Mrd. $) bleibt hoch. Michael Saylor verteidigt die Verschlüsselung gegen Quanten-Sorgen, während Strategy wieder Käufe tätigt.",
-   "risiken": "Zinswarnungen der Fed, starker Dollar und potenzielle Quanten-Unsicherheit.",
-   "chancen": "Extremer Angst-Index (7) und überverkaufter RSI (30) gelten historisch oft als Bodensignale."
+   "trend": "Stagnation um 47.600 $ (43.948 €), ca. 59 % unter Allzeithoch bei extremem Angst-Index (6).",
+   "geschichte": "Bitcoin beendete eine neunwöchige Verlustserie mit fast 3 % Wochenplus. ETFs verzeichneten 571 Mio. $ Zuflüsse nach sechs Wochen Abflüssen, doch Großinvestoren verkauften gleichzeitig über 2 Mrd. $. Halter zogen 30 Mrd. $ aus quantenanfälligen Adressen ab.",
+   "risiken": "Zinswarnungen der Fed, starker Dollar (achte Gewinnwoche) und potenzielle Quanten-Unsicherheit belasten weiter.",
+   "chancen": "Extremer Angst-Index (6) und überverkaufter RSI (30) gelten historisch oft als Bodensignale; ETF-Zuflüsse kehren zurück."
   },
   {
    "wert": "NVDA",
-   "trend": "127,53 $, extrem volatil, 46,6 % unter Hoch.",
-   "geschichte": "Massive Finanzgarantien (118 Mrd. $) für Kundenprojekte schüren Sorgen vor einer Kreditblase. Steve Eisman warnt vor zirkulärer Finanzierung ohne echten wirtschaftlichen Burggraben.",
-   "risiken": "Regulierung offener KI-Modelle und Ausfallrisiken bei Großkunden wie OpenAI.",
+   "trend": "127,53 $, tiefster Stand des Jahres, 46,6 % unter Hoch.",
+   "geschichte": "Nvidia erreichte am 11.12. den tiefsten Kurs des Jahres trotz Umsatzverdoppelung. Massive Finanzgarantien (118 Mrd. $) für Kundenprojekte schüren Sorgen vor einer Kreditblase. Oracle- und Micron-Zahlen gelten als Gradmesser.",
+   "risiken": "Regulierung offener KI-Modelle und Ausfallrisiken bei Großkunden wie OpenAI; Engpässe bei Seltenen Erden aus China.",
    "chancen": "Niedriges KGV (13,7) bei extrem hohen Margen, falls die KI-Nachfrage die Kreditrisiken überlebt."
   },
   {
    "wert": "MSFT",
    "trend": "439,91 $, nahe am überverkauften Bereich (RSI 33).",
-   "geschichte": "Lobbyiert aktiv für freie KI-Modelle; der extrem niedrige Free Cashflow (3 Mrd. $) bei hohen Investitionen bleibt ein Fokus der Anleger.",
-   "risiken": "Kreditklemme im KI-Sektor könnte Investitionen bremsen.",
-   "chancen": "Dominante Stellung im Software-KI-Bereich; hohe operative Margen von 47 %."
+   "geschichte": "Lobbyiert aktiv für freie KI-Modelle; der extrem niedrige Free Cashflow (3 Mrd. $) bei hohen Investitionen bleibt ein Fokus der Anleger. 11 SEC-Insidermeldungen ohne Warnsignal.",
+   "risiken": "Kreditklemme im KI-Sektor könnte Investitionen bremsen; Wachstumsverlangsamung 2027 erwartet (Slok).",
+   "chancen": "Dominante Stellung im Software-KI-Bereich; hohe operative Margen von 47 %; sinkende Rechenkosten stützen Azure-Margen."
   },
   {
    "wert": "COIN",
    "trend": "97,53 $, im Monat -28,4 %.",
-   "geschichte": "Juristischer Sieg in Washington (4 Mio. $-Strafe aufgehoben); plant umfassenden Quantenschutz für Bestände bis 2027.",
-   "risiken": "Abhängigkeit vom Bitcoin-Volumen; Konkurrenz durch Stablecoins.",
-   "chancen": "Starker Free Cashflow (3,7 Mrd. $) bietet Puffer im Krypto-Winter."
+   "geschichte": "Juristischer Sieg in Washington (4 Mio. $-Strafe aufgehoben); plant umfassenden Quantenschutz für Bestände bis 2027. Abhängigkeit vom Bitcoin-Volumen belastet.",
+   "risiken": "Abhängigkeit vom Bitcoin-Volumen; Konkurrenz durch Stablecoins; Nettomarge -12,9 %.",
+   "chancen": "Starker Free Cashflow (3,7 Mrd. $) bietet Puffer im Krypto-Winter; plant Quantenschutz für 85 % der Bestände bis 2027."
   },
   {
    "wert": "JPM",
    "trend": "302,90 $, leichter Rückgang im Sog des Marktes.",
    "geschichte": "CEO Jamie Dimon signalisiert Vorsicht und ist aus vielen Rechenzentrum-Finanzierungen ausgestiegen. Acht Großbanken technisch im Bärenmarkt.",
-   "risiken": "Systemische Risiken durch KI-Schuldenkrise.",
-   "chancen": "Defensive Aufstellung durch rechtzeitigen Rückzug aus riskanten Tech-Deals."
+   "risiken": "Systemische Risiken durch KI-Schuldenkrise; Cashflow-Kennzahl bei Banken wenig aussagekräftig.",
+   "chancen": "Defensive Aufstellung durch rechtzeitigen Rückzug aus riskanten Tech-Deals; KGV 12,7 attraktiv."
   },
   {
    "wert": "MSTR",
    "trend": "60,16 $, fällt deutlich stärker als Bitcoin (-50,8 % im Monat).",
-   "geschichte": "Michael Saylor hat die Bitcoin-Käufe nach zehn Wochen Pause wieder aufgenommen. Buchverluste betragen weiterhin über 24 Mrd. $.",
-   "risiken": "Hohe Zinslast auf Vorzugsaktien und drohende Zwangsverkäufe bei weiterem BTC-Verfall.",
-   "chancen": "Extremer Hebel auf eine potenzielle Bitcoin-Erholung."
+   "geschichte": "Michael Saylor hat die Bitcoin-Käufe nach zehn Wochen Pause wieder aufgenommen. Im Q4 wurden 2,02 Mrd. $ für Vorzugsaktien-Rückkäufe ausgegeben, nur 378 Mio. $ für Bitcoin. Buchverluste über 23 Mrd. $.",
+   "risiken": "Hohe Zinslast auf Vorzugsaktien und drohende Zwangsverkäufe bei weiterem BTC-Verfall; Free Cashflow -3,2 Mrd. $.",
+   "chancen": "Extremer Hebel auf eine potenzielle Bitcoin-Erholung; Saylor signalisiert weitere Käufe."
   },
   {
    "wert": "META",
    "trend": "687,34 $, RSI 80,2 (stark überkauft).",
-   "geschichte": "Relative Stärke im Tech-Sektor, wird jedoch als potenzieller Teil einer KI-Blase (Gensler) kritisch beäugt.",
-   "risiken": "Hoher RSI signalisiert kurzfristiges Korrekturpotenzial.",
-   "chancen": "Sehr starker Cashflow-zu-Gewinn (1,77)."
+   "geschichte": "Relative Stärke im Tech-Sektor, wird jedoch als potenzieller Teil einer KI-Blase (Gensler) kritisch beäugt. Kurs stieg in drei Wochen um 23 %.",
+   "risiken": "Hoher RSI (80,2) signalisiert kurzfristiges Korrekturpotenzial; Lobby-Kampf um KI-Regulierung betrifft Meta stark.",
+   "chancen": "Sehr starker Cashflow-zu-Gewinn (1,77); kündigte 2-zu-1-Aktiensplit an."
   }
  ],
  "termine": [
@@ -173,7 +214,7 @@
   },
   {
    "datum": "2026-12-14",
-   "was": "G20-Gipfel Mar-a-Lago: Trump-Xi Treffen zu Zöllen erwartet"
+   "was": "G20-Gipfel Mar-a-Lago: Trump-Xi Treffen zu Zöllen und Seltenen Erden"
   },
   {
    "datum": "2026-12-17",
@@ -186,17 +227,23 @@
   {
    "datum": "2027-01-01",
    "was": "Ende der Zollpause USA-China"
+  },
+  {
+   "datum": "2027-02-01",
+   "was": "Neue Regel: Krypto in US-Rentenplänen möglich"
   }
  ],
  "lernnotizen": [
   "Value-Aktien schlagen Wachstumsaktien in der aktuellen Zinsangst-Phase massiv, ein Muster wie im Jahr 2000.",
   "Zirkuläre Finanzierung (Hersteller finanziert Kunden) wird vom Markt als Warnsignal für eine KI-Blase gewertet (Eisman).",
   "Positive Bitcoin-ETF-Wochenzuflüsse verhindern keinen Kursrutsch, wenn Großinvestoren gleichzeitig Milliarden abstoßen.",
-  "Die Unabhängigkeit der Fed wird durch Trumps tägliche Angriffe (‚Marktkiller‘) zu einem politischen Risikofaktor.",
+  "Die Unabhängigkeit der Fed wird durch Trumps tägliche Angriffe (‚Marktkiller') zu einem politischen Risikofaktor.",
   "Anleiherenditen können trotz Leitzinserhöhungen sinken, wenn der Markt eine spätere Rezession einpreist.",
   "Quanten-Angst ist ein psychologischer Faktor, der Bitcoin-Erholungen bisher bei ca. 49.000 $ deckelt.",
   "Der US-Haushaltssieg (Shutdown-Abwendung) verpuffte wirkungslos gegenüber der Zinsangst.",
-  "Ölfirmen wie Exxon reagieren extrem sensibel auf Iran-Meldungen, auch wenn diese noch unbestätigt sind."
+  "Ölfirmen wie Exxon reagieren extrem sensibel auf Iran-Meldungen, auch wenn diese noch unbestätigt sind.",
+  "Eine neunwöchige Bitcoin-Verlustserie endete 2022 mit weiteren 40 % Verlust – historische Muster sind keine Garantie.",
+  "Fed-Gouverneure können politischen Druck (Trump-E-Mails) öffentlich ignorieren, was die Unabhängigkeit stärkt."
  ],
- "stand": "2026-12-13"
+ "stand": "2026-12-14"
 }
