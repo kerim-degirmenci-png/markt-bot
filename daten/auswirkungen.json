@@ -2,41 +2,41 @@
  {
   "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
   "status": "fortgeschrieben",
-  "ausloeser": "Waller sagte, er habe Trumps E-Mail mit der Forderung nach Zinssenkungen gelöscht. Der Fall Lisa Cook könnte Fed-Chef Warsh bald zu einer Entscheidung zwingen.",
-  "was_sich_geaendert_hat": "Der politische Druck auf die Fed steigt, und der Streit um Lisa Cook könnte Warsh zu einer Entscheidung zwingen.",
-  "kette": "Die Fed hob am 9.12. auf 4,25 % an und stellte zwei weitere Erhöhungen für 2027 in Aussicht. Trump greift sie dafür offen an. Entscheidet Warsh im Fall Cook gegen Trump, könnte der Markt eine unabhängige, harte Fed einpreisen. Das könnte Dollar (Index 105,5) und Renditen (10 Jahre: 4,883 %) hoch halten. Die EZB dürfte am 17.12. auf 2,75 % erhöhen. Das belastet Aktien mit hohen Bewertungen und Schulden.",
-  "alltag": "Baufinanzierungen bleiben in Deutschland teuer. Sparer könnten etwas höhere Zinsen auf Tagesgeld bekommen.",
-  "geldanlage": "Unter Druck stehen eher Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden attraktiver.",
-  "beobachten": "Der EZB-Entscheid am 17.12. und jede Entscheidung von Warsh im Fall Cook.",
-  "wahrscheinlichkeit": "möglich",
+  "ausloeser": "Fed-Vertreter Musalem sieht „einige weitere“ Zinserhöhungen, und der Dollar-Index steigt auf ein Jahreshoch.",
+  "was_sich_geaendert_hat": "Der Dollar-Index stieg von 105,5 auf 105,9, die 10-jährige US-Rendite sank auf 4,86 %, und der S&P 500 verlor 1,15 %.",
+  "kette": "Die Fed hob am 9.12. auf 4,25 % an, und Musalem stellt weitere Schritte in Aussicht. Der Dollar-Index liegt bei 105,9, ein Jahreshoch. Das könnte Rohstoffe und Kryptowerte belasten. Gleichzeitig sank die 10-jährige Rendite auf 4,86 %, und die Zinskurve schrumpfte auf ein Zweijahrestief. Das könnte auf Wachstumssorgen hindeuten. Der S&P 500 liegt 10,7 % unter dem Hoch. Am 17.12. wird in der EZB-Sitzung eine Erhöhung auf 2,75 % erwartet.",
+  "alltag": "Baufinanzierungen bleiben in Deutschland teuer. Sparer könnten bei Tagesgeld etwas mehr Zinsen bekommen.",
+  "geldanlage": "Unter Druck stehen eher hoch bewertete Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden attraktiver.",
+  "beobachten": "Die EZB-Entscheidung am 17.12. und der Hexensabbat am 18.12. zeigen, ob die Märkte weiter nachgeben.",
+  "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-14"
+  "zuletzt": "2026-12-15"
  },
  {
   "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
   "status": "fortgeschrieben",
-  "ausloeser": "Nvidia legte Garantien von bis zu 118 Mrd. $ offen, davon 105 Mrd. $ für ein OpenAI-Projekt. Senator Schiff warnt vor einer KI-Schuldenkrise.",
-  "was_sich_geaendert_hat": "Die Nvidia-Garantien zeigen, dass Nvidia selbst Risiken der KI-Finanzierung trägt, und die Zahlen von Oracle am 14.12. werden wichtiger.",
-  "kette": "Nvidia stützt mit Garantien die Finanzierung von Kunden, die seine Chips kaufen. Fällt ein Kunde aus, könnte das Risiko auf Nvidia zurückfallen. Der Cashflow von Nvidia liegt nur beim 0,7-Fachen des Gewinns. Die Aktie steht bei 127,53 $, 46,6 % unter dem Hoch. Enttäuscht Oracle am 14.12., könnte die Sorge vor einer Kreditklemme bei KI-Projekten wachsen.",
-  "alltag": "Direkt spürt das kaum jemand. Sparpläne und ETFs auf den Nasdaq könnten aber schwanken.",
-  "geldanlage": "Belastet werden könnten Oracle, Nvidia und Microsoft. Gold und defensive Werte könnten relativ besser dastehen.",
-  "beobachten": "Oracle-Zahlen am 14.12., vor allem Free Cashflow und OpenAI-Aufträge.",
+  "ausloeser": "Oracle übertraf die Erwartungen, erwartet aber für die zweite Hälfte des Geschäftsjahrs etwa -5 Mrd. $ Free Cashflow.",
+  "was_sich_geaendert_hat": "Der befürchtete Fehlschlag blieb aus, die Aktie stieg nachbörslich um rund 4 %, doch der negative Cashflow bleibt.",
+  "kette": "Oracle meldete mehr Umsatz und Gewinn als erwartet und hob den Gewinnausblick auf mehr als 8,10 $ je Aktie. Das stützt die Nachfrage nach KI-Rechenleistung und damit nach Chips. Zugleich kostet der Ausbau Geld: Etwa -5 Mrd. $ Free Cashflow sind für die zweite Jahreshälfte angekündigt. Das Geld muss über Schulden kommen, und für 2027 werden bis zu 2,4 Billionen $ neue US-Unternehmensanleihen erwartet. Steigende Zinsen könnten diese Finanzierung verteuern. Die Cloud-Zahlen (80 % oder 146 %) sind widersprüchlich und nicht geklärt.",
+  "alltag": "Direkt spürt das kaum jemand. Sparpläne und ETFs auf den Nasdaq könnten aber weiter schwanken.",
+  "geldanlage": "Oracle könnte kurzfristig stützen, ebenso Chipwerte wie ASML und TSMC. Nvidia bleibt wegen Finanzierungs- und Kontrollsorgen anfällig.",
+  "beobachten": "Entscheidend ist, ob Oracle-Anleihen und die Nvidia-Aktie (Marke 125 $) in den nächsten Tagen stabil bleiben.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-13"
+  "zuletzt": "2026-12-15"
  },
  {
   "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
   "status": "fortgeschrieben",
-  "ausloeser": "Strategy gab im vierten Quartal 2,02 Mrd. $ für Rückkäufe von Vorzugsaktien aus, aber nur 378,3 Mio. $ für Bitcoin.",
-  "was_sich_geaendert_hat": "Die ETFs hatten erstmals seit sechs Wochen Zuflüsse (570,9 Mio. $), doch Strategy steckt sein Geld vor allem in Rückkäufe statt in Bitcoin.",
-  "kette": "Strategy braucht Geld, um die Vorzugsaktien (STRC) zu stützen. Laut The Block gingen rund 92 % des Geldes aus Aktienverkäufen in der Woche bis 6.12. in STRC-Rückkäufe. Bitcoin bekommt davon nur einen kleinen Teil. Der größte Einzelkäufer fällt damit als Stütze eher aus. Das Handelsvolumen liegt nur beim 0,46-Fachen des 50-Tage-Schnitts, deshalb könnten wenige Verkäufe den Kurs stark bewegen. Der unrealisierte Verlust von 23,55 Mrd. $ und der negative Free Cashflow (-3,24 Mrd. $) könnten den Druck erhöhen, falls Bitcoin weiter fällt.",
-  "alltag": "Im Alltag ändert sich für die meisten wenig. Wer Bitcoin-Sparpläne hat, muss weiter mit starken Schwankungen rechnen.",
-  "geldanlage": "Strategy (MSTR, im Monat -50,8 %) und Bitcoin sind am stärksten betroffen. Die ETF-Zuflüsse könnten Bitcoin stützen, Coinbase hängt am Handelsvolumen.",
-  "beobachten": "Ob Strategy in den nächsten Meldungen wieder deutlich mehr als die 378,3 Mio. $ in Bitcoin steckt und ob Bitcoin über die Marke von etwa 49.000 $ kommt.",
+  "ausloeser": "Bitcoin fiel am 14.12. auf 45.000 $, und Strategy kaufte nur 500 Bitcoin, erhöhte aber den Rückkaufrahmen auf 5 Mrd. $.",
+  "was_sich_geaendert_hat": "Der Kurs fiel auf den tiefsten Stand seit 6.12., der Rückkaufrahmen stieg erneut, und der Angst-Index liegt bei 5.",
+  "kette": "Bitcoin fiel wegen Aktienverlusten und erzwungener Verkäufe gehebelter Wetten auf 45.000 $, in Euro 42.251 €. Strategy kauft nur 500 Bitcoin und stärkt zugleich die Vorzugsaktien-Rückkäufe (Rahmen 5 Mrd. $). Im vierten Quartal flossen 2,02 Mrd. $ in Rückkäufe, aber nur 378 Mio. $ in Bitcoin. So fällt der größte Einzelkäufer als Stütze weitgehend aus. Das Handelsvolumen ist dünn (0,44 des 50-Tage-Schnitts), daher könnten wenige Verkäufe den Kurs stark bewegen. Die ETF-Zuflüsse von 571 Mio. $ könnten gegenhalten.",
+  "alltag": "Für die meisten ändert sich im Alltag wenig. Wer Bitcoin-Sparpläne hat, muss mit starken Schwankungen rechnen.",
+  "geldanlage": "Strategy (Aktie 59,05 $, im Monat -48,4 %) und Bitcoin sind am stärksten betroffen. ETF-Zuflüsse könnten Bitcoin stützen. Coinbase hängt am Handelsvolumen.",
+  "beobachten": "Fällt Bitcoin nachhaltig unter 45.000 $ oder drehen die ETF-Zuflüsse wieder ins Minus, wäre das ein Warnsignal.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-14"
+  "zuletzt": "2026-12-15"
  },
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
@@ -63,5 +63,18 @@
   "wahrscheinlichkeit": "eher unwahrscheinlich",
   "seit": "2026-12-14",
   "zuletzt": "2026-12-14"
+ },
+ {
+  "titel": "Handelsabkommen mit Vietnam und Indien vor Trump-Xi-Treffen",
+  "status": "neu",
+  "ausloeser": "Die USA unterzeichneten Handelsabkommen mit Vietnam und Indien, und die Zollpause mit China endet am 1.1.2027.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Vietnam streicht fast alle Zölle auf US-Waren und kauft Boeing-Flugzeuge. Der von Trump genannte Wert des Indien-Abkommens (500 Mrd. $) ist nicht unabhängig belegt. Die USA stärken damit ihre Position vor den Gesprächen mit Xi über Zölle und Seltene Erden. Die Zollpause mit China endet am 1.1.2027. Die NYT erwartet, dass Trump weitere Zölle gegen China, Kanada und die EU androht. Das könnte die Inflation und die Unsicherheit für Exporteure wie in Deutschland erhöhen.",
+  "alltag": "Neue Zolldrohungen gegen die EU könnten deutsche Exportjobs und Preise für Importwaren betreffen. Direkt ändert sich kurzfristig wenig.",
+  "geldanlage": "Boeing und Exportwerte könnten profitieren, europäische Exporteure und Chipwerte mit China-Bezug wären bei Zollstreit anfällig. Gold könnte bei Eskalation gefragt sein.",
+  "beobachten": "Das Ergebnis des Trump-Xi-Treffens und jede Zolldrohung gegen die EU vor dem 1.1.2027.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-15",
+  "zuletzt": "2026-12-15"
  }
 ]
