@@ -7,7 +7,8 @@ url = "https://kerim-degirmenci-png.github.io/markt-bot/"  # Link in der Mail (s
 [zeitplan]
 zeitzone = "Europe/Berlin"
 mail_uhrzeit = "07:30"        # um diese Uhrzeit geht die Mail raus
-frueheste_erstellung = "03:00" # ab hier darf erstellt werden; der Versand wartet bis mail_uhrzeit
+erstellung_uhrzeit = "07:00"   # erst dann Nachrichten holen und Bericht schreiben (dauert 5-15 Minuten)
+frueheste_erstellung = "03:00" # Läufe vor dieser Uhrzeit tun nichts; spätere warten bis erstellung_uhrzeit
                                 # (GitHub startet geplante Läufe oft 1-2 Stunden zu spät)
 
 [ki]

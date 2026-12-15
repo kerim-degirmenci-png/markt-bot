@@ -191,8 +191,18 @@ def heute_laden(heute: dt.date) -> dict | None:
         return None
 
 
+def _warten_bis(cfg: dict, ziel: dt.datetime, zweck: str) -> None:
+    sekunden = (ziel - jetzt_lokal(cfg)).total_seconds()
+    if sekunden > 0:
+        log.info("Warte %.0f Minuten bis %s Uhr (%s).", sekunden / 60, ziel.strftime("%H:%M"), zweck)
+        time.sleep(sekunden)
+
+
 def zeitplan_lauf(cfg: dict, mit_ki: bool = True) -> int:
-    """Für Cloud und Windows-Aufgabenplanung: genau eine Mail pro Tag, um 07:30, sonst nachholen."""
+    """Für Cloud und Windows-Aufgabenplanung: genau eine Mail pro Tag, um 07:30, sonst nachholen.
+
+    Startet der Lauf früh, wartet er erst bis `erstellung_uhrzeit`, damit der Bericht frische Nachrichten enthält.
+    """
     jetzt = jetzt_lokal(cfg)
     heute = jetzt.date()
     st = status_lesen()
@@ -209,14 +219,13 @@ def zeitplan_lauf(cfg: dict, mit_ki: bool = True) -> int:
     verspaetet = jetzt > ziel + dt.timedelta(minutes=30)
     tag = heute_laden(heute)
     if not tag:
+        start = _uhrzeit(cfg["zeitplan"].get("erstellung_uhrzeit", "07:00"))
+        _warten_bis(cfg, jetzt.replace(hour=start.hour, minute=start.minute, second=0, microsecond=0), "Bericht erstellen")
         tag = erstellen(cfg, heute, mit_ki, verspaetet)
     elif verspaetet:
         tag["verspaetet"] = True
 
-    warten = (ziel - jetzt_lokal(cfg)).total_seconds()
-    if warten > 0:
-        log.info("Bericht ist fertig. Warte %.0f Minuten bis %s Uhr.", warten / 60, mail_zeit.strftime("%H:%M"))
-        time.sleep(warten)
+    _warten_bis(cfg, ziel, "Mail senden")
 
     fehler = verschicken(tag)
     if fehler:

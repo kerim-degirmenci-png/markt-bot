@@ -140,7 +140,12 @@ def zeitplan(monkeypatch, tmp_path):
     monkeypatch.setattr(ablauf, "erstellen", lambda cfg, heute, mit_ki, verspaetet: erstellt.append(verspaetet) or
                         {"datum": heute.isoformat(), "bericht": {}, "verspaetet": verspaetet})
     monkeypatch.setattr(ablauf, "verschicken", lambda tag: gesendet.append(tag["verspaetet"]) or [])
-    monkeypatch.setattr(ablauf.time, "sleep", lambda s: geschlafen.append(s))
+
+    def schlafen(s):
+        geschlafen.append(s)
+        uhr.t += dt.timedelta(seconds=s)
+
+    monkeypatch.setattr(ablauf.time, "sleep", schlafen)
     return uhr, erstellt, gesendet, geschlafen
 
 
@@ -160,7 +165,7 @@ def test_zeitplan_wartet_bis_0730_und_sendet_nur_einmal(zeitplan):
     uhr, erstellt, gesendet, geschlafen = zeitplan
     uhr.t = berlin(6, 50)
     ablauf.zeitplan_lauf(config.einstellungen())
-    assert gesendet == [False] and round(geschlafen[0]) == 40 * 60
+    assert gesendet == [False] and round(sum(geschlafen)) == 40 * 60
     uhr.t = berlin(7, 50)  # zweiter Lauf am selben Tag
     ablauf.zeitplan_lauf(config.einstellungen())
     assert gesendet == [False] and len(erstellt) == 1
@@ -341,7 +346,16 @@ def test_zeitplan_frueher_start_wartet(zeitplan):
     uhr, erstellt, gesendet, geschlafen = zeitplan
     uhr.t = berlin(3, 10)
     ablauf.zeitplan_lauf(config.einstellungen())
-    assert erstellt == [False] and gesendet == [False] and round(geschlafen[0]) == (4 * 60 + 20) * 60
+    # erst bis 07:00 warten, dann mit frischen Nachrichten erstellen, dann bis 07:30 warten und senden
+    assert erstellt == [False] and gesendet == [False]
+    assert [round(x / 60) for x in geschlafen] == [3 * 60 + 50, 30]
+
+
+def test_workflow_laedt_neuesten_stand():
+    """Ein wartender Ersatzlauf muss sehen, dass die Mail schon raus ist (sonst kommen zwei Mails)."""
+    wf = (Path(__file__).parent.parent / ".github/workflows/taeglich.yml").read_text(encoding="utf-8")
+    nach_checkout = wf.split("uses: actions/checkout@v4", 1)[1].split("- uses:", 1)[0]
+    assert "ref: ${{ github.ref_name }}" in nach_checkout
 
 
 def test_kosten_rechnung():

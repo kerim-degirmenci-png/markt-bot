@@ -1,7 +1,7 @@
 # Läuft jeden Morgen in der GitHub-Cloud (kostenlos), auch wenn dein PC aus ist.
 # GitHub rechnet in UTC und startet geplante Läufe oft 1-2 Stunden zu spät. Deshalb startet der erste Lauf
-# schon um 03:00 (Winter) bzw. 04:00 (Sommer) deutscher Zeit: Er erstellt den Bericht und wartet mit dem
-# Versand bis 07:30. Die späteren Startzeiten sind Reserve: Ist die Mail schon raus, tun sie nichts;
+# schon um 03:00 (Winter) bzw. 04:00 (Sommer) deutscher Zeit: Er wartet bis 07:00, erstellt dann den Bericht
+# mit frischen Nachrichten und sendet um 07:30. Die späteren Startzeiten sind Reserve: Ist die Mail schon raus, tun sie nichts;
 # fällt der erste Lauf aus, holen sie ihn nach. Pro Tag kommt genau eine Mail.
 name: Täglicher Marktbericht
 
@@ -32,7 +32,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330   # Warten bis 07:30 kann bis zu 4,5 Stunden dauern
     steps:
+      # ref: neuester Stand beim Start des Laufs. Ohne ref nimmt GitHub den Stand vom Auslösezeitpunkt; ein
+      # Ersatzlauf, der hinter dem ersten gewartet hat, wüsste dann nicht, dass die Mail schon raus ist.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
