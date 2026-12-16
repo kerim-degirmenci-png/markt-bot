@@ -2,15 +2,15 @@
  {
   "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
   "status": "fortgeschrieben",
-  "ausloeser": "Fed-Vertreter Musalem sieht „einige weitere“ Zinserhöhungen, und der Dollar-Index steigt auf ein Jahreshoch.",
-  "was_sich_geaendert_hat": "Der Dollar-Index stieg von 105,5 auf 105,9, die 10-jährige US-Rendite sank auf 4,86 %, und der S&P 500 verlor 1,15 %.",
-  "kette": "Die Fed hob am 9.12. auf 4,25 % an, und Musalem stellt weitere Schritte in Aussicht. Der Dollar-Index liegt bei 105,9, ein Jahreshoch. Das könnte Rohstoffe und Kryptowerte belasten. Gleichzeitig sank die 10-jährige Rendite auf 4,86 %, und die Zinskurve schrumpfte auf ein Zweijahrestief. Das könnte auf Wachstumssorgen hindeuten. Der S&P 500 liegt 10,7 % unter dem Hoch. Am 17.12. wird in der EZB-Sitzung eine Erhöhung auf 2,75 % erwartet.",
-  "alltag": "Baufinanzierungen bleiben in Deutschland teuer. Sparer könnten bei Tagesgeld etwas mehr Zinsen bekommen.",
-  "geldanlage": "Unter Druck stehen eher hoch bewertete Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden attraktiver.",
-  "beobachten": "Die EZB-Entscheidung am 17.12. und der Hexensabbat am 18.12. zeigen, ob die Märkte weiter nachgeben.",
+  "ausloeser": "NY-Fed-Präsident Williams rechnet mit weiterer Straffung 2027 und sieht das 2-%-Ziel erst 2029.",
+  "was_sich_geaendert_hat": "Nach Musalem stellt nun auch Williams weitere Erhöhungen in Aussicht, der S&P 500 fiel am Tag um 1,15 %.",
+  "kette": "Williams spricht von \"some further tightening\" und einem Inflationsziel erst 2029. Damit rechnet der Markt mit länger hohen Zinsen. Der Dollar-Index steigt auf 105,92, der VIX auf 24,61. Das belastet hoch bewertete Tech-Werte, und der S&P 500 liegt 10,7 % unter dem Hoch. Am 17.12. erwartet der Markt von der EZB eine Erhöhung auf 2,75 %, was den Druck in Europa erhöhen könnte.",
+  "alltag": "Baufinanzierungen könnten teuer bleiben. Sparer könnten bei Tagesgeld etwas mehr Zinsen bekommen.",
+  "geldanlage": "Unter Druck stehen eher Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden relativ attraktiver, Gold legte zuletzt um 1,3 % zu.",
+  "beobachten": "EZB-Entscheid am 17.12. und ob die US-10-Jahres-Rendite wieder deutlich über 4,86 % steigt.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-15"
+  "zuletzt": "2026-12-16"
  },
  {
   "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
@@ -28,15 +28,15 @@
  {
   "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
   "status": "fortgeschrieben",
-  "ausloeser": "Bitcoin fiel am 14.12. auf 45.000 $, und Strategy kaufte nur 500 Bitcoin, erhöhte aber den Rückkaufrahmen auf 5 Mrd. $.",
-  "was_sich_geaendert_hat": "Der Kurs fiel auf den tiefsten Stand seit 6.12., der Rückkaufrahmen stieg erneut, und der Angst-Index liegt bei 5.",
-  "kette": "Bitcoin fiel wegen Aktienverlusten und erzwungener Verkäufe gehebelter Wetten auf 45.000 $, in Euro 42.251 €. Strategy kauft nur 500 Bitcoin und stärkt zugleich die Vorzugsaktien-Rückkäufe (Rahmen 5 Mrd. $). Im vierten Quartal flossen 2,02 Mrd. $ in Rückkäufe, aber nur 378 Mio. $ in Bitcoin. So fällt der größte Einzelkäufer als Stütze weitgehend aus. Das Handelsvolumen ist dünn (0,44 des 50-Tage-Schnitts), daher könnten wenige Verkäufe den Kurs stark bewegen. Die ETF-Zuflüsse von 571 Mio. $ könnten gegenhalten.",
+  "ausloeser": "Bitcoin-ETFs hatten am Montag Abflüsse von rund 289 Mio. $.",
+  "was_sich_geaendert_hat": "Die Zuflüsse von 571 Mio. $ sind teils wieder aufgezehrt, Bitcoin liegt bei 41.657 € statt 42.251 €.",
+  "kette": "Die Abflüsse nehmen der Erholung die Stütze. Strategy kauft kaum noch (500 Bitcoin) und finanziert Rückkäufe. Der starke Dollar belastet zusätzlich. Der RSI von 27,3 und der Angst-Index von 6 zeigen Überverkauf. Das Volumen liegt aber unter dem 50-Tage-Schnitt, sodass wenige Verkäufe den Kurs bewegen könnten. Glassnode sieht Kaufaufträge bei 38.000 bis 41.000 $ und warnt vor einem erneuten Test des Tiefs.",
   "alltag": "Für die meisten ändert sich im Alltag wenig. Wer Bitcoin-Sparpläne hat, muss mit starken Schwankungen rechnen.",
-  "geldanlage": "Strategy (Aktie 59,05 $, im Monat -48,4 %) und Bitcoin sind am stärksten betroffen. ETF-Zuflüsse könnten Bitcoin stützen. Coinbase hängt am Handelsvolumen.",
-  "beobachten": "Fällt Bitcoin nachhaltig unter 45.000 $ oder drehen die ETF-Zuflüsse wieder ins Minus, wäre das ein Warnsignal.",
-  "wahrscheinlichkeit": "möglich",
+  "geldanlage": "Bitcoin, Strategy (59,05 $) und Coinbase sind am stärksten betroffen. Eine Gegenbewegung wäre bei extremer Angst möglich, aber nicht sicher.",
+  "beobachten": "Ob die ETF-Flüsse wieder drehen und ob Bitcoin die Zone von 38.000 bis 41.000 $ erreicht.",
+  "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-15"
+  "zuletzt": "2026-12-16"
  },
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
@@ -76,5 +76,18 @@
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-15",
   "zuletzt": "2026-12-15"
+ },
+ {
+  "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
+  "status": "neu",
+  "ausloeser": "Nvidia stoppt KI-Chip-Lieferungen nach China, und die Generalstaatsanwaltschaft New York untersucht den Konzern.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Nvidia verzichtet freiwillig auf China-Umsatz. Laut IntelliNews hatten ByteDance, Alibaba und Tencent für über 35 Mrd. $ bestellt (Medienquelle). Die Aktie fiel auf 123,62 $, 48,2 % unter das Hoch. Dazu kommen die Untersuchung und Fragen zur Finanzierung von Kunden wie Oracle. Das könnte Zulieferer wie TSMC und ASML mitziehen, die schon 33 bis 36 % unter ihren Hochs liegen. Auch die Anhörung von Handelsminister Lutnick könnte neue Schlagzeilen bringen.",
+  "alltag": "Direkt spürt das kaum jemand. Wer Nasdaq- oder Welt-ETFs besitzt, sieht aber größere Schwankungen, weil Nvidia dort stark gewichtet ist.",
+  "geldanlage": "Nvidia, TSMC und ASML sind am stärksten betroffen. Microsoft könnte als Cloud-Anbieter mit solider Bilanz relativ stabiler sein, ist aber ebenfalls überverkauft.",
+  "beobachten": "Ob Nvidia unter 123 $ schließt und was Lutnick im Senat zu den China-Chips sagt.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-16",
+  "zuletzt": "2026-12-16"
  }
 ]
