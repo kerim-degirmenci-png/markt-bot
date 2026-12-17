@@ -2,15 +2,15 @@
  {
   "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
   "status": "fortgeschrieben",
-  "ausloeser": "NY-Fed-Präsident Williams rechnet mit weiterer Straffung 2027 und sieht das 2-%-Ziel erst 2029.",
-  "was_sich_geaendert_hat": "Nach Musalem stellt nun auch Williams weitere Erhöhungen in Aussicht, der S&P 500 fiel am Tag um 1,15 %.",
-  "kette": "Williams spricht von \"some further tightening\" und einem Inflationsziel erst 2029. Damit rechnet der Markt mit länger hohen Zinsen. Der Dollar-Index steigt auf 105,92, der VIX auf 24,61. Das belastet hoch bewertete Tech-Werte, und der S&P 500 liegt 10,7 % unter dem Hoch. Am 17.12. erwartet der Markt von der EZB eine Erhöhung auf 2,75 %, was den Druck in Europa erhöhen könnte.",
+  "ausloeser": "Heute entscheidet die EZB, morgen ist der große Verfallstag. Der Dollar-Index steht mit 106,62 auf dem Jahreshoch.",
+  "was_sich_geaendert_hat": "Der Dollar-Index stieg von 105,92 auf 106,62, und die EZB-Entscheidung steht heute an. Mit Hernández de Cos ist ein eher lockerer Nachfolger für Lagarde bestimmt.",
+  "kette": "Erwartet wird eine EZB-Erhöhung auf 2,75 %. Der starke Dollar (+0,85 % am Tag) und die US-Rendite von 4,895 % belasten Aktien und Bitcoin. Hernández de Cos folgt erst im Februar, die Entscheidung heute ändert er nicht. Er könnte den Markt aber auf eine mildere Linie später hoffen lassen. Morgen könnte der Verfallstag die Kurse zusätzlich stark schwanken lassen.",
   "alltag": "Baufinanzierungen könnten teuer bleiben. Sparer könnten bei Tagesgeld etwas mehr Zinsen bekommen.",
-  "geldanlage": "Unter Druck stehen eher Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden relativ attraktiver, Gold legte zuletzt um 1,3 % zu.",
-  "beobachten": "EZB-Entscheid am 17.12. und ob die US-10-Jahres-Rendite wieder deutlich über 4,86 % steigt.",
+  "geldanlage": "Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin bleiben zinsempfindlich. Tagesgeld und kurze Anleihen werden relativ attraktiver.",
+  "beobachten": "Die EZB-Pressekonferenz heute und der Dollar-Index: Fällt er unter 105, lässt der Druck nach.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-16"
+  "zuletzt": "2026-12-17"
  },
  {
   "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
@@ -28,28 +28,28 @@
  {
   "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
   "status": "fortgeschrieben",
-  "ausloeser": "Bitcoin-ETFs hatten am Montag Abflüsse von rund 289 Mio. $.",
-  "was_sich_geaendert_hat": "Die Zuflüsse von 571 Mio. $ sind teils wieder aufgezehrt, Bitcoin liegt bei 41.657 € statt 42.251 €.",
-  "kette": "Die Abflüsse nehmen der Erholung die Stütze. Strategy kauft kaum noch (500 Bitcoin) und finanziert Rückkäufe. Der starke Dollar belastet zusätzlich. Der RSI von 27,3 und der Angst-Index von 6 zeigen Überverkauf. Das Volumen liegt aber unter dem 50-Tage-Schnitt, sodass wenige Verkäufe den Kurs bewegen könnten. Glassnode sieht Kaufaufträge bei 38.000 bis 41.000 $ und warnt vor einem erneuten Test des Tiefs.",
-  "alltag": "Für die meisten ändert sich im Alltag wenig. Wer Bitcoin-Sparpläne hat, muss mit starken Schwankungen rechnen.",
-  "geldanlage": "Bitcoin, Strategy (59,05 $) und Coinbase sind am stärksten betroffen. Eine Gegenbewegung wäre bei extremer Angst möglich, aber nicht sicher.",
-  "beobachten": "Ob die ETF-Flüsse wieder drehen und ob Bitcoin die Zone von 38.000 bis 41.000 $ erreicht.",
-  "wahrscheinlichkeit": "wahrscheinlich",
+  "ausloeser": "Die Bitcoin-ETFs verloren den vierten Tag in Folge Geld (250,8 Mio. $ am Dienstag), und Strategy bewegte 26.967 Bitcoin zwischen Adressen.",
+  "was_sich_geaendert_hat": "Die Abflüsse dauern vier Tage an (rund 778 Mio. $), und die Strategy-Aktie fiel auf 53,63 $, ein neues Jahrestief.",
+  "kette": "Die ETF-Abflüsse nehmen dem Kurs die Stütze. Strategy hält viel Bitcoin und hat laut Bericht zu viel der Vorzugsaktie STRC ausgegeben. Der Free Cashflow liegt bei −3,24 Mrd. $. Ein Verkauf der bewegten 26.967 Bitcoin (ca. 1,18 Mrd. $) ist nicht bestätigt. Würde Strategy verkaufen, könnte das den Kurs weiter drücken und die Angst verstärken. Der Fear & Greed Index steht bei 8, der RSI bei 25,8.",
+  "alltag": "Für die meisten ändert sich im Alltag wenig. Wer Bitcoin-Sparpläne hat, muss weiter mit starken Schwankungen rechnen.",
+  "geldanlage": "Bitcoin, Strategy und Coinbase sind am stärksten betroffen. Bei extremer Angst ist eine Gegenbewegung möglich, aber nicht sicher.",
+  "beobachten": "Ein fünfter Abflusstag oder eine Strategy-Meldung zu einem Verkauf wären ein klares Warnsignal.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-16"
+  "zuletzt": "2026-12-17"
  },
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
-  "status": "neu",
-  "ausloeser": "Der Iran meldet, drei Öltanker seien in der Straße von Hormus auf Minen gelaufen und in Brand geraten, trotz US-Begleitschutz.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Brent fiel am 11.12. um 7,9 % auf 83,04 $, der Markt hatte also Entspannung eingepreist. Die Meldung stammt von der Revolutionsgarde und ist nicht unabhängig bestätigt. Bestätigt sie sich, könnte Brent Richtung der Marke von 90 $ steigen. Das würde die Inflation (Euroraum 3,7 %) länger hoch halten, und die EZB und die Fed hätten weniger Spielraum.",
-  "alltag": "Sprit und Heizöl könnten in Deutschland wieder teurer werden. Das belastet das Haushaltsbudget im Winter.",
-  "geldanlage": "Öl und Gold könnten profitieren. Unter Druck könnten Aktien, vor allem Tech-Werte wie Nvidia, sowie Bitcoin geraten, wenn die Zinsangst steigt.",
-  "beobachten": "Brent über 90 $ gilt als Eskalationssignal, unter 80 $ als Entspannung.",
+  "status": "fortgeschrieben",
+  "ausloeser": "Laut Financial Times verstärkt der Iran die Tankerangriffe bei Hormus, Brent stieg um 3,6 % auf 86,18 $.",
+  "was_sich_geaendert_hat": "Die zuvor unbestätigte Meldung wird nun von FT und Investing.com gestützt, und Brent steigt von 83,04 $ (11.12.) auf 86,18 $.",
+  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Neue Angriffe treiben Brent auf 86,18 $. Brent liegt aber in 7 Tagen noch 3,9 % im Minus, die Marke von 90 $ ist also noch nicht erreicht. Steigt der Preis weiter, könnte die Inflation (Euroraum 3,7 %) länger hoch bleiben. Dann hätten EZB und Fed noch weniger Spielraum, die Zinsen zu senken.",
+  "alltag": "Sprit und Heizöl könnten in Deutschland im Winter wieder teurer werden. Das belastet das Haushaltsbudget.",
+  "geldanlage": "Öl könnte profitieren. Unter Druck könnten Aktien, vor allem Tech-Werte wie Nvidia, sowie Bitcoin geraten, wenn die Zinsangst steigt. Gold fiel heute allerdings um 2,7 %.",
+  "beobachten": "Ein Brent-Schlusskurs über 90 $ würde die Verschärfung bestätigen.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-13"
+  "zuletzt": "2026-12-17"
  },
  {
   "titel": "Krypto in US-Rentenplänen: möglicher Rückenwind ab 2027",
@@ -79,15 +79,15 @@
  },
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
-  "status": "neu",
-  "ausloeser": "Nvidia stoppt KI-Chip-Lieferungen nach China, und die Generalstaatsanwaltschaft New York untersucht den Konzern.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Nvidia verzichtet freiwillig auf China-Umsatz. Laut IntelliNews hatten ByteDance, Alibaba und Tencent für über 35 Mrd. $ bestellt (Medienquelle). Die Aktie fiel auf 123,62 $, 48,2 % unter das Hoch. Dazu kommen die Untersuchung und Fragen zur Finanzierung von Kunden wie Oracle. Das könnte Zulieferer wie TSMC und ASML mitziehen, die schon 33 bis 36 % unter ihren Hochs liegen. Auch die Anhörung von Handelsminister Lutnick könnte neue Schlagzeilen bringen.",
-  "alltag": "Direkt spürt das kaum jemand. Wer Nasdaq- oder Welt-ETFs besitzt, sieht aber größere Schwankungen, weil Nvidia dort stark gewichtet ist.",
-  "geldanlage": "Nvidia, TSMC und ASML sind am stärksten betroffen. Microsoft könnte als Cloud-Anbieter mit solider Bilanz relativ stabiler sein, ist aber ebenfalls überverkauft.",
-  "beobachten": "Ob Nvidia unter 123 $ schließt und was Lutnick im Senat zu den China-Chips sagt.",
+  "status": "fortgeschrieben",
+  "ausloeser": "Chipwerte erholten sich nach chinesischen Berichten über eine Chip-Kooperation von Trump und Xi (TSM +5,0 %, ASML +4,5 %, NVDA +3,4 %).",
+  "was_sich_geaendert_hat": "Nvidia stieg auf 123,28 $, die Kursgewinne beruhen aber nur auf unbestätigten chinesischen Berichten.",
+  "kette": "Das Weiße Haus hat die Einigung nicht bestätigt. Die Erholung könnte daher schnell wieder verpuffen. Die Aussage von Handelsminister Lutnick zu Exportkontrollen am Donnerstag gilt als der eigentliche Test. Ende die Zollpause am 01.01.2027 ohne Einigung, könnten Chipwerte mit China-Bezug wieder fallen. Nvidia liegt weiter 48,4 % unter dem Hoch.",
+  "alltag": "Direkt spürt das kaum jemand. Wer Nasdaq- oder Welt-ETFs besitzt, sieht aber Schwankungen, weil Nvidia dort stark gewichtet ist.",
+  "geldanlage": "Nvidia, TSMC und ASML schwanken stark mit den China-Nachrichten. Bleibt die Bestätigung aus, könnten sie wieder nachgeben.",
+  "beobachten": "Die Lutnick-Aussage am Donnerstag und eine mögliche Bestätigung durch das Weiße Haus.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-16"
+  "zuletzt": "2026-12-17"
  }
 ]
