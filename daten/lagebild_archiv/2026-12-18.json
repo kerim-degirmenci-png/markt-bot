@@ -1,0 +1,155 @@
+{
+ "grosswetterlage": "Am 18. Dezember 2026 zeigen die Märkte eine volatile Erholung, die jedoch von weltweiten Zinserhöhungen und hartnäckigen Inflationssorgen überschattet wird. Während der Nasdaq und S&P 500 am Vortag stark zulegten, schürten EZB- und BoJ-Zinsschritte sowie Fed-Signale die Angst vor teurerem Geld. Der Bitcoin verharrt in einem psychologischen Zustand 'extremer Angst', trotz kurzzeitiger Erholungsversuche über 45.000 US-Dollar. Die geopolitische Lage bleibt angespannt, wobei erneute Tankerangriffe den Ölpreis stützen und den Inflationsdruck erhöhen. Trump setzt die Fed zunehmend unter öffentlichen Druck, während Investoren das Klumpenrisiko in KI-Aktien kritisch hinterfragen. Insgesamt bleibt der Markt durch den großen Verfallstag am heutigen 18. Dezember und widersprüchliche Signale (Tech-Optimismus vs. Zinsdruck) sehr nervös.",
+ "themen": [
+  {
+   "name": "Weltweite Zinserhöhungen",
+   "seit": "2026-11-18",
+   "status": "wächst",
+   "zusammenfassung": "EZB und Bank of Japan erhöhten die Leitzinsen; Fed-Mitglied Hammack fordert weitere US-Schritte für 2027.",
+   "bedeutung": "Teurere Kredite drücken Bewertungen von Tech-Werten und mindern den Reiz von Bitcoin als zinsloses Asset.",
+   "beobachten": "US-Renditen der 10-jährigen Staatsanleihen und Inflationsprognosen.",
+   "betrifft": [
+    "Bitcoin",
+    "NVDA",
+    "MSFT",
+    "MSTR",
+    "JPM"
+   ],
+   "letzte_aenderung": "2026-12-18"
+  },
+  {
+   "name": "KI-Finanzierung und Blasen-Risiken",
+   "seit": "2026-11-20",
+   "status": "wächst",
+   "zusammenfassung": "Hohe Verschuldung bei Rechenzentren und Klumpenrisiko bei Privatanlegern belasten das Vertrauen trotz Micron-Rekord.",
+   "bedeutung": "Die Profitabilität von KI-Großinvestitionen wird zunehmend in Frage gestellt.",
+   "beobachten": "Auswirkungen der Micron-Prognose auf Zulieferer und Rechenzentren.",
+   "betrifft": [
+    "NVDA",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "TSM"
+   ],
+   "letzte_aenderung": "2026-12-18"
+  },
+  {
+   "name": "Trump gegen die Unabhängigkeit der Fed",
+   "seit": "2026-12-06",
+   "status": "wächst",
+   "zusammenfassung": "Erste direkte öffentliche Angriffe Trumps auf den designierten Fed-Chef Kevin Warsh wegen ausbleibender Zinssenkungen.",
+   "bedeutung": "Politischer Druck auf die Geldpolitik verunsichert Anleihe- und Aktienmärkte.",
+   "beobachten": "Offizielle Reaktionen aus dem Fed-Gremium.",
+   "betrifft": [
+    "Bitcoin",
+    "JPM",
+    "AAPL"
+   ],
+   "letzte_aenderung": "2026-12-18"
+  },
+  {
+   "name": "Bitcoin: Extreme Angst und ETF-Abflüsse",
+   "seit": "2026-11-14",
+   "status": "wächst",
+   "zusammenfassung": "Der Angst-Index verharrt bei 8; ETF-Abflüsse von 294 Mio. USD belasten das kurzfristige Momentum.",
+   "bedeutung": "Institutionelle Nachfrage bleibt schwach; Quanten-Angst wirkt zusätzlich belastend.",
+   "beobachten": "Bitcoin-Kursstabilität über 45.000 USD und Flow-Daten.",
+   "betrifft": [
+    "Bitcoin",
+    "MSTR",
+    "COIN"
+   ],
+   "letzte_aenderung": "2026-12-18"
+  },
+  {
+   "name": "G20 und Zollkonflikte",
+   "seit": "2026-12-14",
+   "status": "wächst",
+   "zusammenfassung": "Zölle auf Kanada ab 01.01.2027; Kongress-Gesetz gegen chinesische Fahrzeuge verabschiedet.",
+   "bedeutung": "Handelsbarrieren führen zu Lieferkettenunsicherheit und höheren Inflationsraten.",
+   "beobachten": "Äußerungen Trumps zur möglichen Verschiebung von Zöllen.",
+   "betrifft": [
+    "TSLA",
+    "NVDA",
+    "TSM",
+    "ASML"
+   ],
+   "letzte_aenderung": "2026-12-18"
+  },
+  {
+   "name": "Eskalation im Iran-Krieg",
+   "seit": "2026-12-11",
+   "status": "wächst",
+   "zusammenfassung": "Neue Berichte über Tankerangriffe lassen den Ölpreis (Brent) wieder steigen.",
+   "bedeutung": "Höhere Energiekosten treiben die Inflation und belasten die Kaufkraft.",
+   "beobachten": "Brent-Kurs bei weiteren Verschärfungen.",
+   "betrifft": [
+    "XOM",
+    "2222.SR",
+    "TSLA"
+   ],
+   "letzte_aenderung": "2026-12-18"
+  }
+ ],
+ "profile": [
+  {
+   "wert": "Bitcoin",
+   "trend": "Versucht eine Stabilisierung über 45.000 USD, leidet jedoch unter extremer Angst und Abflüssen.",
+   "geschichte": "Der Kurs kämpft mit makroökonomischem Druck und Quanten-Sorgen bei gleichzeitig institutioneller Zurückhaltung.",
+   "risiken": "Anhaltende ETF-Abflüsse und hoher Dollar-Index.",
+   "chancen": "Überverkaufte Lage (RSI 26) bietet bei Trendwende kurzfristiges Erholungspotenzial."
+  },
+  {
+   "wert": "NVDA",
+   "trend": "Starke Erholung (+11,75 %) nach Lutnick-Verteidigung, bleibt aber politisch volatil.",
+   "geschichte": "Governance-Fragen und Exportkontrollen dominieren das Bild; politische Aussagen fungieren aktuell als Kurstreiber.",
+   "risiken": "Abhängigkeit von chinesischen Exporten und Senatsuntersuchungen.",
+   "chancen": "Niedrige Bewertung (KGV 14,8) bei anhaltend hoher Marktführerschaft."
+  },
+  {
+   "wert": "MSFT",
+   "trend": "Leichte Kurserholung im Sog der allgemeinen Tech-Rallye.",
+   "geschichte": "Hohe KI-Schulden bei OpenAI lasten indirekt auf dem Cloud-Ausblick.",
+   "risiken": "Investitionsstau und Klumpenrisiko durch zu hohe KI-Wetten.",
+   "chancen": "Stabile Bilanz als langfristiger Puffer."
+  },
+  {
+   "wert": "COIN",
+   "trend": "Leidet unter rückläufigen Handelsvolumina und regulatorischer Unsicherheit.",
+   "geschichte": "Börse ist hochsensibel für Krypto-Flows; neue DeFi-Regeln bieten langfristige, aber kurzfristig unsichere Chancen.",
+   "risiken": "Abhängigkeit von fragiler Krypto-Marktstimmung.",
+   "chancen": "Diversifikation durch tokenisierte BlackRock-Produkte."
+  },
+  {
+   "wert": "MSTR",
+   "trend": "Massive Volatilität; Erholung am Tag (+9,64 %) steht massivem Monatsverlust (-39 %) gegenüber.",
+   "geschichte": "Operiert als hochgradig gehebeltes Bitcoin-Instrument; leidet massiv unter institutionellem Verkaufsdruck.",
+   "risiken": "Hohe Zinslast der Wandelanleihen bei sinkenden Kursen.",
+   "chancen": "Überproportionaler Anstieg bei nachhaltigem Bitcoin-Rebound."
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2026-12-18",
+   "was": "Großer Verfallstag (Hexensabbat)"
+  },
+  {
+   "datum": "2027-01-01",
+   "was": "Ende der Zollpause USA-China"
+  },
+  {
+   "datum": "2027-02-01",
+   "was": "Regeländerung: Krypto in US-Rentenplänen"
+  }
+ ],
+ "lernnotizen": [
+  "Politische Verteidigung (Handelsminister Lutnick) kann kurzfristige Markterholungen bei Tech-Werten auslösen.",
+  "Der US-Dollar-Index bleibt der stärkste Taktgeber für Bitcoin-Kursschwächen.",
+  "Gute Unternehmensergebnisse (Micron) garantieren keinen Kursanstieg, wenn der Ausblick die hohen Erwartungen knapp verfehlt.",
+  "Extreme Angst (Index < 10) deutet auf eine überverkaufte Lage hin, ist aber kein zeitlich präziser Boden-Indikator.",
+  "Zirkuläre Finanzierungen im KI-Sektor sind ein beobachtbares Warnsignal für Blasenbildungen.",
+  "Zinsschritte weltweit (BoJ, EZB) erhöhen den Druck auf die globale Liquidität und belasten Risiko-Assets.",
+  "Der Hexensabbat sorgt bei ohnehin volatilen Märkten für überproportionale Schwankungsbreiten."
+ ],
+ "stand": "2026-12-18"
+}

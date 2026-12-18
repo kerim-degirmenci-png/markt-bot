@@ -2,15 +2,15 @@
  {
   "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
   "status": "fortgeschrieben",
-  "ausloeser": "Heute entscheidet die EZB, morgen ist der große Verfallstag. Der Dollar-Index steht mit 106,62 auf dem Jahreshoch.",
-  "was_sich_geaendert_hat": "Der Dollar-Index stieg von 105,92 auf 106,62, und die EZB-Entscheidung steht heute an. Mit Hernández de Cos ist ein eher lockerer Nachfolger für Lagarde bestimmt.",
-  "kette": "Erwartet wird eine EZB-Erhöhung auf 2,75 %. Der starke Dollar (+0,85 % am Tag) und die US-Rendite von 4,895 % belasten Aktien und Bitcoin. Hernández de Cos folgt erst im Februar, die Entscheidung heute ändert er nicht. Er könnte den Markt aber auf eine mildere Linie später hoffen lassen. Morgen könnte der Verfallstag die Kurse zusätzlich stark schwanken lassen.",
-  "alltag": "Baufinanzierungen könnten teuer bleiben. Sparer könnten bei Tagesgeld etwas mehr Zinsen bekommen.",
-  "geldanlage": "Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin bleiben zinsempfindlich. Tagesgeld und kurze Anleihen werden relativ attraktiver.",
-  "beobachten": "Die EZB-Pressekonferenz heute und der Dollar-Index: Fällt er unter 105, lässt der Druck nach.",
+  "ausloeser": "Die EZB hob zum dritten Mal an, Japan erhöhte auf 1,5 %, und Trump greift Fed-Chef Warsh offen an.",
+  "was_sich_geaendert_hat": "Die EZB hat tatsächlich erhöht (Einlagensatz 2,75 %, Inflationsprognose 2027 bei 3,1 %), Japan zog nach, und die US-Rendite stieg auf 4,971 %.",
+  "kette": "Die EZB erhöhte auf 2,75 % und hob die Inflationsprognose 2027 auf 3,1 %. Lagarde schließt weitere Schritte nicht aus. Japan zog auf 1,5 % nach, und die Bank of England signalisiert eine mögliche Erhöhung im Februar. Die US-10-Jahres-Rendite liegt bei 4,971 %. Trump fordert dennoch niedrigere Zinsen, doch Fed-Mitglieder wie Hammack sprechen für weitere Erhöhungen. Das könnte einen Konflikt um die Fed-Unabhängigkeit verschärfen.",
+  "alltag": "Baufinanzierungen könnten teuer bleiben. Tagesgeld und Festgeld könnten etwas mehr Zinsen bringen.",
+  "geldanlage": "Zinsempfindlich bleiben Tech-Aktien wie Nvidia und Microsoft sowie Bitcoin. Tagesgeld und kurze Anleihen werden relativ attraktiver.",
+  "beobachten": "Ob die US-10-Jahres-Rendite dauerhaft über 5 % steigt.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-17"
+  "zuletzt": "2026-12-18"
  },
  {
   "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
@@ -41,15 +41,15 @@
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
   "status": "fortgeschrieben",
-  "ausloeser": "Laut Financial Times verstärkt der Iran die Tankerangriffe bei Hormus, Brent stieg um 3,6 % auf 86,18 $.",
-  "was_sich_geaendert_hat": "Die zuvor unbestätigte Meldung wird nun von FT und Investing.com gestützt, und Brent steigt von 83,04 $ (11.12.) auf 86,18 $.",
-  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Neue Angriffe treiben Brent auf 86,18 $. Brent liegt aber in 7 Tagen noch 3,9 % im Minus, die Marke von 90 $ ist also noch nicht erreicht. Steigt der Preis weiter, könnte die Inflation (Euroraum 3,7 %) länger hoch bleiben. Dann hätten EZB und Fed noch weniger Spielraum, die Zinsen zu senken.",
-  "alltag": "Sprit und Heizöl könnten in Deutschland im Winter wieder teurer werden. Das belastet das Haushaltsbudget.",
-  "geldanlage": "Öl könnte profitieren. Unter Druck könnten Aktien, vor allem Tech-Werte wie Nvidia, sowie Bitcoin geraten, wenn die Zinsangst steigt. Gold fiel heute allerdings um 2,7 %.",
-  "beobachten": "Ein Brent-Schlusskurs über 90 $ würde die Verschärfung bestätigen.",
+  "ausloeser": "Neue Berichte über iranische Tankerangriffe ließen Brent um 4,04 % steigen.",
+  "was_sich_geaendert_hat": "Brent stieg von 86,18 $ auf 89,66 $ und liegt damit knapp unter der Marke von 90 $.",
+  "kette": "Brent liegt bei 89,66 $, kurz vor 90 $. Die EZB nennt hohe Energiepreise als Inflationstreiber. Bleibt Öl hoch, könnte die Inflation länger über dem Ziel liegen. Dann hätten EZB und Fed weniger Spielraum, Zinsen zu senken. Die Meldung ist aber ohne Details und widerspricht dem Lagebild, das Entspannung sah.",
+  "alltag": "Sprit und Heizöl könnten im Winter wieder teurer werden.",
+  "geldanlage": "Ölwerte wie Exxon könnten profitieren. Tech-Aktien und Bitcoin könnten leiden, wenn die Zinsangst steigt.",
+  "beobachten": "Ob Brent über 90 $ schließt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-17"
+  "zuletzt": "2026-12-18"
  },
  {
   "titel": "Krypto in US-Rentenplänen: möglicher Rückenwind ab 2027",
@@ -80,14 +80,14 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "Chipwerte erholten sich nach chinesischen Berichten über eine Chip-Kooperation von Trump und Xi (TSM +5,0 %, ASML +4,5 %, NVDA +3,4 %).",
-  "was_sich_geaendert_hat": "Nvidia stieg auf 123,28 $, die Kursgewinne beruhen aber nur auf unbestätigten chinesischen Berichten.",
-  "kette": "Das Weiße Haus hat die Einigung nicht bestätigt. Die Erholung könnte daher schnell wieder verpuffen. Die Aussage von Handelsminister Lutnick zu Exportkontrollen am Donnerstag gilt als der eigentliche Test. Ende die Zollpause am 01.01.2027 ohne Einigung, könnten Chipwerte mit China-Bezug wieder fallen. Nvidia liegt weiter 48,4 % unter dem Hoch.",
-  "alltag": "Direkt spürt das kaum jemand. Wer Nasdaq- oder Welt-ETFs besitzt, sieht aber Schwankungen, weil Nvidia dort stark gewichtet ist.",
-  "geldanlage": "Nvidia, TSMC und ASML schwanken stark mit den China-Nachrichten. Bleibt die Bestätigung aus, könnten sie wieder nachgeben.",
-  "beobachten": "Die Lutnick-Aussage am Donnerstag und eine mögliche Bestätigung durch das Weiße Haus.",
+  "ausloeser": "Handelsminister Lutnick verteidigte vor dem Senat die Chip-Exporte, und Nvidia sprang um 11,75 %.",
+  "was_sich_geaendert_hat": "Der befürchtete Test brachte zunächst Erleichterung: Nvidia stieg auf 137,77 $, liegt aber noch 42,3 % unter dem Hoch.",
+  "kette": "Lutnick wies die Vorwürfe zurück, und Nvidia sprang um 11,75 %. Der Nasdaq legte um 4,14 % zu. Der Senat will aber weiter den Nvidia-Chefjuristen befragen, und einige Republikaner fordern Lutnicks Rücktritt. Die Aktie fiel nach der Anhörung zeitweise wieder. Zusätzlich enttäuschte Micron nachbörslich mit minus 6 %. Die Erholung könnte deshalb brüchig sein.",
+  "alltag": "Direkt spürt das kaum jemand. Nasdaq- und Welt-ETFs schwanken aber mit Nvidia.",
+  "geldanlage": "Nvidia, TSMC und ASML bleiben nachrichtenabhängig. Bei neuen Exportvorwürfen könnten sie wieder nachgeben.",
+  "beobachten": "Ob Nvidia nach dem Verfallstag über 137 $ bleibt und was die Senatsbefragung ergibt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-17"
+  "zuletzt": "2026-12-18"
  }
 ]
