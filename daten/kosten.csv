@@ -193,3 +193,15 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-19;Auswirkungen;abo:sonnet;0;0;0.0
 2026-12-19;Auswirkungen;frei:google/gemini-robotics-er-2-preview;4601;1272;0.0
 2026-12-19;Lagebild;frei:ovh/Qwen3.6-27B;18239;8033;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-3.6-flash;4093;1054;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-3.1-flash-lite;4716;864;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-3.1-flash-lite;4546;2368;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-3.1-flash-lite;4902;1787;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-3.1-flash-lite;4668;1253;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-3.1-flash-lite;4513;1758;0.0
+2026-12-20;Vorsortierung;frei:google/gemini-flash-latest;843;394;0.0
+2026-12-20;Bericht;abo:sonnet;0;0;0.0
+2026-12-20;Bericht (Reserve);frei:google/gemini-robotics-er-2-preview;27099;5834;0.0
+2026-12-20;Auswirkungen;abo:sonnet;0;0;0.0
+2026-12-20;Auswirkungen;frei:google/gemini-3.1-flash-lite;5455;1322;0.0
+2026-12-20;Lagebild;frei:google/gemini-robotics-er-2-preview;20400;3198;0.0

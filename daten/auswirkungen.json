@@ -92,15 +92,54 @@
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
-  "status": "neu",
-  "ausloeser": "Präsident Trump erneuert seine Angriffe auf die Fed und strebt die Entlassung von Vorstandsmitglied Lisa Cook an.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Öffentliche Drohungen und Entlassungsforderungen gegen Fed-Vorstandsmitglieder rütteln an der historisch garantierten Unabhängigkeit der US-Notenbank. Investoren befürchten, dass künftige Zinsentscheidungen eher politisch motiviert als datenbasiert getroffen werden könnten. Dies führt zu einer höheren Risikoprämie auf US-Staatsanleihen, was die Rendite der 10-jährigen US-Rendite weiter in Richtung 5,0 Prozent treiben kann. Ein Vertrauensverlust in die Stabilität des US-Dollars könnte die Folge sein, was wiederum globale Portfolios verunsichert.",
-  "alltag": "Ein schwächerer Euro-Dollar-Kurs könnte Importe nach Europa verteuern. Dies betrifft insbesondere in US-Dollar gehandelte Rohstoffe wie Öl, was Heizöl und Benzin in Deutschland verteuern kann.",
-  "geldanlage": "Bei steigender politischer Unsicherheit und schwindendem Vertrauen in die US-Notenbankpolitik könnte Gold als sicherer Hafen gesucht sein. US-Aktien im S&P 500 könnten hingegen volatiler reagieren.",
-  "beobachten": "Eine tatsächliche Einleitung von rechtlichen Schritten des Weißen Hauses zur Entlassung von Lisa Cook.",
-  "wahrscheinlichkeit": "möglich",
+  "status": "fortgeschrieben",
+  "ausloeser": "Donald Trump fordert nun offiziell die Absetzung von Fed-Direktorin Lisa Cook.",
+  "was_sich_geaendert_hat": "Die verbale Drohung ist zu einer konkreten personellen Forderung eskaliert, was die Unsicherheit über die Zinspolitik der Fed weiter erhöht.",
+  "kette": "Trumps Forderung untergräbt das Vertrauen in die institutionelle Neutralität der US-Notenbank massiv. Anleger reagieren mit Risikoaufschlägen, da sie eine politisch gesteuerte Zinspolitik befürchten. Dies treibt die Rendite der 10-jährigen US-Staatsanleihen weiter in Richtung der 5-Prozent-Marke. Höhere Anleiherenditen setzen den Aktienmarkt unter Druck, da risikolose Anlagen attraktiver werden.",
+  "alltag": "Das Vertrauen in die Stabilität des Dollars sinkt, was den Wechselkurs zum Euro beeinflussen kann und Importpreise für Energie oder Waren aus den USA verteuern könnte.",
+  "geldanlage": "Anleger könnten in defensivere Assets flüchten; Gold bleibt als Absicherung relevant, während US-Tech-Aktien bei steigenden Anleiherenditen weiter leiden könnten.",
+  "beobachten": "Reaktionen der Finanzmärkte auf offizielle Stellungnahmen der Fed oder mögliche Verhandlungen im US-Senat zu dieser Forderung.",
+  "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-19"
+  "zuletzt": "2026-12-20"
+ },
+ {
+  "titel": "EZB-Zinserhöhung und Inflationsprognose",
+  "status": "neu",
+  "ausloeser": "Die EZB erhöht den Leitzins auf 2,75 % und hebt die Inflationsprognose an.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Höhere EZB-Zinsen verteuern Kredite für europäische Unternehmen und Privathaushalte sofort. Die angehobene Inflationsprognose signalisiert, dass das 2-Prozent-Ziel in weite Ferne rückt. Unternehmen müssen ihre Wachstumspläne aufgrund der gestiegenen Finanzierungskosten drosseln. Der Aktienmarkt bewertet die Unternehmensgewinne bei diesen höheren Abzinsungssätzen niedriger ein.",
+  "alltag": "Baufinanzierungen und Ratenkredite in Deutschland werden teurer, während Tagesgeldzinsen bei Banken voraussichtlich weiter steigen.",
+  "geldanlage": "Finanzstarke Qualitätsaktien (wie LVMH oder Novo Nordisk) könnten kurzfristig leiden, aber ihre operative Stärke sollte sie langfristig stützen; Anleihen gewinnen bei 2,75 % an Attraktivität.",
+  "beobachten": "Nächste EZB-Sitzung und Kommentare zum Zinspfad im ersten Quartal 2027.",
+  "wahrscheinlichkeit": "wahrscheinlich",
+  "seit": "2026-12-20",
+  "zuletzt": "2026-12-20"
+ },
+ {
+  "titel": "US-Handelskonflikt: Zoll-Drohung gegen Kanada",
+  "status": "neu",
+  "ausloeser": "Donald Trump droht Kanada mit einem 50-prozentigen Zoll auf den Autosektor.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Hohe Zölle auf den kanadischen Autosektor stören die eng verflochtenen nordamerikanischen Lieferketten. Automobilhersteller mit Produktionsstandorten in Kanada sehen sich mit drastisch steigenden Kosten konfrontiert. Dies reduziert deren Gewinnmargen und führt zu einem Abverkauf in den betroffenen Sektoren. Eine Spirale aus Handelsmaßnahmen und Gegenzöllen könnte den Welthandel insgesamt belasten.",
+  "alltag": "Deutsche Unternehmen mit bedeutenden Produktionsstätten oder Zulieferern in Nordamerika könnten indirekt unter der Unsicherheit leiden, was deutsche Arbeitsplätze gefährden könnte.",
+  "geldanlage": "Automobilaktien und deren Zulieferer stehen unter Druck, während Unternehmen mit starker lokaler Binnenmarktproduktion in den USA relativ besser abschneiden könnten.",
+  "beobachten": "Offizielle Bekanntmachungen des Weißen Hauses zur tatsächlichen Umsetzung der Zollpläne nach Ablauf der Fristen.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-20",
+  "zuletzt": "2026-12-20"
+ },
+ {
+  "titel": "Bitcoin: Massive Abflüsse und Marktangst",
+  "status": "fortgeschrieben",
+  "ausloeser": "Spot-ETFs verzeichneten in dieser Woche Abflüsse von über 900 Millionen Dollar.",
+  "was_sich_geaendert_hat": "Die Abflüsse haben ein Volumen erreicht, das den kurzfristigen Verkaufsdruck erheblich verstärkt hat, während Short-Positionen massiv zunehmen.",
+  "kette": "Der Abfluss von 902,4 Millionen US-Dollar aus ETFs reduziert die Liquidität und drückt den Kurs. Das Short-Interesse von 51 Millionen Anteilen auf den BlackRock-ETF deutet auf eine aggressive Spekulation gegen den Preis hin. Der Kurs fällt in Richtung der charttechnischen Unterstützung. Bei einem Unterschreiten wichtiger Marken drohen Zwangsverkäufe von gehebelten Long-Positionen.",
+  "alltag": "Anleger in Deutschland sehen bei Bitcoin-Sparplänen hohe Buchverluste, was bei vielen zu Panikverkäufen führen kann.",
+  "geldanlage": "Bitcoin bleibt hochvolatil; erst eine Bodenbildung mit deutlich sinkendem Verkaufsdruck in den ETFs wäre ein Signal für eine Stabilisierung.",
+  "beobachten": "Die täglichen Daten zu Netto-Zu- oder Abflüssen der großen US-Spot-ETFs.",
+  "wahrscheinlichkeit": "wahrscheinlich",
+  "seit": "2026-12-20",
+  "zuletzt": "2026-12-20"
  }
 ]
