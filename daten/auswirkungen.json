@@ -80,28 +80,28 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "Handelsminister Lutnick verteidigte vor dem Senat die Chip-Exporte, und Nvidia sprang um 11,75 %.",
-  "was_sich_geaendert_hat": "Der befürchtete Test brachte zunächst Erleichterung: Nvidia stieg auf 137,77 $, liegt aber noch 42,3 % unter dem Hoch.",
-  "kette": "Lutnick wies die Vorwürfe zurück, und Nvidia sprang um 11,75 %. Der Nasdaq legte um 4,14 % zu. Der Senat will aber weiter den Nvidia-Chefjuristen befragen, und einige Republikaner fordern Lutnicks Rücktritt. Die Aktie fiel nach der Anhörung zeitweise wieder. Zusätzlich enttäuschte Micron nachbörslich mit minus 6 %. Die Erholung könnte deshalb brüchig sein.",
-  "alltag": "Direkt spürt das kaum jemand. Nasdaq- und Welt-ETFs schwanken aber mit Nvidia.",
-  "geldanlage": "Nvidia, TSMC und ASML bleiben nachrichtenabhängig. Bei neuen Exportvorwürfen könnten sie wieder nachgeben.",
-  "beobachten": "Ob Nvidia nach dem Verfallstag über 137 $ bleibt und was die Senatsbefragung ergibt.",
+  "ausloeser": "Der US-Senat hat Gesetze zur Exportkontrolle von KI-Chips beschlossen, das Repräsentantenhaus muss noch zustimmen.",
+  "was_sich_geaendert_hat": "Neben der Untersuchung kommt nun ein Gesetz dazu, das den Chip-Export dauerhaft einschränken könnte.",
+  "kette": "Die Gesetze zielen auf Länder mit Sicherheitsbedenken wie China. Stimmt das Repräsentantenhaus zu, könnte Nvidia Umsatz in diesen Märkten verlieren. Nvidia steht schon 40,9 % unter dem 52-Wochen-Hoch. Der Cashflow-zu-Gewinn von 0,70 liegt unter der Warnschwelle von 0,8. Die Aktie stieg am Freitag aber um 2,5 %, und asiatische Märkte ignorierten die Beschränkungen bisher weitgehend.",
+  "alltag": "Direkt spürt das kaum jemand. Nasdaq- und Welt-ETFs in Sparplänen könnten aber mit Nvidia schwanken.",
+  "geldanlage": "Nvidia ist am stärksten betroffen. TSMC und ASML könnten mitgezogen werden, wenn Lieferketten nach China eingeschränkt werden.",
+  "beobachten": "Ob das Repräsentantenhaus die Gesetze auf die Tagesordnung setzt und abstimmt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-18"
+  "zuletzt": "2026-12-21"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Donald Trump fordert nun offiziell die Absetzung von Fed-Direktorin Lisa Cook.",
-  "was_sich_geaendert_hat": "Die verbale Drohung ist zu einer konkreten personellen Forderung eskaliert, was die Unsicherheit über die Zinspolitik der Fed weiter erhöht.",
-  "kette": "Trumps Forderung untergräbt das Vertrauen in die institutionelle Neutralität der US-Notenbank massiv. Anleger reagieren mit Risikoaufschlägen, da sie eine politisch gesteuerte Zinspolitik befürchten. Dies treibt die Rendite der 10-jährigen US-Staatsanleihen weiter in Richtung der 5-Prozent-Marke. Höhere Anleiherenditen setzen den Aktienmarkt unter Druck, da risikolose Anlagen attraktiver werden.",
-  "alltag": "Das Vertrauen in die Stabilität des Dollars sinkt, was den Wechselkurs zum Euro beeinflussen kann und Importpreise für Energie oder Waren aus den USA verteuern könnte.",
-  "geldanlage": "Anleger könnten in defensivere Assets flüchten; Gold bleibt als Absicherung relevant, während US-Tech-Aktien bei steigenden Anleiherenditen weiter leiden könnten.",
-  "beobachten": "Reaktionen der Finanzmärkte auf offizielle Stellungnahmen der Fed oder mögliche Verhandlungen im US-Senat zu dieser Forderung.",
-  "wahrscheinlichkeit": "wahrscheinlich",
+  "ausloeser": "Trump fordert erneut Zinssenkungen um 3 Prozentpunkte und behauptet, das bringe 20 Billionen US-Dollar in zehn Jahren.",
+  "was_sich_geaendert_hat": "Trump nennt jetzt konkrete Zahlen, während die Fed laut Yahoo Finance zweimal erhöht hat und zwei weitere Erhöhungen erwartet.",
+  "kette": "Die Forderung steht im Widerspruch zu den Fed-Erhöhungen. Die Fed bindet sich an Inflationsdaten, und die PCE-Daten stehen heute an. Fallen sie hoch aus, könnte der Abstand zwischen Trump und Fed wachsen. Anleger könnten dann höhere Risikoaufschläge für US-Anleihen verlangen. Das könnte die Rendite von 4,979 % über die 5-Prozent-Marke drücken.",
+  "alltag": "Ein schwächerer Dollar könnte Importe verteuern. Kredite in Deutschland dürften bei hohen Weltzinsen teuer bleiben.",
+  "geldanlage": "Gold könnte als Absicherung gefragt sein, auch wenn es zuletzt 1,52 % am Tag verlor. Wachstumsaktien und Bitcoin könnten bei steigenden Renditen leiden.",
+  "beobachten": "Ob die 10-jährige US-Rendite über 5 % steigt und wie die heutigen PCE-Daten ausfallen.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-20"
+  "zuletzt": "2026-12-21"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
@@ -118,28 +118,28 @@
  },
  {
   "titel": "US-Handelskonflikt: Zoll-Drohung gegen Kanada",
-  "status": "neu",
-  "ausloeser": "Donald Trump droht Kanada mit einem 50-prozentigen Zoll auf den Autosektor.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Hohe Zölle auf den kanadischen Autosektor stören die eng verflochtenen nordamerikanischen Lieferketten. Automobilhersteller mit Produktionsstandorten in Kanada sehen sich mit drastisch steigenden Kosten konfrontiert. Dies reduziert deren Gewinnmargen und führt zu einem Abverkauf in den betroffenen Sektoren. Eine Spirale aus Handelsmaßnahmen und Gegenzöllen könnte den Welthandel insgesamt belasten.",
-  "alltag": "Deutsche Unternehmen mit bedeutenden Produktionsstätten oder Zulieferern in Nordamerika könnten indirekt unter der Unsicherheit leiden, was deutsche Arbeitsplätze gefährden könnte.",
-  "geldanlage": "Automobilaktien und deren Zulieferer stehen unter Druck, während Unternehmen mit starker lokaler Binnenmarktproduktion in den USA relativ besser abschneiden könnten.",
-  "beobachten": "Offizielle Bekanntmachungen des Weißen Hauses zur tatsächlichen Umsetzung der Zollpläne nach Ablauf der Fristen.",
+  "status": "fortgeschrieben",
+  "ausloeser": "Trump bereitet laut ABC News Zölle gegen 60 Handelspartner vor, die 50-%-Drohung gegen Kanadas Autosektor nähert sich der Frist.",
+  "was_sich_geaendert_hat": "Aus der Kanada-Drohung wird ein breiter Zollplan gegen 60 Handelspartner, und die Frist rückt näher.",
+  "kette": "Zölle gegen 60 Länder würden Importe in die USA verteuern. Fortune sieht kaum Entkommen vor Inflation 2027. Das passt schlecht zu einer US-10-Jahres-Rendite von 4,979 % und zwei weiteren erwarteten Fed-Erhöhungen. Die Fed könnte die Zinsen dann länger hoch halten. Am 01.01.2027 endet zudem die Zollpause USA-China, was den Druck erhöhen könnte.",
+  "alltag": "Importwaren aus den USA und Autos könnten teurer werden. Deutsche Exporteure und Zulieferer könnten unter der Unsicherheit leiden.",
+  "geldanlage": "Gold und Anleihen könnten bei Eskalation gefragt sein. Exportabhängige Werte wie ASML, TSMC und LVMH sowie Bitcoin könnten unter höheren Zinsen leiden.",
+  "beobachten": "Ob vor dem 01.01.2027 konkrete Zollsätze und Termine für die 60 Länder genannt werden.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-20",
-  "zuletzt": "2026-12-20"
+  "zuletzt": "2026-12-21"
  },
  {
   "titel": "Bitcoin: Massive Abflüsse und Marktangst",
   "status": "fortgeschrieben",
-  "ausloeser": "Spot-ETFs verzeichneten in dieser Woche Abflüsse von über 900 Millionen Dollar.",
-  "was_sich_geaendert_hat": "Die Abflüsse haben ein Volumen erreicht, das den kurzfristigen Verkaufsdruck erheblich verstärkt hat, während Short-Positionen massiv zunehmen.",
-  "kette": "Der Abfluss von 902,4 Millionen US-Dollar aus ETFs reduziert die Liquidität und drückt den Kurs. Das Short-Interesse von 51 Millionen Anteilen auf den BlackRock-ETF deutet auf eine aggressive Spekulation gegen den Preis hin. Der Kurs fällt in Richtung der charttechnischen Unterstützung. Bei einem Unterschreiten wichtiger Marken drohen Zwangsverkäufe von gehebelten Long-Positionen.",
-  "alltag": "Anleger in Deutschland sehen bei Bitcoin-Sparplänen hohe Buchverluste, was bei vielen zu Panikverkäufen führen kann.",
-  "geldanlage": "Bitcoin bleibt hochvolatil; erst eine Bodenbildung mit deutlich sinkendem Verkaufsdruck in den ETFs wäre ein Signal für eine Stabilisierung.",
-  "beobachten": "Die täglichen Daten zu Netto-Zu- oder Abflüssen der großen US-Spot-ETFs.",
+  "ausloeser": "Bitcoin-ETFs verzeichnen den fünften Abflusstag in Folge (89,35 Mio. USD).",
+  "was_sich_geaendert_hat": "Der Abfluss hält an, ist aber mit 89,35 Mio. USD am letzten Tag deutlich kleiner als der Wochenwert von 902 Mio. USD, und die Angst ist von 6 auf 14 gesunken.",
+  "kette": "Der Abfluss dauert an und entzieht dem Markt Nachfrage. Das Handelsvolumen liegt nur beim 0,52-Fachen des 50-Tage-Schnitts. Das spricht für wenig Überzeugung auf beiden Seiten. Bitcoin liegt bei 42.792 € und 60,3 % unter dem Allzeithoch. Ein Boden ist nicht bestätigt, und hohe Zinsen und ein Dollar-Index von 106,29 belasten weiter.",
+  "alltag": "Bitcoin-Sparpläne zeigen weiter Buchverluste. Hektische Verkäufe in der Angst verwandeln diese Verluste oft erst in echte.",
+  "geldanlage": "Bitcoin, Coinbase und Strategy (MSTR) bleiben anfällig. Das Lagebild sieht bei extremer Angst eine mögliche Chance, bestätigt ist sie aber nicht.",
+  "beobachten": "Ob die ETF-Abflüsse enden und Bitcoin seine jüngsten Tiefs hält.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-20",
-  "zuletzt": "2026-12-20"
+  "zuletzt": "2026-12-21"
  }
 ]
