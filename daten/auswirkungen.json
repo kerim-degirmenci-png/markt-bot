@@ -80,28 +80,28 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "Der US-Senat hat Gesetze zur Exportkontrolle von KI-Chips beschlossen, das Repräsentantenhaus muss noch zustimmen.",
-  "was_sich_geaendert_hat": "Neben der Untersuchung kommt nun ein Gesetz dazu, das den Chip-Export dauerhaft einschränken könnte.",
-  "kette": "Die Gesetze zielen auf Länder mit Sicherheitsbedenken wie China. Stimmt das Repräsentantenhaus zu, könnte Nvidia Umsatz in diesen Märkten verlieren. Nvidia steht schon 40,9 % unter dem 52-Wochen-Hoch. Der Cashflow-zu-Gewinn von 0,70 liegt unter der Warnschwelle von 0,8. Die Aktie stieg am Freitag aber um 2,5 %, und asiatische Märkte ignorierten die Beschränkungen bisher weitgehend.",
-  "alltag": "Direkt spürt das kaum jemand. Nasdaq- und Welt-ETFs in Sparplänen könnten aber mit Nvidia schwanken.",
-  "geldanlage": "Nvidia ist am stärksten betroffen. TSMC und ASML könnten mitgezogen werden, wenn Lieferketten nach China eingeschränkt werden.",
-  "beobachten": "Ob das Repräsentantenhaus die Gesetze auf die Tagesordnung setzt und abstimmt.",
-  "wahrscheinlichkeit": "möglich",
+  "ausloeser": "Das US-Repräsentantenhaus hat die KI-Chip-Exportregeln 331:0 beschlossen, China bestellte Chiphersteller ein.",
+  "was_sich_geaendert_hat": "Gestern fehlte noch das Ja des Repräsentantenhauses, jetzt ist das Gesetz beschlossen und liegt bei Trump.",
+  "kette": "Das Gesetz geht nun an Trump, die Unterschrift gilt als wahrscheinlich, weil beide Kammern einstimmig oder fast einstimmig zustimmten. Es trifft Chip-Maschinen: KLA fiel um 6 %, Applied Materials um 5 %, ASML um 2,7 %. China machte zuletzt 23 % der ASML-Systemverkäufe aus. China könnte mit Gegenmaßnahmen antworten, die FT meldet bereits Einbestellungen. Das könnte den Streit vor dem Ende der Zollpause am 1. Januar 2027 verschärfen.",
+  "alltag": "Direkt spürt das kaum jemand. Sparpläne auf Nasdaq- oder Welt-ETFs könnten aber stärker schwanken, und deutsche Zulieferer im Chipbereich könnten Aufträge verlieren.",
+  "geldanlage": "Chipausrüster wie ASML, KLA und Applied Materials sowie Nvidia sind am stärksten betroffen. Gold könnte bei einer Eskalation gefragt sein.",
+  "beobachten": "Trumps Unterschrift und eine Gegenreaktion Chinas vor dem 1. Januar 2027.",
+  "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-21"
+  "zuletzt": "2026-12-22"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Trump fordert erneut Zinssenkungen um 3 Prozentpunkte und behauptet, das bringe 20 Billionen US-Dollar in zehn Jahren.",
-  "was_sich_geaendert_hat": "Trump nennt jetzt konkrete Zahlen, während die Fed laut Yahoo Finance zweimal erhöht hat und zwei weitere Erhöhungen erwartet.",
-  "kette": "Die Forderung steht im Widerspruch zu den Fed-Erhöhungen. Die Fed bindet sich an Inflationsdaten, und die PCE-Daten stehen heute an. Fallen sie hoch aus, könnte der Abstand zwischen Trump und Fed wachsen. Anleger könnten dann höhere Risikoaufschläge für US-Anleihen verlangen. Das könnte die Rendite von 4,979 % über die 5-Prozent-Marke drücken.",
-  "alltag": "Ein schwächerer Dollar könnte Importe verteuern. Kredite in Deutschland dürften bei hohen Weltzinsen teuer bleiben.",
-  "geldanlage": "Gold könnte als Absicherung gefragt sein, auch wenn es zuletzt 1,52 % am Tag verlor. Wachstumsaktien und Bitcoin könnten bei steigenden Renditen leiden.",
-  "beobachten": "Ob die 10-jährige US-Rendite über 5 % steigt und wie die heutigen PCE-Daten ausfallen.",
+  "ausloeser": "Trump forderte erneut eine Zinssenkung um drei Prozentpunkte, während die Rendite zehnjähriger US-Anleihen bei 5,01 % liegt.",
+  "was_sich_geaendert_hat": "Die Rendite ist über 5 % gestiegen (zuvor 4,979 %), und die PCE-Inflationszahl steht an.",
+  "kette": "Die Fed hob am 9. Dezember an, Märkte rechnen mit einem weiteren Schritt im Januar. Fällt die PCE-Zahl hoch aus, könnte die Fed bei ihrem Kurs bleiben. Dann könnte der Abstand zu Trumps Forderung wachsen. Anleger könnten höhere Aufschläge für US-Anleihen verlangen, die Rendite könnte dann weiter steigen.",
+  "alltag": "Kredite und Baufinanzierungen in Deutschland dürften bei hohen Weltzinsen teuer bleiben.",
+  "geldanlage": "Wachstumsaktien wie Nvidia und Bitcoin könnten bei steigenden Renditen leiden. Anleihen werden relativ attraktiver.",
+  "beobachten": "Die PCE-Zahl heute und ob die US-10-Jahres-Rendite dauerhaft über 5 % bleibt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-21"
+  "zuletzt": "2026-12-22"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
@@ -132,14 +132,14 @@
  {
   "titel": "Bitcoin: Massive Abflüsse und Marktangst",
   "status": "fortgeschrieben",
-  "ausloeser": "Bitcoin-ETFs verzeichnen den fünften Abflusstag in Folge (89,35 Mio. USD).",
-  "was_sich_geaendert_hat": "Der Abfluss hält an, ist aber mit 89,35 Mio. USD am letzten Tag deutlich kleiner als der Wochenwert von 902 Mio. USD, und die Angst ist von 6 auf 14 gesunken.",
-  "kette": "Der Abfluss dauert an und entzieht dem Markt Nachfrage. Das Handelsvolumen liegt nur beim 0,52-Fachen des 50-Tage-Schnitts. Das spricht für wenig Überzeugung auf beiden Seiten. Bitcoin liegt bei 42.792 € und 60,3 % unter dem Allzeithoch. Ein Boden ist nicht bestätigt, und hohe Zinsen und ein Dollar-Index von 106,29 belasten weiter.",
-  "alltag": "Bitcoin-Sparpläne zeigen weiter Buchverluste. Hektische Verkäufe in der Angst verwandeln diese Verluste oft erst in echte.",
-  "geldanlage": "Bitcoin, Coinbase und Strategy (MSTR) bleiben anfällig. Das Lagebild sieht bei extremer Angst eine mögliche Chance, bestätigt ist sie aber nicht.",
-  "beobachten": "Ob die ETF-Abflüsse enden und Bitcoin seine jüngsten Tiefs hält.",
-  "wahrscheinlichkeit": "wahrscheinlich",
+  "ausloeser": "Bitcoin fiel auf 41.888 €, der Angst-und-Gier-Index liegt bei 12, Strategy kaufte 1.500 Bitcoin.",
+  "was_sich_geaendert_hat": "Der Kurs sank von 42.792 € auf 41.888 €, die Abflüsse aus den ETFs gehen weiter (IBIT 902 Mio. Dollar).",
+  "kette": "Die ETF-Abflüsse entziehen dem Markt weiter Nachfrage. Strategy kauft mit 1.500 Bitcoin (68,3 Mio. Dollar) nur wenig, der Kurs liegt weit unter deren Durchschnittspreis von 75.340 Dollar. Die Strategy-Aktie ist 70,4 % unter ihrem Hoch, das könnte die Geldbeschaffung für weitere Käufe erschweren. QCP warnt vor einem Optionsverfall über 10 Mrd. Dollar an Weihnachten, das könnte die Kursschwankungen erhöhen. Bei hohen Zinsen von 5,01 % bleibt Bitcoin unter Druck.",
+  "alltag": "Bitcoin-Sparpläne zeigen weiter Buchverluste. Verkäufe aus Angst machen diese Verluste oft erst endgültig.",
+  "geldanlage": "Bitcoin, Coinbase und Strategy (MSTR) bleiben anfällig. Extreme Angst gilt laut Prüfkriterien als mögliche Chance, ein Boden ist aber nicht bestätigt.",
+  "beobachten": "Der Optionsverfall an Weihnachten und ob der Angst-und-Gier-Index über 20 steigt.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-20",
-  "zuletzt": "2026-12-21"
+  "zuletzt": "2026-12-22"
  }
 ]
