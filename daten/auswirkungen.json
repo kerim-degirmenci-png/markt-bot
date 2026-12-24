@@ -41,15 +41,15 @@
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
   "status": "fortgeschrieben",
-  "ausloeser": "Neue Berichte über iranische Tankerangriffe ließen Brent um 4,04 % steigen.",
-  "was_sich_geaendert_hat": "Brent stieg von 86,18 $ auf 89,66 $ und liegt damit knapp unter der Marke von 90 $.",
-  "kette": "Brent liegt bei 89,66 $, kurz vor 90 $. Die EZB nennt hohe Energiepreise als Inflationstreiber. Bleibt Öl hoch, könnte die Inflation länger über dem Ziel liegen. Dann hätten EZB und Fed weniger Spielraum, Zinsen zu senken. Die Meldung ist aber ohne Details und widerspricht dem Lagebild, das Entspannung sah.",
-  "alltag": "Sprit und Heizöl könnten im Winter wieder teurer werden.",
-  "geldanlage": "Ölwerte wie Exxon könnten profitieren. Tech-Aktien und Bitcoin könnten leiden, wenn die Zinsangst steigt.",
-  "beobachten": "Ob Brent über 90 $ schließt.",
+  "ausloeser": "Brent fiel um 3,46 % auf 90,65 $, nachdem Trump keine unmittelbaren Angriffe auf den Iran angekündigt hatte.",
+  "was_sich_geaendert_hat": "Der Ölpreis gibt etwas nach, liegt aber in der Woche noch 5,2 % im Plus.",
+  "kette": "Weniger Angriffsangst senkt den Ölpreis kurzfristig. Brent bleibt mit 90,65 $ aber hoch, in einem Jahr 45,6 % im Plus. Das stützt die Inflation, die bei 3,8 % liegt. Die Fed hätte dann weniger Spielraum. Das könnte die Zinsangst am Leben halten.",
+  "alltag": "Sprit und Heizöl könnten über Weihnachten etwas günstiger werden, bleiben aber teuer.",
+  "geldanlage": "Ölwerte wie Exxon verlieren kurz an Rückenwind. Sinkende Ölpreise entlasten Tech-Aktien und Bitcoin leicht.",
+  "beobachten": "Ein Brent-Preis unter 88 $ oder über 94 $ zeigt die Richtung.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-18"
+  "zuletzt": "2026-12-24"
  },
  {
   "titel": "Krypto in US-Rentenplänen: möglicher Rückenwind ab 2027",
@@ -80,28 +80,28 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "Nvidia verlor 4–5 %, S&P senkte die Bonität auf AA-, ASML fiel um 5,17 %, TSMC um 4,24 %; Trump prüft ein Veto gegen das Chip-Gesetz.",
-  "was_sich_geaendert_hat": "Trump zeigt sich skeptisch und prüft ein Veto, die Unterschrift ist nicht mehr sicher; zudem kommt die S&P-Abstufung von Nvidia dazu.",
-  "kette": "Der Kongress beschloss die Exportregeln einstimmig (Repräsentantenhaus 331-0). Ein Veto könnte daher überstimmt werden, ein Erfolg gilt als schwer haltbar. Trump sagt selbst, das Gesetz könne Chipaktien „sehr stark“ drücken. Das Gesetz würde Verbündete wie die Niederlande zu gleichen Beschränkungen verpflichten. Bei ASML machte China 29 % des Umsatzes 2025 aus, daher der Kursrückgang. China könnte vor dem Ende der Zollpause am 1. Januar 2027 mit Gegenmaßnahmen reagieren. S&P warnt bei Nvidia zudem vor weiteren Abstufungen in den nächsten zwei Jahren, der Cashflow liegt nur beim 0,70-Fachen des Gewinns.",
-  "alltag": "Direkt spürt das kaum jemand. Sparpläne auf Nasdaq- oder Welt-ETFs können aber stärker schwanken, und Zulieferer im Chipbereich könnten Aufträge verlieren.",
-  "geldanlage": "Nvidia, ASML und TSMC sind am stärksten betroffen. Ein Veto könnte Chipwerte kurz stützen. ASML und TSMC haben laut Daten starke Cashflows und liegen 29,0 % bzw. 26,1 % unter dem Hoch. Gold könnte bei einer Eskalation gefragt sein.",
-  "beobachten": "Trumps Unterschrift oder Veto sowie Chinas Reaktion vor dem 1. Januar 2027.",
+  "ausloeser": "China erwägt laut Berichten ein Exportverbot für Seltene Erden, und die USA und China verlängern zugleich den Handelsfrieden bis zum 10. Juli.",
+  "was_sich_geaendert_hat": "Die Zollpause läuft nun bis zum 10. Juli statt bis zum 1. Januar, aber ein Seltene-Erden-Verbot als Antwort auf das Chip-Gesetz ist im Gespräch.",
+  "kette": "Die Frist 1. Januar entfällt, und die Börsen stiegen (Nasdaq +1,14 %). Das Chip-Exportgesetz belastet China weiter. Peking könnte mit einem Verbot für Seltene Erden antworten, die für Chips und Elektronik wichtig sind. Das würde Lieferketten verteuern und Chipwerte treffen. Die Berichte sind noch unbestätigt, und der Handelsfrieden könnte dann auch wackeln.",
+  "alltag": "Direkt spürt das kaum jemand. Elektronik und Autos könnten bei Lieferproblemen teurer werden.",
+  "geldanlage": "Nvidia, ASML und TSMC wären bei einem Verbot am stärksten betroffen. Der Handelsfrieden stützt sie kurzfristig. Gold könnte bei Eskalation gefragt sein.",
+  "beobachten": "Eine offizielle Ankündigung aus Peking oder Trumps Entscheidung über das Chip-Gesetz zeigt, ob sich das bewahrheitet.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-23"
+  "zuletzt": "2026-12-24"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Die Fed hob die Zinsen um 0,25 Prozentpunkte an, Trump äußerte sich enttäuscht über Fed-Chef Warsh.",
-  "was_sich_geaendert_hat": "Die Fed hat trotz Trumps Druck tatsächlich erneut erhöht, die 10-jährige Rendite liegt nun bei 5,01 %.",
-  "kette": "Warsh hält laut Fortune am 2-Prozent-Inflationsziel fest. Trump will niedrigere Zinsen. Der Streit könnte Anleger verunsichern. Der Markt preist laut einem Analysten 4–5 weitere Erhöhungen ein, die Fed-Prognose nennt zwei für 2027. Der Brent-Preis stieg um 3,63 % auf 93,9 $ und könnte die Inflation stützen. Fallen die heutigen PCE-Daten hoch aus, könnten Renditen weiter steigen und Aktien und Bitcoin belasten.",
-  "alltag": "Baufinanzierungen und Ratenkredite in Deutschland dürften bei hohen Weltzinsen teuer bleiben. Sprit und Heizöl könnten wegen des Ölpreises teurer werden.",
-  "geldanlage": "Tech-Aktien wie Nvidia und Bitcoin könnten bei steigenden Renditen leiden. Anleihen werden relativ attraktiver, Gold fiel zuletzt um 0,79 %.",
-  "beobachten": "Heutige PCE-Daten und ob die 10-jährige US-Rendite über 5,01 % steigt.",
+  "ausloeser": "Die PCE-Inflation liegt im November bei 3,8 %, und Trump nennt die Fed ein „größeres Problem als China“.",
+  "was_sich_geaendert_hat": "Die PCE-Daten fielen hoch aus, und der Markt sieht laut Kalshi 88 % Wahrscheinlichkeit für eine Zinserhöhung im Januar.",
+  "kette": "Die Kerninflation steigt, und die Gesamtinflation erreicht ein Drei-Jahres-Hoch. Die 10-jährige US-Rendite liegt bei 5,028 % und ist in einer Woche um 2,7 % gestiegen. Trump verlangt dagegen die weltweit niedrigsten Zinsen. Die Fed unter Warsh hat trotzdem erhöht. Bleibt sie hart, könnte der Konflikt mit dem Weißen Haus offen eskalieren. Das könnte die Unsicherheit und die Renditen weiter erhöhen.",
+  "alltag": "Baufinanzierungen und Ratenkredite dürften bei hohen Weltzinsen teuer bleiben. Tagesgeld und Festgeld könnten attraktiver bleiben.",
+  "geldanlage": "Bitcoin, Nvidia und andere Wachstumswerte leiden eher unter hohen Renditen. Anleihen werden relativ attraktiver.",
+  "beobachten": "Die Fed-Sitzung am 28. Januar und eine 10-Jahres-Rendite über 5,1 % zeigen, ob sich der Druck verschärft.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-23"
+  "zuletzt": "2026-12-24"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
