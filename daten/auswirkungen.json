@@ -80,15 +80,15 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "China erwägt laut Berichten ein Exportverbot für Seltene Erden, und die USA und China verlängern zugleich den Handelsfrieden bis zum 10. Juli.",
-  "was_sich_geaendert_hat": "Die Zollpause läuft nun bis zum 10. Juli statt bis zum 1. Januar, aber ein Seltene-Erden-Verbot als Antwort auf das Chip-Gesetz ist im Gespräch.",
-  "kette": "Die Frist 1. Januar entfällt, und die Börsen stiegen (Nasdaq +1,14 %). Das Chip-Exportgesetz belastet China weiter. Peking könnte mit einem Verbot für Seltene Erden antworten, die für Chips und Elektronik wichtig sind. Das würde Lieferketten verteuern und Chipwerte treffen. Die Berichte sind noch unbestätigt, und der Handelsfrieden könnte dann auch wackeln.",
+  "ausloeser": "Trump will das Chip-Exportgesetz unterschreiben, China kündigt „entschlossene Gegenmaßnahmen“ an.",
+  "was_sich_geaendert_hat": "Die Hoffnung auf ein Veto schwindet, und Peking droht nun offen mit Gegenmaßnahmen, etwa bei Seltenen Erden.",
+  "kette": "Der Kongress hat das Gesetz einstimmig beschlossen, und Trump sagt mehrfach, er unterschreibe. Damit entfällt das Veto-Szenario, auf das Nvidia-Anleger gesetzt hatten. Jefferies sieht bis zu 44 Mrd. US-Dollar Rechenzentrumsumsatz von Nvidia im nächsten Jahr gefährdet. China könnte mit Beschränkungen bei Seltenen Erden antworten. Das könnte Lieferketten verteuern und den neuen Handelsfrieden bis 10. Juli belasten.",
   "alltag": "Direkt spürt das kaum jemand. Elektronik und Autos könnten bei Lieferproblemen teurer werden.",
-  "geldanlage": "Nvidia, ASML und TSMC wären bei einem Verbot am stärksten betroffen. Der Handelsfrieden stützt sie kurzfristig. Gold könnte bei Eskalation gefragt sein.",
-  "beobachten": "Eine offizielle Ankündigung aus Peking oder Trumps Entscheidung über das Chip-Gesetz zeigt, ob sich das bewahrheitet.",
+  "geldanlage": "Nvidia, TSMC und ASML wären bei einer Eskalation am stärksten betroffen. Die Unterschrift ist teilweise eingepreist, denn Nvidia liegt bei 141,83 US-Dollar und ist 40,6 % unter dem Hoch. Gold könnte bei Eskalation gefragt sein.",
+  "beobachten": "Ob Trump bis zur genannten Frist am 1. Januar unterschreibt und ob Peking konkrete Maßnahmen zu Seltenen Erden nennt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-24"
+  "zuletzt": "2026-12-25"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
@@ -132,14 +132,27 @@
  {
   "titel": "Bitcoin: Massive Abflüsse und Marktangst",
   "status": "fortgeschrieben",
-  "ausloeser": "Bitcoin sprang kurz über 48.000 USD, die ETF-Abflüsse gingen weiter, KBW stufte Coinbase ab.",
-  "was_sich_geaendert_hat": "Bitcoin erholte sich auf 44.064 € (24 Stunden +5,2 %), aber Abflüsse und Abstufung von Coinbase dauern an.",
-  "kette": "Der Anstieg geschah bei geringem Feiertagshandel, das Volumen liegt bei 0,61 vom 50-Tage-Schnitt. ETF-Abflüsse von 216,6 Mio. USD am Montag zeigen, dass die Nachfrage fehlt. Hebelpositionen sind laut Decrypt auf Rekordhöhe, das könnte Kurse in beide Richtungen kräftig bewegen. Ein Market Maker erwartet eine Spanne von 42.500 bis 48.000 USD. KBW senkte das Coinbase-Ziel von 221 auf 104 USD, das zeigt schwächere Handelserlöse.",
-  "alltag": "Bitcoin-Sparpläne zeigen weiter Buchverluste, die Erholung ist noch kein Trend. Verkäufe aus Angst machen Verluste oft endgültig.",
-  "geldanlage": "Bitcoin, Coinbase und Strategy (MSTR) bleiben anfällig. Der Angstindex von 10 kann als Chance gelten, ein Boden ist aber nicht bestätigt.",
-  "beobachten": "Ob Bitcoin über 48.000 USD schließt oder unter 42.500 USD fällt.",
+  "ausloeser": "Bitcoin-ETFs erhalten an Heiligabend 282 Mio. US-Dollar Zuflüsse, und heute verfallen Optionen über rund 9 Mrd. US-Dollar.",
+  "was_sich_geaendert_hat": "Erstmals seit den Abflüssen im Dezember gab es wieder Zuflüsse, der Angstindex stieg von 10 auf 15.",
+  "kette": "Der erste Zufluss ist ein Gegensignal zu den Abflüssen von 216,6 Mio. US-Dollar am Montag. Er ist aber klein und fiel in dünnen Feiertagshandel (Volumen 0,65 des 50-Tage-Schnitts). Der große Optionsverfall heute könnte die Kurse stark schwanken lassen, auch weil Hebelpositionen hoch sind. Bitcoin liegt bei 46.342 € (+10,5 % in 7 Tagen, −16,8 % in 30 Tagen). Investing.com sieht einen Bounce in einem größeren Abwärtstrend.",
+  "alltag": "Bitcoin-Sparpläne zeigen weiter Buchverluste. Eine Erholung über die Feiertage ist noch kein Trend.",
+  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben schwankungsanfällig, könnten bei weiteren ETF-Zuflüssen aber Halt finden. Ein Boden ist nicht bestätigt.",
+  "beobachten": "Ob die ETF-Zuflüsse an den nächsten Handelstagen anhalten und Bitcoin die Marke von rund 50.000 US-Dollar überwindet.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-20",
-  "zuletzt": "2026-12-23"
+  "zuletzt": "2026-12-25"
+ },
+ {
+  "titel": "Strategy stoppt neue Schulden, kauft aber weiter Bitcoin",
+  "status": "neu",
+  "ausloeser": "Michael Saylor sagt, Strategy gebe keine Anleihen mehr aus und nutze keine Margin-Kredite mehr. Zugleich kaufte Strategy zum achten Mal in Folge Bitcoin für 68 Mio. US-Dollar.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Ohne neue Anleihen und Kredite fällt eine wichtige Geldquelle für große Bitcoin-Käufe weg. Das nimmt etwas Angst vor Zwangsverkäufen, denn Strategy hat 1,26 Mrd. US-Dollar jährliche Verpflichtungen und einen Free Cashflow von −3,24 Mrd. US-Dollar. Die Käufe dürften dadurch aber kleiner bleiben, die 68 Mio. US-Dollar sind nur ein Bruchteil früherer Summen. Die Aktie stieg 7,31 % auf 65,90 US-Dollar. Details zur Finanzierung nennt die Meldung nicht.",
+  "alltag": "Direkt kaum Folgen. Wer Bitcoin-Sparpläne hat, sieht indirekt, dass ein großer Käufer vorsichtiger wird.",
+  "geldanlage": "Strategy bleibt stark an den Bitcoin-Kurs gebunden: Jede 1.000 US-Dollar bewegen den Bestand um 855 Mio. US-Dollar. Für Bitcoin sinkt das Risiko von Notverkäufen, der große Nachfragetreiber wird aber schwächer.",
+  "beobachten": "Ob die Käufe wöchentlich weitergehen und wie hoch sie ausfallen, sowie die Strategy-Unterstützung bei 58,50 US-Dollar.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-25",
+  "zuletzt": "2026-12-25"
  }
 ]
