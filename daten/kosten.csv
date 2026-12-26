@@ -268,3 +268,13 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-25;Bericht;abo:sonnet;49033;21289;0.0
 2026-12-25;Auswirkungen;abo:sonnet;16679;2027;0.0
 2026-12-25;Lagebild;frei:google/gemini-3.6-flash;25860;3858;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-flash-lite-latest;4327;1918;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-3.5-flash-lite;4743;1475;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-3-flash-preview;4639;2410;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-flash-lite-latest;4634;1749;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-3.5-flash-lite;5246;2411;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-flash-lite-latest;888;378;0.0
+2026-12-26;Vorsortierung;frei:google/gemini-flash-lite-latest;4960;1614;0.0
+2026-12-26;Bericht;abo:sonnet;48704;19995;0.0
+2026-12-26;Auswirkungen;abo:sonnet;16267;1436;0.0
+2026-12-26;Lagebild;frei:google/gemini-flash-lite-latest;24685;3652;0.0

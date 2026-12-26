@@ -80,15 +80,15 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "Trump will das Chip-Exportgesetz unterschreiben, China kündigt „entschlossene Gegenmaßnahmen“ an.",
-  "was_sich_geaendert_hat": "Die Hoffnung auf ein Veto schwindet, und Peking droht nun offen mit Gegenmaßnahmen, etwa bei Seltenen Erden.",
-  "kette": "Der Kongress hat das Gesetz einstimmig beschlossen, und Trump sagt mehrfach, er unterschreibe. Damit entfällt das Veto-Szenario, auf das Nvidia-Anleger gesetzt hatten. Jefferies sieht bis zu 44 Mrd. US-Dollar Rechenzentrumsumsatz von Nvidia im nächsten Jahr gefährdet. China könnte mit Beschränkungen bei Seltenen Erden antworten. Das könnte Lieferketten verteuern und den neuen Handelsfrieden bis 10. Juli belasten.",
-  "alltag": "Direkt spürt das kaum jemand. Elektronik und Autos könnten bei Lieferproblemen teurer werden.",
-  "geldanlage": "Nvidia, TSMC und ASML wären bei einer Eskalation am stärksten betroffen. Die Unterschrift ist teilweise eingepreist, denn Nvidia liegt bei 141,83 US-Dollar und ist 40,6 % unter dem Hoch. Gold könnte bei Eskalation gefragt sein.",
-  "beobachten": "Ob Trump bis zur genannten Frist am 1. Januar unterschreibt und ob Peking konkrete Maßnahmen zu Seltenen Erden nennt.",
+  "ausloeser": "China droht offen mit Vergeltung für das US-Chip-Exportgesetz, Berichte nennen ein mögliches Exportverbot für Seltene Erden.",
+  "was_sich_geaendert_hat": "Chinas Drohungen sind konkreter geworden, und Trump räumt laut BBC ein, das Gesetz könne einen großflächigen Handelskrieg auslösen.",
+  "kette": "Trump will das Gesetz unterschreiben, China warnt vor Chaos in den Lieferketten. Seltene Erden stecken in vielen Elektronik- und Industrieprodukten, und China ist dort ein sehr wichtiger Lieferant. Ein Exportverbot könnte Bauteile und Fertigung verteuern. Das würde die Inflation (PCE 3,8 %) weiter stützen und der Fed weniger Spielraum lassen. Das wiederum könnte die Rendite von 5,03 % hoch halten. Ein Analyst erwartet für ASML 10 bis 20 % weniger Umsatz, das ist aber eine Einzelmeinung.",
+  "alltag": "Elektronik, Autos und Maschinen könnten bei Lieferproblemen teurer werden. Deutsche Zulieferer und Exporteure könnten die Unsicherheit bei Aufträgen spüren.",
+  "geldanlage": "Nvidia, ASML und TSMC wären bei einer Eskalation am stärksten betroffen. Gold könnte gefragt sein. Der DAX (+6,0 % in der Woche) und der S&P 500 preisen bisher wenig Streit ein.",
+  "beobachten": "Ob Trump das Gesetz offiziell unterschreibt und ob Peking ein Exportverbot für Seltene Erden offiziell ankündigt, vor Ablauf des Zollfriedens am 10. Juli 2027.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-25"
+  "zuletzt": "2026-12-26"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
@@ -154,5 +154,18 @@
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-25",
   "zuletzt": "2026-12-25"
+ },
+ {
+  "titel": "Bitcoin: Tief womöglich noch nicht erreicht",
+  "status": "neu",
+  "ausloeser": "Glassnode warnt, nach großen Ausverkäufen drohten oft noch etwa drei Monate lang neue Tiefs. Dazu kommt der Coinbase-Hack vom 25. Dezember.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Bitcoin liegt bei 45.611 € und 57,6 % unter dem Hoch, der Angstindex bei 15. Der Gesamtkryptomarkt fiel in 24 Stunden um 4,91 %, trotz Heiligabend-Zuflüssen von 282 Mio. US-Dollar. Die Wochenbilanz der ETFs ist widersprüchlich, und der Handel ist dünn. Bei so wenig Volumen könnten schon kleine Verkäufe die Kurse stark bewegen. Zusätzlich kann ein Hack bei der größten US-Börse das Vertrauen belasten, auch wenn Kundengelder laut Coinbase sicher sind. Die Erholung der letzten sieben Tage (+4,5 %) wäre dann nur ein Zwischenhoch.",
+  "alltag": "Bitcoin-Sparpläne bleiben vorerst im Minus. Wer sparen will, sollte nur Geld einsetzen, das er lange nicht braucht.",
+  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben sehr schwankungsanfällig. Die Zinsen von über 5 % machen risikolose Anleihen relativ attraktiv.",
+  "beobachten": "Fällt Bitcoin unter das letzte Tief, wäre das Warnsignal bestätigt. Dazu zählen die Schwelle 45.000 € und die Zahlen der ETF-Zuflüsse in den nächsten Handelstagen.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-26",
+  "zuletzt": "2026-12-26"
  }
 ]

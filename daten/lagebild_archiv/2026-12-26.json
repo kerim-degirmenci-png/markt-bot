@@ -1,0 +1,201 @@
+{
+ "grosswetterlage": "Die weltweiten Finanzmärkte präsentieren sich zum Ausklang des Jahres 2026 in ruhigem Feiertagshandel mit leichten Kursgewinnen bei den wichtigsten Aktienindizes wie S&P 500 und Nasdaq. Belastend wirken jedoch anhaltende fundamentale Sorgen, angeführt von einer verharrenden zehnjährigen US-Staatsanleihenrendite von 5,03 Prozent und einer auf ein Dreijahreshoch gestiegenen Inflation. Die US-Notenbank steht im Vorfeld ihrer Entscheidung Ende Januar stark im Fokus, während Präsident Trump die Fed scharf angreift und Zinserhöhungen als andere Form von Inflation bezeichnet. Im Technologiesektor schürt die bevorstehende Unterzeichnung des strengen US-Chip-Exportgesetzes durch Trump massive Ängste vor einem weltweiten Handelskrieg, nachdem China bereits mit Vergeltungsmaßnahmen wie Exportverboten für Seltene Erden droht. Am Kryptomarkt kämpft Bitcoin trotz zwischenzeitlicher Erholungsimpulse und positiver ETF-Zuflüsse mit anhaltender extremer Angst, die durch einen gemeldeten Exploit bei der Kryptobörse Coinbase an Weihnachten zusätzlich belastet wird. Große Investoren wie Ray Dalio und Stanley Druckenmiller warnen derweil vor makroökonomischen Schuldenkrisen und extremen Konzentrationsrisiken im Technologiesektor.",
+ "themen": [
+  {
+   "name": "Weltweite Zinserhöhungen",
+   "seit": "2026-11-18",
+   "status": "wächst",
+   "zusammenfassung": "Die US-Inflation hat ein Dreijahreshoch erreicht und die 10-Jahres-Rendite verharrt hartnäckig bei 5,03 Prozent. Seit 158 Tagen hat sich kein Fed-Vertreter mehr taubenhaft geäußert, was den Druck auf die Notenbank hoch hält.",
+   "bedeutung": "Dauerhaft hohe Zinsen verteuern Kredite, belasten Wachstumsaktien und entziehen zinslosen Anlagen wie Bitcoin die Attraktivität.",
+   "beobachten": "Entwicklung der US-Anleiherenditen und Signale im Vorfeld der Fed-Sitzung am 28. Januar 2027.",
+   "betrifft": [
+    "Bitcoin",
+    "NVDA",
+    "MSFT",
+    "MSTR",
+    "JPM"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "KI-Finanzierung und Blasen-Risiken",
+   "seit": "2026-11-20",
+   "status": "wächst",
+   "zusammenfassung": "Big Tech hat seine Investitionen 2026 fast verdoppelt, während Unternehmen wie Alphabet und Amazon trotz Gewinn einen negativen freien Cashflow aufweisen. Ehemaliger SEC-Chef Gensler warnt vor einem Höhepunkt der KI-Ausgaben Ende 2027.",
+   "bedeutung": "Enorme Vorleistungen im KI-Bereich bei gleichzeitig steigenden Kapitalkosten erhöhen das Risiko von Überkapazitäten und Enttäuschungen.",
+   "beobachten": "Entwicklung des freien Cashflows der Tech-Giganten und Reaktionen auf Großinvestoren-Positionierungen wie die von Michael Burry.",
+   "betrifft": [
+    "NVDA",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "AAPL"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "Trump gegen die Unabhängigkeit der Fed",
+   "seit": "2026-12-06",
+   "status": "wächst",
+   "zusammenfassung": "Trump bezeichnet die Fed erneut als das größte Problem des Landes und kritisiert Zinserhöhungen als verdeckte Inflation, während Fed-Chef Warsh auf der Unabhängigkeit beharrt.",
+   "bedeutung": "Politische Einflussnahme schürt Inflationsängste an den Anleihemärkten und sorgt für zusätzliche Volatilität.",
+   "beobachten": "Öffentliche Auseinandersetzungen zwischen Weißem Haus und Notenbank.",
+   "betrifft": [
+    "Bitcoin",
+    "JPM",
+    "AAPL",
+    "BRK-B"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "Bitcoin: Extreme Angst und ETF-Abflüsse",
+   "seit": "2026-11-14",
+   "status": "stabil",
+   "zusammenfassung": "Bitcoin pendelt um die Marke von 45.611 Euro bzw. knapp unter 50.000 US-Dollar, während der Angstindex bei extremen 15 verharrt. Nach zwischenzeitlichen Zuflüssen gab es zuletzt auch wieder deutliche Nettoabflüsse in den ETFs.",
+   "bedeutung": "Dünnes Feiertagsvolumen und anhaltender Verkaufsdruck lassen trotz starker ETF-Phasen noch keinen nachhaltigen Trendwechsel erkennen.",
+   "beobachten": "Nachhaltigkeit der ETF-Ströme und das Erreichen charttechnischer Unterstützungen nach Warnungen vor weiteren Tiefs.",
+   "betrifft": [
+    "Bitcoin",
+    "MSTR",
+    "COIN"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "Zolldrohungen und Handelspolitik",
+   "seit": "2026-12-14",
+   "status": "wächst",
+   "zusammenfassung": "Neben dem bis Sommer 2027 verlängerten Zollfrieden mit China setzt Trump neue Fristen für Kanada und verhängt 100-Prozent-Zölle auf Anthrazitkohle-Importe.",
+   "bedeutung": "Neue Zölle und protektionistische Maßnahmen erhöhen die Unsicherheit für globale Lieferketten und Exporteure.",
+   "beobachten": "Umsetzung der Kanada-Frist zum Jahreswechsel und Reaktionen der Handelspartner.",
+   "betrifft": [
+    "TSLA",
+    "NVDA",
+    "TSM",
+    "ASML",
+    "005930.KS"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "KI-Regulierung und Chip-Exportkontrollen",
+   "seit": "2026-12-19",
+   "status": "wächst",
+   "zusammenfassung": "Trump steht kurz vor der Unterzeichnung des Chip-Exportgesetzes. China warnt vor katastrophalem Chaos in den Lieferketten und droht offen mit Exportverboten für Seltene Erden.",
+   "bedeutung": "Gefährdung der Umsätze westlicher Halbleiterkonzerne im wichtigen chinesischen Markt und drohende Rohstoffknappheit.",
+   "beobachten": "Offizielle Unterzeichnung und konkrete Gegenmaßnahmen aus Peking.",
+   "betrifft": [
+    "NVDA",
+    "TSM",
+    "ASML",
+    "005930.KS"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "Coinbase-Hack an Weihnachten",
+   "seit": "2026-12-25",
+   "status": "neu",
+   "zusammenfassung": "Coinbase hat am Weihnachtstag einen Exploit bestätigt, bei dem Firmengelder entwendet wurden. Während das Unternehmen von einem kleinen Betrag spricht, schätzen Beobachter den Schaden auf über 85 Millionen Dollar.",
+   "bedeutung": "Sicherheitsvorfälle bei großen Krypto-Börsen kratzen am Vertrauen von Institutionen und Anlegern und können regulatorische Aufmerksamkeit auf sich ziehen.",
+   "beobachten": "Offizielle Schadensbilanz von Coinbase und Reaktionen der Kunden sowie Regulierungsbehörden.",
+   "betrifft": [
+    "COIN",
+    "Bitcoin"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "Iran-Krieg und Ölpreis",
+   "seit": "2026-12-11",
+   "status": "erledigt",
+   "zusammenfassung": "Der Ölpreis der Sorte Brent hat sich um 90,80 US-Dollar stabilisiert, da unmittelbare militärische Eskalationen ausgeblieben sind.",
+   "bedeutung": "Ein stabiler Ölpreis nimmt akuten Druck von der Inflationsentwicklung.",
+   "beobachten": "Geopolitische Signale im Nahen Osten.",
+   "betrifft": [
+    "XOM",
+    "2222.SR",
+    "TSLA"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  },
+  {
+   "name": "Krypto-Regulierung wird klarer",
+   "seit": "2026-12-20",
+   "status": "stabil",
+   "zusammenfassung": "Der Landwirtschaftsausschuss des US-Senats hat den Digital Commodity Intermediaries Act weitergebracht und die Aufsicht verfeinert sich.",
+   "bedeutung": "Schafft mittel- bis langfristig institutionelle Rechtssicherheit trotz anhaltender parlamentarischer Hürden.",
+   "beobachten": "Fortschritte bei der Gesetzgebung im Kongress im neuen Jahr.",
+   "betrifft": [
+    "Bitcoin",
+    "COIN"
+   ],
+   "letzte_aenderung": "2026-12-26"
+  }
+ ],
+ "profile": [
+  {
+   "wert": "Bitcoin",
+   "trend": "Kurs erholt sich auf rund 45.611 EUR / knapp 50.000 USD (+4,5 % in 7 Tagen), verbleibt mit einem Angstindex von 15 aber in extremem Angstmodus.",
+   "geschichte": "Nach dem großen Optionsverfall an Weihnachten und anhaltenden ETF-Schwankungen kämpft Bitcoin um die psychologisch wichtige Marke von 50.000 Dollar. Berichte über Wallet-Transaktionen von Trump Media und Warnungen von Analysten vor potenziellen neuen Tiefs sorgen für anhaltende Nervosität.",
+   "risiken": "Glassnode warnt vor noch nicht erreichten Marktbodentiefs und hohem Verkaufsdruck bei dünnem Feiertagsvolumen.",
+   "chancen": "Starke langfristige ETF-Basis und regulatorische Fortschritte wie geplante Krypto-Zulassungen in US-Rentenplänen ab Februar 2027."
+  },
+  {
+   "wert": "NVDA",
+   "trend": "Notiert bei 141,83 USD (+0,72 % am Tag), bleibt aber mit 40,6 % massiv unter dem 52-Wochen-Hoch.",
+   "geschichte": "Die Aussicht auf das von Trump unterzeichnete Chip-Exportgesetz und drohende chinesische Vergeltungsmaßnahmen belasten die Aktie. Gleichzeitig stützen gigantische geplante Hardware-Ausgaben von Großenkunden wie SpaceX die langfristigen Aussichten.",
+   "risiken": "Umsatzeinbußen im wichtigen China-Geschäft und drohende Lieferkettenprobleme durch Restriktionen für Seltene Erden.",
+   "chancen": "Ungebrochen hohe fundamentale Nachfrage nach modernster KI-Infrastruktur."
+  },
+  {
+   "wert": "MSFT",
+   "trend": "Kurs bei 466,63 USD (+1,40 %), rund 15,9 % unter dem 52-Wochen-Hoch.",
+   "geschichte": "Microsoft profitiert von starker Nachfrage, sieht sich jedoch mit Berichten konfrontiert, dass Partner OpenAI das Tempo seiner Leistungssteigerungen verlangsamt hat. Zudem drückt der massive Investitionsaufwand auf den freien Cashflow.",
+   "risiken": "Klumpenrisiko durch starke Abhängigkeit von OpenAI und hoher Kapitaleinsatz für Rechenzentren.",
+   "chancen": "Hervorragende Marktstellung im Bereich Unternehmenssoftware und Cloud-Dienste."
+  },
+  {
+   "wert": "COIN",
+   "trend": "Leichte Erholung auf 101,72 USD (+3,55 %), notiert jedoch weiterhin 60,2 % unter dem 52-Wochen-Hoch.",
+   "geschichte": "Coinbase steht nach einem bestätigten Exploit am Weihnachtstag, bei dem Firmengelder entwendet wurden, im Fokus. Während Kundengelder laut Unternehmen sicher sind, belasten potenzielle Millionenverluste das Image.",
+   "risiken": "Reputationsschaden und mögliche behördliche Untersuchungen nach dem Sicherheitsvorfall.",
+   "chancen": "Langfristiger Profiteur einer klareren US-Krypto-Regulierung und etablierter Marktplatz für institutionelle Kunden."
+  },
+  {
+   "wert": "MSTR",
+   "trend": "Starker Tagesgewinn auf 65,90 USD (+7,31 %) im Zuge der Bitcoin-Erholung, aber 66,4 % unter dem Jahreshoch.",
+   "geschichte": "Strategy kaufte in der achten Woche in Folge Bitcoin nach, kündigte jedoch an, vorerst keine neuen Anleihen oder Kredite für weitere Käufe aufzunehmen, um das Risiko zu begrenzen.",
+   "risiken": "Hohe bestehende Zins- und Tilgungsverpflichtungen bei starker Volatilität des zugrundeliegenden Bitcoin-Kurses.",
+   "chancen": "Weiterhin gehebelte Partizipation an einer möglichen Erholung des Kryptomarktes."
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2026-12-31",
+   "was": "Jahresend-Umschichtungen institutioneller Investoren und Frist für Kanada-Zölle"
+  },
+  {
+   "datum": "2027-01-28",
+   "was": "Zinsentscheidung der US-Notenbank Fed"
+  },
+  {
+   "datum": "2027-02-01",
+   "was": "Geplante Zulassung von Krypto-Assets in US-Rentenplänen"
+  },
+  {
+   "datum": "2027-07-10",
+   "was": "Ende des verlängerten US-China-Handelsfriedens"
+  }
+ ],
+ "lernnotizen": [
+  "Marktbewegungen bei Tech-Werten folgen zunehmend politischen Vorgaben (Exportkontrollen) statt reiner Quartalszahlen.",
+  "Bitcoin-ETF-Abflüsse wirken bei geringem Handelsvolumen wie ein massiver Kursbeschleuniger nach unten.",
+  "Extreme Angst (Index < 15) ist ein Indikator für Überverkauftheit, aber kein Garant für eine sofortige Trendwende.",
+  "Hohe Staatsanleiherenditen (5% Marke) fungieren als hartes Limit für die Bewertung von Tech-Wachstumsaktien.",
+  "Sicherheitsvorfälle (wie Hacks an Feiertagen) treffen Kryptowerte und Börsenaktien oft kurzfristig hart durch Vertrauensverlust.",
+  "Ein handelspolitischer Aufschub kann Aktienmärkte selbst bei hoher Inflation kurzfristig spürbar beflügeln."
+ ],
+ "stand": "2026-12-26"
+}
