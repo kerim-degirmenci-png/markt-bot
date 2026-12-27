@@ -80,15 +80,15 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "China droht offen mit Vergeltung für das US-Chip-Exportgesetz, Berichte nennen ein mögliches Exportverbot für Seltene Erden.",
-  "was_sich_geaendert_hat": "Chinas Drohungen sind konkreter geworden, und Trump räumt laut BBC ein, das Gesetz könne einen großflächigen Handelskrieg auslösen.",
-  "kette": "Trump will das Gesetz unterschreiben, China warnt vor Chaos in den Lieferketten. Seltene Erden stecken in vielen Elektronik- und Industrieprodukten, und China ist dort ein sehr wichtiger Lieferant. Ein Exportverbot könnte Bauteile und Fertigung verteuern. Das würde die Inflation (PCE 3,8 %) weiter stützen und der Fed weniger Spielraum lassen. Das wiederum könnte die Rendite von 5,03 % hoch halten. Ein Analyst erwartet für ASML 10 bis 20 % weniger Umsatz, das ist aber eine Einzelmeinung.",
-  "alltag": "Elektronik, Autos und Maschinen könnten bei Lieferproblemen teurer werden. Deutsche Zulieferer und Exporteure könnten die Unsicherheit bei Aufträgen spüren.",
-  "geldanlage": "Nvidia, ASML und TSMC wären bei einer Eskalation am stärksten betroffen. Gold könnte gefragt sein. Der DAX (+6,0 % in der Woche) und der S&P 500 preisen bisher wenig Streit ein.",
-  "beobachten": "Ob Trump das Gesetz offiziell unterschreibt und ob Peking ein Exportverbot für Seltene Erden offiziell ankündigt, vor Ablauf des Zollfriedens am 10. Juli 2027.",
+  "ausloeser": "S&P Global senkt Nvidia von AA auf AA- wegen Risiken bei Unternehmensführung und Regulierung.",
+  "was_sich_geaendert_hat": "Neu ist die Herabstufung durch S&P. Zudem legt Trump laut Bericht kein Veto gegen das Chip-Exportgesetz ein, und China droht mit Gegenmaßnahmen.",
+  "kette": "S&P verweist auf Risiken bei Unternehmensführung und Regulierung. Das passt zum Chip-Exportgesetz, gegen das Trump laut Bericht kein Veto einlegt. China droht mit Vergeltung, etwa über Seltene Erden. Nvidia liegt 40,6 % unter dem Hoch, ASML 32,2 %. AA- ist weiter eine sehr gute Note, und Nvidias freier Cashflow von 77,3 Mrd. US-Dollar ist positiv. Der Cashflow liegt aber nur beim 0,70-Fachen des Gewinns und damit unter der Warnschwelle von 0,8.",
+  "alltag": "Elektronik und Maschinen könnten bei Lieferproblemen teurer werden. Deutsche Zulieferer könnten Unsicherheit bei Aufträgen spüren.",
+  "geldanlage": "Nvidia, ASML und TSMC bleiben bei einer Eskalation anfällig. Der DAX (+6,0 % in der Woche) und der S&P 500 preisen wenig Streit ein.",
+  "beobachten": "Ob China konkrete Gegenmaßnahmen nennt und ob die Unterzeichnung des Gesetzes bestätigt wird.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-26"
+  "zuletzt": "2026-12-27"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
@@ -157,15 +157,28 @@
  },
  {
   "titel": "Bitcoin: Tief womöglich noch nicht erreicht",
-  "status": "neu",
-  "ausloeser": "Glassnode warnt, nach großen Ausverkäufen drohten oft noch etwa drei Monate lang neue Tiefs. Dazu kommt der Coinbase-Hack vom 25. Dezember.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Bitcoin liegt bei 45.611 € und 57,6 % unter dem Hoch, der Angstindex bei 15. Der Gesamtkryptomarkt fiel in 24 Stunden um 4,91 %, trotz Heiligabend-Zuflüssen von 282 Mio. US-Dollar. Die Wochenbilanz der ETFs ist widersprüchlich, und der Handel ist dünn. Bei so wenig Volumen könnten schon kleine Verkäufe die Kurse stark bewegen. Zusätzlich kann ein Hack bei der größten US-Börse das Vertrauen belasten, auch wenn Kundengelder laut Coinbase sicher sind. Die Erholung der letzten sieben Tage (+4,5 %) wäre dann nur ein Zwischenhoch.",
-  "alltag": "Bitcoin-Sparpläne bleiben vorerst im Minus. Wer sparen will, sollte nur Geld einsetzen, das er lange nicht braucht.",
-  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben sehr schwankungsanfällig. Die Zinsen von über 5 % machen risikolose Anleihen relativ attraktiv.",
-  "beobachten": "Fällt Bitcoin unter das letzte Tief, wäre das Warnsignal bestätigt. Dazu zählen die Schwelle 45.000 € und die Zahlen der ETF-Zuflüsse in den nächsten Handelstagen.",
+  "status": "fortgeschrieben",
+  "ausloeser": "Bitcoin-ETFs stehen 2026 erstmals im Jahresminus (7,45 Mrd. US-Dollar Abfluss), und Trump Media soll fast 2.800 Bitcoin an Börsen verschoben haben.",
+  "was_sich_geaendert_hat": "Neu sind das ETF-Jahresminus und die unbestätigte Verschiebung von Trump-Media-Bitcoin an Börsen. Der Kurs liegt mit 45.907 € leicht über dem Stand von gestern (45.611 €).",
+  "kette": "Die ETFs haben 2026 netto 7,45 Mrd. US-Dollar abgegeben. Damit fehlt dem Markt ein wichtiger Käufer. Die Zuflüsse von 281,7 Mio. US-Dollar an einem Tag reichen nicht aus, um das auszugleichen, denn im Dezember lagen die Abflüsse nahe 1,7 Mrd. US-Dollar. Trump Media hat fast 2.800 Bitcoin an Börsen verschoben. Das könnte Verkäufe bedeuten, ist aber nicht bestätigt. Im dünnen Feiertagshandel (Volumen 0,75-fach des Schnitts) könnten schon kleine Verkäufe den Kurs bewegen. Der Angstindex steht bei 16.",
+  "alltag": "Bitcoin-Sparpläne bleiben vorerst im Minus. Die 7-Tage-Erholung von 5,8 % ist noch keine Trendwende.",
+  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben stark schwankungsanfällig. Bei einer 10-Jahres-Rendite von 5,03 % sind Anleihen relativ attraktiv.",
+  "beobachten": "Ob die ETF-Zuflüsse an den nächsten Handelstagen anhalten und ob Bitcoin über 50.000 US-Dollar (aktuell 49.856) bleibt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-26",
-  "zuletzt": "2026-12-26"
+  "zuletzt": "2026-12-27"
+ },
+ {
+  "titel": "Coinbase-Hack: Vertrauen in Krypto-Börsen",
+  "status": "neu",
+  "ausloeser": "Coinbase bestätigt, dass Angreifer über einen Fehler bei Einzahlungen etwa 80 bis 86 Mio. US-Dollar Firmengeld abgezogen haben.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Angreifer nutzten einen Fehler bei der Verarbeitung von Einzahlungen. Der Verlust von 86 Mio. US-Dollar ist laut The Block größer als das operative Ergebnis des letzten Quartals. Das ist aber eine Onchain-Schätzung und keine Firmenzahl. Coinbase sagt, Kundengelder seien nicht betroffen, und versucht, das Geld zurückzuholen. Die Aktie stieg dennoch um 3,55 % auf 101,72 US-Dollar, der Markt nimmt es also bisher gelassen. Sollten weitere Schwachstellen auftauchen, könnte das Vertrauen von Neueinsteigern leiden, gerade bei extremer Angst.",
+  "alltag": "Kundengelder sind laut Coinbase sicher. Wer Krypto auf Börsen hält, sollte Sicherheitsmeldungen aber im Blick behalten.",
+  "geldanlage": "Coinbase-Aktie und Bitcoin könnten bei weiteren Sicherheitsproblemen unter Druck geraten. Gold und Anleihen wirken stabiler.",
+  "beobachten": "Ob Coinbase die Prüfung der internen Kontrollen abschließt und den Schaden offiziell beziffert.",
+  "wahrscheinlichkeit": "eher unwahrscheinlich",
+  "seit": "2026-12-27",
+  "zuletzt": "2026-12-27"
  }
 ]
