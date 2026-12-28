@@ -52,19 +52,6 @@
   "zuletzt": "2026-12-24"
  },
  {
-  "titel": "Krypto in US-Rentenplänen: möglicher Rückenwind ab 2027",
-  "status": "neu",
-  "ausloeser": "Das US-Arbeitsministerium schafft eine Regel, die ab Februar 2027 Krypto in Rentenpläne bringen könnte. Senatorin Lummis fordert, dass die USA 1 Million Bitcoin kaufen.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Bisher bremsen Rechtsrisiken Anbieter von Rentenplänen bei Krypto. Fällt die Regel weg, könnten Anbieter Bitcoin-Produkte anbieten. Das könnte langfristig stetige ETF-Zuflüsse bringen. Bis Februar 2027 ist es aber noch hin, und der Staatskauf ist nur eine Forderung. Kurzfristig überwiegen Zinsangst und Verkäufe.",
-  "alltag": "Wer in den USA arbeitet, könnte später Krypto im Rentenplan haben. In Deutschland ändert sich dadurch direkt nichts.",
-  "geldanlage": "Bitcoin-ETFs und Coinbase könnten langfristig profitieren. Kurzfristig ist die Wirkung gering.",
-  "beobachten": "Der Beginn der Regel im Februar 2027 und weitere ETF-Zuflüsse nach den 570,9 Mio. $ der letzten Woche.",
-  "wahrscheinlichkeit": "eher unwahrscheinlich",
-  "seit": "2026-12-14",
-  "zuletzt": "2026-12-14"
- },
- {
   "titel": "Handelsabkommen mit Vietnam und Indien vor Trump-Xi-Treffen",
   "status": "neu",
   "ausloeser": "Die USA unterzeichneten Handelsabkommen mit Vietnam und Indien, und die Zollpause mit China endet am 1.1.2027.",
@@ -80,28 +67,28 @@
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "S&P Global senkt Nvidia von AA auf AA- wegen Risiken bei Unternehmensführung und Regulierung.",
-  "was_sich_geaendert_hat": "Neu ist die Herabstufung durch S&P. Zudem legt Trump laut Bericht kein Veto gegen das Chip-Exportgesetz ein, und China droht mit Gegenmaßnahmen.",
-  "kette": "S&P verweist auf Risiken bei Unternehmensführung und Regulierung. Das passt zum Chip-Exportgesetz, gegen das Trump laut Bericht kein Veto einlegt. China droht mit Vergeltung, etwa über Seltene Erden. Nvidia liegt 40,6 % unter dem Hoch, ASML 32,2 %. AA- ist weiter eine sehr gute Note, und Nvidias freier Cashflow von 77,3 Mrd. US-Dollar ist positiv. Der Cashflow liegt aber nur beim 0,70-Fachen des Gewinns und damit unter der Warnschwelle von 0,8.",
+  "ausloeser": "Trump will das Chip-Exportgesetz nicht unterschreiben, aber auch nicht stoppen. Die Berichte dazu widersprechen sich teilweise.",
+  "was_sich_geaendert_hat": "Das Gesetz tritt laut BBC ohne Unterschrift in Kraft, Asiens Börsen und Halbleiterwerte gaben nach.",
+  "kette": "Strengere Exportkontrollen schränken Chip-Verkäufe nach China ein. China droht mit Gegenmaßnahmen, etwa über Seltene Erden. Das könnte Lieferketten für Chiphersteller verteuern. Asiens Halbleiterwerte gaben bereits nach, AMD fiel in einer Woche um 6,2 %. Die Zollpause mit China läuft laut Lagebild noch bis zum 10. Juli 2027.",
   "alltag": "Elektronik und Maschinen könnten bei Lieferproblemen teurer werden. Deutsche Zulieferer könnten Unsicherheit bei Aufträgen spüren.",
-  "geldanlage": "Nvidia, ASML und TSMC bleiben bei einer Eskalation anfällig. Der DAX (+6,0 % in der Woche) und der S&P 500 preisen wenig Streit ein.",
-  "beobachten": "Ob China konkrete Gegenmaßnahmen nennt und ob die Unterzeichnung des Gesetzes bestätigt wird.",
+  "geldanlage": "Nvidia, AMD, ASML und TSM bleiben bei einer Eskalation anfällig. Seltene-Erden-Aktien stiegen zuletzt.",
+  "beobachten": "Konkrete Gegenmaßnahmen Chinas oder eine formale Bestätigung, dass das Gesetz in Kraft ist.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Die PCE-Inflation liegt im November bei 3,8 %, und Trump nennt die Fed ein „größeres Problem als China“.",
-  "was_sich_geaendert_hat": "Die PCE-Daten fielen hoch aus, und der Markt sieht laut Kalshi 88 % Wahrscheinlichkeit für eine Zinserhöhung im Januar.",
-  "kette": "Die Kerninflation steigt, und die Gesamtinflation erreicht ein Drei-Jahres-Hoch. Die 10-jährige US-Rendite liegt bei 5,028 % und ist in einer Woche um 2,7 % gestiegen. Trump verlangt dagegen die weltweit niedrigsten Zinsen. Die Fed unter Warsh hat trotzdem erhöht. Bleibt sie hart, könnte der Konflikt mit dem Weißen Haus offen eskalieren. Das könnte die Unsicherheit und die Renditen weiter erhöhen.",
-  "alltag": "Baufinanzierungen und Ratenkredite dürften bei hohen Weltzinsen teuer bleiben. Tagesgeld und Festgeld könnten attraktiver bleiben.",
-  "geldanlage": "Bitcoin, Nvidia und andere Wachstumswerte leiden eher unter hohen Renditen. Anleihen werden relativ attraktiver.",
-  "beobachten": "Die Fed-Sitzung am 28. Januar und eine 10-Jahres-Rendite über 5,1 % zeigen, ob sich der Druck verschärft.",
-  "wahrscheinlichkeit": "wahrscheinlich",
+  "ausloeser": "Trump nennt die Fed den „größten und gefährlichsten Feind“ der USA und fordert die weltweit niedrigsten Zinsen.",
+  "was_sich_geaendert_hat": "Die Wortwahl ist deutlich schärfer geworden, die 10-Jahres-Rendite bleibt bei 5,03 %.",
+  "kette": "Trump verlangt niedrigere Zinsen, die Fed hat zuletzt aber erhöht. Die 10-jährige US-Rendite steht bei 5,028 %. Misstrauen in die Unabhängigkeit der Fed könnte Anleger nach höheren Renditen als Ausgleich verlangen lassen. Das würde Kredite und Staatsschulden verteuern. Der nächste Prüfstein ist die Sitzung am 28. Januar 2027.",
+  "alltag": "Baufinanzierungen und Ratenkredite dürften bei hohen Weltzinsen teuer bleiben. Tages- und Festgeld bleiben eher attraktiv.",
+  "geldanlage": "Bitcoin und Wachstumswerte wie Nvidia leiden eher unter hohen Renditen. Anleihen werden relativ attraktiver, Gold könnte als Absicherung gefragt sein.",
+  "beobachten": "Ein Anstieg der 10-Jahres-Rendite deutlich über 5,03 % oder das Fed-Protokoll nach Xetra-Schluss.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-24"
+  "zuletzt": "2026-12-28"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
@@ -158,15 +145,15 @@
  {
   "titel": "Bitcoin: Tief womöglich noch nicht erreicht",
   "status": "fortgeschrieben",
-  "ausloeser": "Bitcoin-ETFs stehen 2026 erstmals im Jahresminus (7,45 Mrd. US-Dollar Abfluss), und Trump Media soll fast 2.800 Bitcoin an Börsen verschoben haben.",
-  "was_sich_geaendert_hat": "Neu sind das ETF-Jahresminus und die unbestätigte Verschiebung von Trump-Media-Bitcoin an Börsen. Der Kurs liegt mit 45.907 € leicht über dem Stand von gestern (45.611 €).",
-  "kette": "Die ETFs haben 2026 netto 7,45 Mrd. US-Dollar abgegeben. Damit fehlt dem Markt ein wichtiger Käufer. Die Zuflüsse von 281,7 Mio. US-Dollar an einem Tag reichen nicht aus, um das auszugleichen, denn im Dezember lagen die Abflüsse nahe 1,7 Mrd. US-Dollar. Trump Media hat fast 2.800 Bitcoin an Börsen verschoben. Das könnte Verkäufe bedeuten, ist aber nicht bestätigt. Im dünnen Feiertagshandel (Volumen 0,75-fach des Schnitts) könnten schon kleine Verkäufe den Kurs bewegen. Der Angstindex steht bei 16.",
-  "alltag": "Bitcoin-Sparpläne bleiben vorerst im Minus. Die 7-Tage-Erholung von 5,8 % ist noch keine Trendwende.",
-  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben stark schwankungsanfällig. Bei einer 10-Jahres-Rendite von 5,03 % sind Anleihen relativ attraktiv.",
-  "beobachten": "Ob die ETF-Zuflüsse an den nächsten Handelstagen anhalten und ob Bitcoin über 50.000 US-Dollar (aktuell 49.856) bleibt.",
+  "ausloeser": "Bitcoin fiel unter 48.500 Dollar zurück, nachdem er kurz 50.000 erreicht hatte. Der Angstindex sank auf 13.",
+  "was_sich_geaendert_hat": "Die kurze Erholung ist abgeebbt, der Angstindex fiel von 14 auf 13.",
+  "kette": "Bitcoin liegt bei 45.265 € (+6,0 % in 7 Tagen, -19,5 % in 30 Tagen). Die 50.000 Dollar waren eine Hürde, an der Verkäufer einstiegen. Zu den Belastungen zählen ETF-Abflüsse, der Coinbase-Hack und die hohen Renditen. Der Handel ist dünn, das Volumen liegt beim 0,45-Fachen des Schnitts. Kleine Verkäufe könnten daher große Ausschläge auslösen.",
+  "alltag": "Bitcoin-Sparpläne bleiben vorerst im Minus. Die Erholung der letzten Woche ist noch keine Trendwende.",
+  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben stark schwankungsanfällig. Extreme Angst ist historisch oft ein Gegensignal, bestätigt aber keinen Boden.",
+  "beobachten": "Ein Tagesschluss über 50.000 Dollar oder ein Rückfall unter 48.000 Dollar sowie die Jahresend-Umschichtungen am 31. Dezember.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-26",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-28"
  },
  {
   "titel": "Coinbase-Hack: Vertrauen in Krypto-Börsen",
@@ -180,5 +167,18 @@
   "wahrscheinlichkeit": "eher unwahrscheinlich",
   "seit": "2026-12-27",
   "zuletzt": "2026-12-27"
+ },
+ {
+  "titel": "KI-Boom: Finanzierungslücke und teure Ausfallversicherungen",
+  "status": "neu",
+  "ausloeser": "JPMorgan sieht eine Finanzierungslücke von 595 Mrd. Dollar bei fünf KI-Konzernen, dazu kommen Meldungen über langsameres Wachstum bei OpenAI und Anthropic.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Die Lücke von 595 Mrd. Dollar für 2027 und 2028 muss laut JPMorgan teils über Anleihekäufer gedeckt werden. Bei einer US-Rendite von über 5 % wird diese Finanzierung teuer. Die Preise für Ausfallversicherungen (CDS) sind auf Rekord gestiegen. Wächst das Geschäft von OpenAI und Anthropic langsamer, könnten Chip- und Cloud-Aufträge später schwächer ausfallen. Das würde Nvidia, Broadcom und andere Zulieferer treffen. Alphabet (-1,16 Mrd. Dollar) und Amazon (-34,7 Mrd. Dollar) haben schon negativen freien Cashflow.",
+  "alltag": "Direkt spürt das kaum jemand. ETF-Sparpläne auf Nasdaq oder S&P 500 könnten aber stärker schwanken.",
+  "geldanlage": "KI-nahe Werte wie Nvidia, Broadcom, Alphabet und Amazon wären anfälliger, Qualitätswerte mit stabilem Cashflow eher robuster. Bitcoin hängt oft an der Stimmung bei Tech-Werten.",
+  "beobachten": "Weitere Rekorde bei den CDS-Preisen der KI-Konzerne oder neue Anleiheemissionen in den kommenden Wochen.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-28",
+  "zuletzt": "2026-12-28"
  }
 ]
