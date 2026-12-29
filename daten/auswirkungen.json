@@ -13,19 +13,6 @@
   "zuletzt": "2026-12-19"
  },
  {
-  "titel": "Oracle und OpenAI: Zweifel an der KI-Finanzierung",
-  "status": "fortgeschrieben",
-  "ausloeser": "Oracle übertraf die Erwartungen, erwartet aber für die zweite Hälfte des Geschäftsjahrs etwa -5 Mrd. $ Free Cashflow.",
-  "was_sich_geaendert_hat": "Der befürchtete Fehlschlag blieb aus, die Aktie stieg nachbörslich um rund 4 %, doch der negative Cashflow bleibt.",
-  "kette": "Oracle meldete mehr Umsatz und Gewinn als erwartet und hob den Gewinnausblick auf mehr als 8,10 $ je Aktie. Das stützt die Nachfrage nach KI-Rechenleistung und damit nach Chips. Zugleich kostet der Ausbau Geld: Etwa -5 Mrd. $ Free Cashflow sind für die zweite Jahreshälfte angekündigt. Das Geld muss über Schulden kommen, und für 2027 werden bis zu 2,4 Billionen $ neue US-Unternehmensanleihen erwartet. Steigende Zinsen könnten diese Finanzierung verteuern. Die Cloud-Zahlen (80 % oder 146 %) sind widersprüchlich und nicht geklärt.",
-  "alltag": "Direkt spürt das kaum jemand. Sparpläne und ETFs auf den Nasdaq könnten aber weiter schwanken.",
-  "geldanlage": "Oracle könnte kurzfristig stützen, ebenso Chipwerte wie ASML und TSMC. Nvidia bleibt wegen Finanzierungs- und Kontrollsorgen anfällig.",
-  "beobachten": "Entscheidend ist, ob Oracle-Anleihen und die Nvidia-Aktie (Marke 125 $) in den nächsten Tagen stabil bleiben.",
-  "wahrscheinlichkeit": "möglich",
-  "seit": "2026-12-13",
-  "zuletzt": "2026-12-15"
- },
- {
   "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
   "status": "fortgeschrieben",
   "ausloeser": "Der Bitcoin-Preis notiert bei rund 44.088,0 Euro nach anhaltenden ETF-Nettoabflüssen von über 1,1 Milliarden US-Dollar.",
@@ -41,28 +28,15 @@
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
   "status": "fortgeschrieben",
-  "ausloeser": "Brent fiel um 3,46 % auf 90,65 $, nachdem Trump keine unmittelbaren Angriffe auf den Iran angekündigt hatte.",
-  "was_sich_geaendert_hat": "Der Ölpreis gibt etwas nach, liegt aber in der Woche noch 5,2 % im Plus.",
-  "kette": "Weniger Angriffsangst senkt den Ölpreis kurzfristig. Brent bleibt mit 90,65 $ aber hoch, in einem Jahr 45,6 % im Plus. Das stützt die Inflation, die bei 3,8 % liegt. Die Fed hätte dann weniger Spielraum. Das könnte die Zinsangst am Leben halten.",
-  "alltag": "Sprit und Heizöl könnten über Weihnachten etwas günstiger werden, bleiben aber teuer.",
-  "geldanlage": "Ölwerte wie Exxon verlieren kurz an Rückenwind. Sinkende Ölpreise entlasten Tech-Aktien und Bitcoin leicht.",
-  "beobachten": "Ein Brent-Preis unter 88 $ oder über 94 $ zeigt die Richtung.",
+  "ausloeser": "Neue Angriffe auf Tanker bei Hormus, der Iran lehnt Gespräche ohne Aufhebung der Sanktionen ab.",
+  "was_sich_geaendert_hat": "Die Lage verschärft sich wieder, doch Brent gab zuletzt um 0,72 % auf 90,15 Dollar nach.",
+  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Ohne Gesprächsbereitschaft bleibt das Risiko für Lieferungen bestehen. Der Markt preist es bisher kaum ein, Brent liegt bei 90,15 Dollar. Steigt Öl, hält das die Inflation hoch und die Fed unter Druck, während die 10-jährige US-Rendite schon bei 5,04 % liegt.",
+  "alltag": "Sprit und Heizöl könnten wieder teurer werden, wenn der Ölpreis steigt.",
+  "geldanlage": "Ölwerte wie Exxon könnten profitieren. Tech-Aktien und Bitcoin leiden bei höheren Zinsen eher.",
+  "beobachten": "Brent über 95 Dollar.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-24"
- },
- {
-  "titel": "Handelsabkommen mit Vietnam und Indien vor Trump-Xi-Treffen",
-  "status": "neu",
-  "ausloeser": "Die USA unterzeichneten Handelsabkommen mit Vietnam und Indien, und die Zollpause mit China endet am 1.1.2027.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Vietnam streicht fast alle Zölle auf US-Waren und kauft Boeing-Flugzeuge. Der von Trump genannte Wert des Indien-Abkommens (500 Mrd. $) ist nicht unabhängig belegt. Die USA stärken damit ihre Position vor den Gesprächen mit Xi über Zölle und Seltene Erden. Die Zollpause mit China endet am 1.1.2027. Die NYT erwartet, dass Trump weitere Zölle gegen China, Kanada und die EU androht. Das könnte die Inflation und die Unsicherheit für Exporteure wie in Deutschland erhöhen.",
-  "alltag": "Neue Zolldrohungen gegen die EU könnten deutsche Exportjobs und Preise für Importwaren betreffen. Direkt ändert sich kurzfristig wenig.",
-  "geldanlage": "Boeing und Exportwerte könnten profitieren, europäische Exporteure und Chipwerte mit China-Bezug wären bei Zollstreit anfällig. Gold könnte bei Eskalation gefragt sein.",
-  "beobachten": "Das Ergebnis des Trump-Xi-Treffens und jede Zolldrohung gegen die EU vor dem 1.1.2027.",
-  "wahrscheinlichkeit": "möglich",
-  "seit": "2026-12-15",
-  "zuletzt": "2026-12-15"
+  "zuletzt": "2026-12-29"
  },
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
@@ -180,5 +154,44 @@
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-28",
   "zuletzt": "2026-12-28"
+ },
+ {
+  "titel": "Kuba-Angriff: Risikoscheu und starker Dollar",
+  "status": "neu",
+  "ausloeser": "Die USA haben Kuba militärisch angegriffen, Bitcoin und Gold gaben nach, der Dollar stieg.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Der US-Dollar-Index stieg auf 106,4, ein 21-Monats-Hoch laut Cointelegraph. Ein starker Dollar verteuert Rohstoffe und Bitcoin für Anleger außerhalb der USA. Bitcoin fiel zeitweise auf 47.646 Dollar, Gold verlor 1,2 %. Der Markt bleibt bisher gelassen (S&P 500 -0,16 %), doch der Handel ist über die Feiertage dünn. Weitet sich der Konflikt aus, könnten kleine Verkäufe größere Ausschläge auslösen.",
+  "alltag": "Ein stärkerer Dollar macht Urlaub und Importe außerhalb des Euroraums teurer. Der Euro steht bei 1,0698 Dollar.",
+  "geldanlage": "Rüstungsaktien stiegen, Bitcoin und Gold gaben nach. Auch Krypto-Werte wie Coinbase und Strategy sind anfällig.",
+  "beobachten": "Ob der DAX und der S&P 500 bis zum Jahresende halten oder der VIX deutlich über 15,43 steigt.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-29",
+  "zuletzt": "2026-12-29"
+ },
+ {
+  "titel": "Mt. Gox: 34.358 BTC bewegt",
+  "status": "neu",
+  "ausloeser": "Mt. Gox hat rund 34.358 BTC (etwa 1,66 Milliarden Dollar) auf neue Adressen verschoben.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Bei der Börse blieben nur etwa 28,8 BTC übrig. Solche Coins sind für Gläubiger bestimmt, und die könnten sie verkaufen. Der Bitcoin-Markt ist dünn (Handelsvolumen 0,47 des 50-Tage-Schnitts) und die Stimmung steht bei extremer Angst (12). Schon die Sorge vor Verkäufen könnte daher auf den Kurs drücken. Verschiebungen sind aber noch keine Verkäufe.",
+  "alltag": "Bitcoin-Sparer sehen vor allem mehr Schwankungen. Direkte Folgen im Alltag gibt es kaum.",
+  "geldanlage": "Bitcoin und Coinbase könnten kurzfristig leiden. Gold und Anleihen sind davon unabhängig.",
+  "beobachten": "Ob die Coins auf Börsen landen und Bitcoin unter das Tief von 47.646 Dollar fällt.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-29",
+  "zuletzt": "2026-12-29"
+ },
+ {
+  "titel": "Strategy stoppt Bitcoin-Käufe",
+  "status": "fortgeschrieben",
+  "ausloeser": "Strategy kaufte in der Woche bis 27. Dezember kein Bitcoin und kaufte stattdessen Vorzugsaktien (STRC) für etwa 243 Millionen Dollar zurück.",
+  "was_sich_geaendert_hat": "Aus kleinen Käufen ist ein Kaufstopp geworden, die Kaufserie endet.",
+  "kette": "Der größte Unternehmenskäufer fällt als Nachfrager vorerst aus. Das Geld fließt in den Rückkauf der Vorzugsaktien, das stützt deren Kurs. Strategy hat einen freien Cashflow von -3,2 Milliarden Dollar und hohe Papierverluste von etwa 23 Milliarden Dollar. Die Aktie fiel 3,49 % auf 63,60 Dollar. Ohne diesen Käufer fehlt Bitcoin ein Nachfragetreiber bei dünnem Handel.",
+  "alltag": "Direkt kaum Folgen. Bitcoin-Sparer sehen, dass ein großer Käufer vorsichtiger wird.",
+  "geldanlage": "Strategy bleibt eng an Bitcoin gebunden. Bitcoin verliert Nachfrage, Notverkäufe sind aber kein Thema.",
+  "beobachten": "Die nächste Wochenmeldung von Strategy, ob wieder Bitcoin gekauft wird.",
+  "wahrscheinlichkeit": "wahrscheinlich",
+  "seit": "2026-12-29",
+  "zuletzt": "2026-12-29"
  }
 ]
