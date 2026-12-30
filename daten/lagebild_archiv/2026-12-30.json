@@ -1,0 +1,171 @@
+{
+ "grosswetterlage": "Die weltweiten Finanzmärkte schließen das Jahr 2026 in einer angespannten Stimmung ab. Die Rendite zehnjähriger US-Staatsanleihen ist auf 5,06 Prozent gestiegen, während der US-Dollar-Index sein 52-Wochen-Hoch erreicht hat, was Tech-Werte und den Bitcoin belastet. US-Indizes wie der S&P 500 zeigen technische Verkaufssignale wie ein „Death Cross“, ausgelöst durch einen Cyberangriff auf den Quellcode von Googles KI Gemini. Donald Trumps scharfe Rhetorik gegen die Fed sowie neue Chip-Exportgesetze, die zum 1. Januar in Kraft treten, verstärken die geopolitische Unsicherheit. Militärische Spannungen um Kuba und Warnungen von Investoren wie Michael Burry vor einer KI-Blase dämpfen die Stimmung zusätzlich. Während Bitcoin bei einem Angstindex von 10 in extremer Angst verharrt, kämpft der gesamte Kryptosektor mit Sicherheitslücken und rechtlichen Rückschlägen bei neuen Handelsprodukten. Anleger flüchten aufgrund der hohen Zinsen aus riskanten Assets, wobei selbst vereinzelte ETF-Zuflüsse kaum für eine Bodenbildung ausreichen.",
+ "themen": [
+  {
+   "name": "Weltweite Zinserhöhungen",
+   "seit": "2026-11-18",
+   "status": "wächst",
+   "zusammenfassung": "US-Anleiherenditen stiegen auf 5,06 Prozent, der Dollar-Index erreichte ein 22-Monats-Hoch.",
+   "bedeutung": "Hohe Zinsen belasten Wachstumsaktien und machen Bitcoin als zinsloses Asset unattraktiver.",
+   "beobachten": "Fed-Protokolle und Signale zur Zinsentscheidung am 28. Januar 2027.",
+   "betrifft": [
+    "Bitcoin",
+    "NVDA",
+    "MSFT",
+    "MSTR",
+    "JPM"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "KI-Finanzierung und Cyberangriffe",
+   "seit": "2026-11-20",
+   "status": "wächst",
+   "zusammenfassung": "Hackerangriff auf Googles Gemini-Code und Warnungen vor einer Finanzierungslücke von 595 Mrd. USD.",
+   "bedeutung": "Massiver Investitionsdruck bei wachsenden Sicherheitsrisiken und unsicheren Cashflows.",
+   "beobachten": "Free Cashflow-Entwicklung der Tech-Giganten und Reaktionen auf Burry-Warnungen.",
+   "betrifft": [
+    "GOOGL",
+    "AMZN",
+    "NVDA",
+    "MSFT",
+    "META"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "Trump gegen die Unabhängigkeit der Fed",
+   "seit": "2026-12-06",
+   "status": "wächst",
+   "zusammenfassung": "Trump bezeichnet die Fed erneut als gefährlichsten Feind der USA und fordert niedrigere Zinsen.",
+   "bedeutung": "Politische Einflussnahme schürt Inflationsängste und Volatilität bei Anleihen.",
+   "beobachten": "Öffentliche Töne des Weißen Hauses im Vorfeld der Januarsitzung.",
+   "betrifft": [
+    "Bitcoin",
+    "JPM",
+    "AAPL",
+    "BRK-B"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "Bitcoin in extremer Angst",
+   "seit": "2026-11-14",
+   "status": "wächst",
+   "zusammenfassung": "Angstindex liegt bei 10, BTC kämpft mit der 50.000-Dollar-Marke bei schwachem Volumen.",
+   "bedeutung": "Fehlendes Vertrauen und negative ETF-Jahresbilanz verhindern nachhaltige Erholung.",
+   "beobachten": "ETF-Zuflüsse und die 45.000-Dollar-Untergrenze.",
+   "betrifft": [
+    "Bitcoin",
+    "MSTR",
+    "COIN"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "Chip-Exportgesetz zum 1. Januar",
+   "seit": "2026-12-19",
+   "status": "wächst",
+   "zusammenfassung": "Neues Exportgesetz für Chips tritt ohne Trumps Unterschrift am 1. Januar in Kraft.",
+   "bedeutung": "Schadet direkt den China-Umsätzen von Nvidia und belastet Halbleiter-Lieferketten.",
+   "beobachten": "Reaktionen aus Peking und konkrete Auswirkungen auf die Chip-Margen.",
+   "betrifft": [
+    "NVDA",
+    "TSM",
+    "ASML",
+    "005930.KS"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "Coinbase: Hack und Gerichtsstopp",
+   "seit": "2026-12-25",
+   "status": "wächst",
+   "zusammenfassung": "Exploit am Heiligabend kostet 87,5 Mio. USD; Gericht stoppt Single-Stock-Perpetuals.",
+   "bedeutung": "Verlust von Vertrauen und zusätzliche Hürden für neue Erlösquellen.",
+   "beobachten": "Reaktion auf den Gerichtsbeschluss und weitere Sicherheitsupdates.",
+   "betrifft": [
+    "COIN",
+    "Bitcoin"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "Geopolitische Spannungen: Kuba",
+   "seit": "2026-12-30",
+   "status": "neu",
+   "zusammenfassung": "US-Militärschläge in Kuba bedrohen Öl- und Gastransportrouten.",
+   "bedeutung": "Kurzfristige Unsicherheit bei Rohstoffpreisen und Inflation.",
+   "beobachten": "Entwicklung der Energiepreise und Ausweitung der Spannungen.",
+   "betrifft": [
+    "XOM",
+    "Bitcoin"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  }
+ ],
+ "profile": [
+  {
+   "wert": "Bitcoin",
+   "trend": "Kurs stagniert bei ca. 45.761 EUR, steht 57,5 % unter Allzeithoch bei anhaltender extremer Angst.",
+   "geschichte": "Trotz kleiner ETF-Zuflüsse drückt das hohe Zinsumfeld und das schwache Handelsvolumen über den Jahreswechsel den Preis.",
+   "risiken": "Anhaltende Angst, regulatorische Unsicherheit und Sicherheitsrisiken durch Börsenhacks.",
+   "chancen": "Überverkauftheit könnte bei günstigeren makroökonomischen Nachrichten schnelle Gegenbewegungen erlauben."
+  },
+  {
+   "wert": "NVDA",
+   "trend": "Aktie steht bei 140,11 USD, 41,3 % unter dem 52-Wochen-Hoch.",
+   "geschichte": "Chip-Exportbeschränkungen und Kapazitätsfragen im Stromnetz belasten die Stimmung zum Jahresende.",
+   "risiken": "Verlust wichtiger China-Umsätze und hohe Bewertung bei zunehmendem Wettbewerbsdruck.",
+   "chancen": "KI-Nachfrage bleibt fundamental stark, trotz kurzfristigem politischen Gegenwind."
+  },
+  {
+   "wert": "MSFT",
+   "trend": "Kurs bei 461,84 USD, 16,7 % unter dem Jahreshoch.",
+   "geschichte": "Hoher Investitionsbedarf für KI bei gleichzeitigem Druck auf die Margen durch steigende Finanzierungskosten.",
+   "risiken": "Wachstumsverlangsamung bei KI-Partnern und operative Kosten.",
+   "chancen": "Starke Marktstellung und Profitabilität trotz aktueller Marktschwäche."
+  },
+  {
+   "wert": "COIN",
+   "trend": "Kurs gefallen auf 96,40 USD, 62,3 % unter dem 52-Wochen-Hoch.",
+   "geschichte": "Ein Weihnachts-Hack (87,5 Mio. USD Schaden) und die juristische Untersagung von Aktien-Perpetuals treffen die Aktie hart.",
+   "risiken": "Vertrauensverlust durch Sicherheitspannen und regulatorische Einschränkungen.",
+   "chancen": "Bei Bereinigung der Sicherheitslücken operative Erholung möglich."
+  },
+  {
+   "wert": "MSTR",
+   "trend": "Kurs bei 62,61 USD, 68 % unter dem Jahreshoch.",
+   "geschichte": "Aktienrückkäufe schmälern den Bitcoin-Bestand pro Aktie, während die Firma keine neuen Schulden aufnimmt.",
+   "risiken": "Enorme Verwässerung und hohe Sensitivität gegenüber dem BTC-Kurs.",
+   "chancen": "Vermeidung von Zinsrisiken im Hochzinsumfeld stärkt die Bilanz."
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-01",
+   "was": "Chip-Exportgesetz tritt in Kraft"
+  },
+  {
+   "datum": "2027-01-07",
+   "was": "Russisches Verbot für Krypto-Mining tritt in Kraft"
+  },
+  {
+   "datum": "2027-01-28",
+   "was": "Fed-Zinsentscheidung"
+  },
+  {
+   "datum": "2027-02-01",
+   "was": "Geplante Zulassung von Krypto-Assets in US-Rentenplänen"
+  }
+ ],
+ "lernnotizen": [
+  "Das Auftreten eines 'Death Cross' im S&P 500 signalisiert oft anhaltenden Verkaufsdruck, besonders bei hoher Unsicherheit.",
+  "Regulatorische Rückschläge (Gerichtsstopps) können neue Geschäftsfelder von Krypto-Börsen über Nacht neutralisieren.",
+  "Der US-Dollar-Index auf 52-Wochen-Höchstständen wirkt als massiver Bremsfaktor für Bitcoin und Rohstoffe.",
+  "Cyberangriffe auf KI-Code-Datenbanken (Gemini) ziehen sofort regulatorisches Interesse und Kursverluste bei Tech-Giganten nach sich.",
+  "Unternehmens-Rückkäufe können den Bitcoin-Bestand pro Aktie verwässern, was den 'Hebel-Effekt' für Aktionäre bei MSTR verändert.",
+  "Geopolitische Konflikte in Öl-Transitregionen (Kuba) bewegen Märkte kurzfristig stärker als fundamentale Kennzahlen."
+ ],
+ "stand": "2026-12-30"
+}

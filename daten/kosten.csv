@@ -307,3 +307,15 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-29;Vorsortierung;frei:google/gemini-robotics-er-2-preview;5605;1565;0.0
 2026-12-29;Bericht;abo:sonnet;47978;13957;0.0
 2026-12-29;Auswirkungen;abo:sonnet;14064;2080;0.0
+2026-12-30;Vorsortierung;frei:ovh/gpt-oss-20b;3451;5898;0.0
+2026-12-30;Vorsortierung;frei:google/gemini-3.5-flash;4842;1278;0.0
+2026-12-30;Vorsortierung;frei:google/gemini-robotics-er-2-preview;4906;1682;0.0
+2026-12-30;Vorsortierung;frei:google/gemini-3.5-flash-lite;4600;1491;0.0
+2026-12-30;Vorsortierung;frei:google/gemini-3.5-flash-lite;5178;1473;0.0
+2026-12-30;Vorsortierung;frei:google/gemini-robotics-er-2-preview;5199;2029;0.0
+2026-12-30;Vorsortierung;frei:ovh/Meta-Llama-3_3-70B-Instruct;4607;1405;0.0
+2026-12-30;Vorsortierung;frei:google/gemini-3.1-flash-lite;2947;855;0.0
+2026-12-30;Vorsortierung;frei:ovh/laguna-xs-2.1;4956;1539;0.0
+2026-12-30;Bericht;abo:sonnet;47756;14134;0.0
+2026-12-30;Auswirkungen;abo:sonnet;15514;1951;0.0
+2026-12-30;Lagebild;frei:google/gemini-3.1-flash-lite;22341;2646;0.0

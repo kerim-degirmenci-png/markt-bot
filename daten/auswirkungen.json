@@ -131,29 +131,29 @@
  },
  {
   "titel": "Coinbase-Hack: Vertrauen in Krypto-Börsen",
-  "status": "neu",
-  "ausloeser": "Coinbase bestätigt, dass Angreifer über einen Fehler bei Einzahlungen etwa 80 bis 86 Mio. US-Dollar Firmengeld abgezogen haben.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Angreifer nutzten einen Fehler bei der Verarbeitung von Einzahlungen. Der Verlust von 86 Mio. US-Dollar ist laut The Block größer als das operative Ergebnis des letzten Quartals. Das ist aber eine Onchain-Schätzung und keine Firmenzahl. Coinbase sagt, Kundengelder seien nicht betroffen, und versucht, das Geld zurückzuholen. Die Aktie stieg dennoch um 3,55 % auf 101,72 US-Dollar, der Markt nimmt es also bisher gelassen. Sollten weitere Schwachstellen auftauchen, könnte das Vertrauen von Neueinsteigern leiden, gerade bei extremer Angst.",
-  "alltag": "Kundengelder sind laut Coinbase sicher. Wer Krypto auf Börsen hält, sollte Sicherheitsmeldungen aber im Blick behalten.",
-  "geldanlage": "Coinbase-Aktie und Bitcoin könnten bei weiteren Sicherheitsproblemen unter Druck geraten. Gold und Anleihen wirken stabiler.",
-  "beobachten": "Ob Coinbase die Prüfung der internen Kontrollen abschließt und den Schaden offiziell beziffert.",
-  "wahrscheinlichkeit": "eher unwahrscheinlich",
+  "status": "fortgeschrieben",
+  "ausloeser": "Coinbase bestätigt 87,5 Mio. US-Dollar Verlust, und ein Richter stoppte die Genehmigungen für Aktien-Perpetuals.",
+  "was_sich_geaendert_hat": "Der Verlust ist mit 87,5 Mio. US-Dollar bestätigt (zuvor 80 bis 86 Mio. geschätzt), dazu kommt ein Gerichtsstopp für ein neues Geschäftsfeld.",
+  "kette": "Der Verlust ist nun eine bestätigte Firmenzahl und etwas höher als die Schätzungen. Dazu stoppte ein New Yorker Bundesrichter die CFTC-Genehmigungen für Aktien-Perpetuals bei Coinbase, Kalshi und Bitnomial. Die CFTC hat sieben Tage Zeit. Coinbase verliert damit ein mögliches Wachstumsfeld, während der Umsatz schon um 34,2 % gesunken ist. Die Aktie fiel auf 96,40 US-Dollar (-1,71 %) und liegt 62,3 % unter dem Hoch.",
+  "alltag": "Kundengelder sind laut Coinbase nicht betroffen. Für Nutzer ändert sich direkt wenig.",
+  "geldanlage": "Coinbase-Aktie ist anfällig, Bitcoin leidet über die Stimmung mit. Gold und Anleihen wirken stabiler.",
+  "beobachten": "Die Frist der CFTC von sieben Tagen (bis etwa 6. Januar) zeigt, ob die Genehmigungen ausgesetzt bleiben.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-27",
-  "zuletzt": "2026-12-27"
+  "zuletzt": "2026-12-30"
  },
  {
   "titel": "KI-Boom: Finanzierungslücke und teure Ausfallversicherungen",
-  "status": "neu",
-  "ausloeser": "JPMorgan sieht eine Finanzierungslücke von 595 Mrd. Dollar bei fünf KI-Konzernen, dazu kommen Meldungen über langsameres Wachstum bei OpenAI und Anthropic.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Die Lücke von 595 Mrd. Dollar für 2027 und 2028 muss laut JPMorgan teils über Anleihekäufer gedeckt werden. Bei einer US-Rendite von über 5 % wird diese Finanzierung teuer. Die Preise für Ausfallversicherungen (CDS) sind auf Rekord gestiegen. Wächst das Geschäft von OpenAI und Anthropic langsamer, könnten Chip- und Cloud-Aufträge später schwächer ausfallen. Das würde Nvidia, Broadcom und andere Zulieferer treffen. Alphabet (-1,16 Mrd. Dollar) und Amazon (-34,7 Mrd. Dollar) haben schon negativen freien Cashflow.",
-  "alltag": "Direkt spürt das kaum jemand. ETF-Sparpläne auf Nasdaq oder S&P 500 könnten aber stärker schwanken.",
-  "geldanlage": "KI-nahe Werte wie Nvidia, Broadcom, Alphabet und Amazon wären anfälliger, Qualitätswerte mit stabilem Cashflow eher robuster. Bitcoin hängt oft an der Stimmung bei Tech-Werten.",
-  "beobachten": "Weitere Rekorde bei den CDS-Preisen der KI-Konzerne oder neue Anleiheemissionen in den kommenden Wochen.",
+  "status": "fortgeschrieben",
+  "ausloeser": "Hacker erbeuteten laut Meldungen Gemini-Quellcode von Google, der S&P 500 zeigte ein „Death Cross“.",
+  "was_sich_geaendert_hat": "Zur Finanzierungssorge kommt nun ein Cybervorfall bei Alphabet, der Nasdaq fiel um 0,61 %.",
+  "kette": "Alphabet meldete den Vorfall per 8-K. Das trifft einen Konzern, der schon einen negativen Free Cashflow von etwa -1,2 Mrd. US-Dollar hat. Bei einer US-Rendite von 5,064 % wird die von JPMorgan gesehene Lücke von 595 Mrd. US-Dollar teuer zu schließen. Das „Death Cross“ im S&P 500 könnte technisch orientierte Anleger zum Verkaufen bewegen. Der Schaden durch den Datenabfluss ist aus den Daten nicht abschätzbar.",
+  "alltag": "Direkt kaum spürbar. ETF-Sparpläne auf Nasdaq oder S&P 500 könnten stärker schwanken.",
+  "geldanlage": "Alphabet, Nvidia und Amazon wären anfälliger, Werte mit stabilem Cashflow eher robuster. Bitcoin folgt oft der Stimmung bei Tech-Werten.",
+  "beobachten": "Ob Alphabet weitere Angaben zum Ausmaß macht und ob der Nasdaq unter die Tagesverluste weiter nachgibt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-28",
-  "zuletzt": "2026-12-28"
+  "zuletzt": "2026-12-30"
  },
  {
   "titel": "Kuba-Angriff: Risikoscheu und starker Dollar",
@@ -184,14 +184,14 @@
  {
   "titel": "Strategy stoppt Bitcoin-Käufe",
   "status": "fortgeschrieben",
-  "ausloeser": "Strategy kaufte in der Woche bis 27. Dezember kein Bitcoin und kaufte stattdessen Vorzugsaktien (STRC) für etwa 243 Millionen Dollar zurück.",
-  "was_sich_geaendert_hat": "Aus kleinen Käufen ist ein Kaufstopp geworden, die Kaufserie endet.",
-  "kette": "Der größte Unternehmenskäufer fällt als Nachfrager vorerst aus. Das Geld fließt in den Rückkauf der Vorzugsaktien, das stützt deren Kurs. Strategy hat einen freien Cashflow von -3,2 Milliarden Dollar und hohe Papierverluste von etwa 23 Milliarden Dollar. Die Aktie fiel 3,49 % auf 63,60 Dollar. Ohne diesen Käufer fehlt Bitcoin ein Nachfragetreiber bei dünnem Handel.",
-  "alltag": "Direkt kaum Folgen. Bitcoin-Sparer sehen, dass ein großer Käufer vorsichtiger wird.",
-  "geldanlage": "Strategy bleibt eng an Bitcoin gebunden. Bitcoin verliert Nachfrage, Notverkäufe sind aber kein Thema.",
-  "beobachten": "Die nächste Wochenmeldung von Strategy, ob wieder Bitcoin gekauft wird.",
-  "wahrscheinlichkeit": "wahrscheinlich",
+  "ausloeser": "Strategy kaufte 2.500 BTC, gab aber 1,17 Mrd. US-Dollar für den Rückkauf von Vorzugsaktien aus.",
+  "was_sich_geaendert_hat": "Strategy kauft doch wieder 2.500 BTC, das Geld fließt aber überwiegend in Rückkäufe, und der Bitcoin-Bestand pro Aktie sank um 5 %.",
+  "kette": "Strategy kauft zwar 2.500 BTC, steckt aber 1,17 Mrd. US-Dollar in Vorzugsaktien. Der Bitcoin-Bestand pro Aktie sinkt um 5 %, die Käufe verwässern also nicht mehr zugunsten der Aktionäre. Der Free Cashflow liegt bei -3,2 Mrd. US-Dollar, die Aktie steht bei 62,61 US-Dollar (-23,3 % im Monat). Die Zahlen der Meldungen sind nicht einheitlich (243 Mio. gegenüber 1,17 Mrd.). Bleibt es bei kleinen Käufen, fehlt Bitcoin bei dünnem Handel ein wichtiger Nachfrager.",
+  "alltag": "Direkt kaum Folgen. Bitcoin-Sparer sehen, dass der größte Firmenkäufer vorsichtiger wird.",
+  "geldanlage": "Strategy und Bitcoin bleiben eng gekoppelt und schwankungsanfällig. Gold und Anleihen sind davon unabhängig.",
+  "beobachten": "Der nächste 8-K-Bericht von Strategy zeigt, ob die Käufe weiter klein bleiben oder die Rückkäufe weitergehen.",
+  "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-29",
-  "zuletzt": "2026-12-29"
+  "zuletzt": "2026-12-30"
  }
 ]
