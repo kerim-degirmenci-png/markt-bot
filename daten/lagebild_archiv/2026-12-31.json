@@ -1,0 +1,158 @@
+{
+ "grosswetterlage": "Das Jahr 2026 endet mit anhaltendem Zinsdruck, da das Fed-Protokoll signalisiert, dass weitere Zinserhöhungen 2027 folgen werden, um die hartnäckige Inflation zu bekämpfen. Die Anlegerstimmung bleibt durch geopolitische Konflikte in Kuba und im Iran, kombiniert mit neuen US-Zöllen auf Kupfer und Verboten für chinesische Fahrzeuge, belastet. Während Tech-Aktien unter dem Druck steigender Anleiherenditen und Cybersicherheitsrisiken stehen, haben Bitcoin und Kryptowerte mit extremem Angst-Sentiment und Netto-ETF-Abflüssen zu kämpfen. Ein plötzlicher Kursanstieg bei Bitcoin infolge von Short-Liquidierungen blieb bisher ohne nachhaltige Trendwende. Die Weltwirtschaft blickt mit Unsicherheit auf den 1. Januar, da neue Chip-Exportgesetze die Halbleiterbranche und die Lieferketten in den Fokus rücken. Trotz einzelner Investitionsmeldungen im KI-Bereich bleibt der breite Markt in einer volatilen, eher pessimistischen Phase.",
+ "themen": [
+  {
+   "name": "Weltweite Zinserhöhungen",
+   "seit": "2026-11-18",
+   "status": "wächst",
+   "zusammenfassung": "Fed-Protokoll bestätigt einstimmige Unterstützung für weitere Zinserhöhungen im Jahr 2027 aufgrund stagnierender Inflation.",
+   "bedeutung": "Steigende Zinsen belasten Wachstumsaktien, Bitcoin und erhöhen die Kosten für Unternehmensanleihen.",
+   "beobachten": "Nächste Fed-Zinsentscheidung am 28. Januar 2027.",
+   "betrifft": [
+    "Bitcoin",
+    "NVDA",
+    "MSFT",
+    "JPM"
+   ],
+   "letzte_aenderung": "2026-12-31"
+  },
+  {
+   "name": "KI-Finanzierung und Cyberangriffe",
+   "seit": "2026-11-20",
+   "status": "wächst",
+   "zusammenfassung": "Große Tech-Konzerne planen massive Anleiheemissionen zur Finanzierung von KI; Google meldete Diebstahl von Gemini-KI-Code.",
+   "bedeutung": "Finanzierungsdruck trifft auf operative Sicherheitsrisiken bei hoher Bewertung.",
+   "beobachten": "Free Cashflow-Entwicklung der Tech-Giganten.",
+   "betrifft": [
+    "GOOGL",
+    "AMZN",
+    "NVDA",
+    "MSFT",
+    "META"
+   ],
+   "letzte_aenderung": "2026-12-31"
+  },
+  {
+   "name": "Trump gegen die Unabhängigkeit der Fed",
+   "seit": "2026-12-06",
+   "status": "stabil",
+   "zusammenfassung": "Trump fordert weiterhin niedrigere Zinsen bei gleichzeitiger Unabhängigkeit der Fed-Beschlüsse.",
+   "bedeutung": "Politischer Druck erhöht Volatilität bei Anleiherenditen.",
+   "beobachten": "Öffentliche Töne des Weißen Hauses im Vorfeld der Januarsitzung.",
+   "betrifft": [
+    "Bitcoin",
+    "JPM",
+    "AAPL",
+    "BRK-B"
+   ],
+   "letzte_aenderung": "2026-12-30"
+  },
+  {
+   "name": "Bitcoin in extremer Angst",
+   "seit": "2026-11-14",
+   "status": "wächst",
+   "zusammenfassung": "Angstindex liegt bei 19; Bitcoin kämpft nach Short-Squeeze um die 50.000-Dollar-Marke.",
+   "bedeutung": "Negatives Sentiment durch ETF-Abflüsse verhindert nachhaltige Bodenbildung.",
+   "beobachten": "ETF-Zuflüsse und tägliches Handelsvolumen.",
+   "betrifft": [
+    "Bitcoin",
+    "MSTR",
+    "COIN"
+   ],
+   "letzte_aenderung": "2026-12-31"
+  },
+  {
+   "name": "Chip-Exportgesetz zum 1. Januar",
+   "seit": "2026-12-19",
+   "status": "wächst",
+   "zusammenfassung": "Neues Gesetz stoppt nahezu alle Exporte fortschrittlicher Chips nach China.",
+   "bedeutung": "Direkter Umsatzdruck auf Nvidia und ASML; Fokus auf alternative Märkte wie SK hynix.",
+   "beobachten": "Margenentwicklung und Reaktion der chinesischen Märkte.",
+   "betrifft": [
+    "NVDA",
+    "TSM",
+    "ASML",
+    "005930.KS"
+   ],
+   "letzte_aenderung": "2026-12-31"
+  },
+  {
+   "name": "Geopolitische Spannungen: Iran, Kuba und Zölle",
+   "seit": "2026-12-30",
+   "status": "wächst",
+   "zusammenfassung": "US-Militärschläge gegen Iran und Kuba diskutiert; 15 % Zoll auf Kupfer ab 1. Januar.",
+   "bedeutung": "Anstieg der Energie- und Rohstoffpreise; Inflationsrisiko durch Zölle.",
+   "beobachten": "Ölpreis und Kupfermarktreaktionen.",
+   "betrifft": [
+    "XOM",
+    "Bitcoin",
+    "7203.T"
+   ],
+   "letzte_aenderung": "2026-12-31"
+  }
+ ],
+ "profile": [
+  {
+   "wert": "Bitcoin",
+   "trend": "Kurs zeigt kurzfristige Erholung auf 48.395 EUR nach Short-Liquidierung, verharrt jedoch in extremer Angst.",
+   "geschichte": "Der Bitcoin leidet unter Netto-ETF-Abflüssen und dem hohen Zinsumfeld, konnte jedoch durch einen Short-Squeeze kurz über 51.000 USD springen.",
+   "risiken": "Anhaltende ETF-Abflüsse, makroökonomischer Zinsdruck und zunehmende regulatorische Hürden.",
+   "chancen": "Potenzial für schnelle Gegenbewegungen bei Sentiment-Wechsel oder sinkendem Verkaufsdruck der ETF-Emittenten."
+  },
+  {
+   "wert": "NVDA",
+   "trend": "Kurs bei 136,67 USD, steht ca. 42,8 % unter dem 52-Wochen-Hoch.",
+   "geschichte": "Das Exportgesetz belastet den China-Umsatz, während die KI-Nachfrage fundamental weiterhin als treibender Faktor gilt.",
+   "risiken": "Verlust wichtiger China-Umsätze durch neue Gesetze und hohe Bewertung im Tech-Sektor.",
+   "chancen": "Marktführerschaft bei KI-Chips bleibt trotz kurzfristiger politischer Gegenwinde fundamental stark."
+  },
+  {
+   "wert": "ASML",
+   "trend": "Aktie bei 1367,67 USD, 31,1 % unter 52-Wochen-Hoch.",
+   "geschichte": "Der Großauftrag von SK hynix über 6,9 Mrd. USD stützt den Ausblick, trotz Risiken durch Exportbeschränkungen nach China.",
+   "risiken": "Exportgesetz könnte etwa ein Fünftel des Umsatzes und das Servicegeschäft in China beeinträchtigen.",
+   "chancen": "Gesunde Bilanz und hohe technologische Nachfrage über die nächsten Jahre durch Großaufträge gesichert."
+  },
+  {
+   "wert": "COIN",
+   "trend": "Aktie bei 93,30 USD, 63,5 % unter dem 52-Wochen-Hoch.",
+   "geschichte": "Der Weihnachts-Hack (87,5 Mio. USD) und der Gerichtsstopp für Aktien-Perpetuals belasten die operative Zukunft massiv.",
+   "risiken": "Massiver Vertrauensverlust durch Sicherheitspannen und regulatorische Einschränkungen neuer Umsatzquellen.",
+   "chancen": "Operative Erholung bei Bereinigung der Sicherheitslücken, falls der Krypto-Markt insgesamt stabilisiert."
+  },
+  {
+   "wert": "MSTR",
+   "trend": "Kurs bei 62,42 USD, 68,1 % unter dem Jahreshoch.",
+   "geschichte": "Die Aktie leidet stark unter der Korrelation zum Bitcoin und dem extrem negativen Sentiment am Kryptomarkt.",
+   "risiken": "Enorme Sensitivität gegenüber dem BTC-Kurs und mögliche Verwässerungseffekte.",
+   "chancen": "Profitieren von einer eventuellen Bodenbildung bei Bitcoin durch hohen Bestand pro Aktie."
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-01",
+   "was": "Chip-Exportgesetz und 15 % Kupferzoll treten in Kraft"
+  },
+  {
+   "datum": "2027-01-07",
+   "was": "Russisches Verbot für Krypto-Mining tritt in Kraft"
+  },
+  {
+   "datum": "2027-01-28",
+   "was": "Fed-Zinsentscheidung"
+  },
+  {
+   "datum": "2027-02-01",
+   "was": "Geplante Zulassung von Krypto-Assets in US-Rentenplänen"
+  }
+ ],
+ "lernnotizen": [
+  "Das Fed-Protokoll bleibt der stärkste Taktgeber für Zinsängste; bei stagnierender Inflation sind auch 0,5%-Schritte als Option 'auf dem Tisch'.",
+  "Short-Squeezes (wie bei Bitcoin beobachtet) führen zu plötzlichen Kurssprüngen, sind ohne Volumen-Unterstützung aber meist nicht nachhaltig.",
+  "Zölle auf Industrierohstoffe (Kupfer) lösen sofortige Preissprünge aus und wirken unmittelbar als Inflationsbeschleuniger.",
+  "Cybersicherheitsvorfälle bei Tech-Giganten (Google Gemini) ziehen direkte regulatorische und finanzielle Folgen nach sich.",
+  "Krypto-ETFs verhalten sich bei extremer Angst prozyklisch; ihre Netto-Abflüsse wirken als massiver Verkaufsdruck auf den Spotmarkt.",
+  "Geopolitische Meldungen (Iran/Kuba) dominieren kurzfristig das Marktgeschehen stärker als Unternehmenszahlen."
+ ],
+ "stand": "2026-12-31"
+}

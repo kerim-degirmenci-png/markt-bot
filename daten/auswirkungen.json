@@ -28,15 +28,15 @@
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
   "status": "fortgeschrieben",
-  "ausloeser": "Neue Angriffe auf Tanker bei Hormus, der Iran lehnt Gespräche ohne Aufhebung der Sanktionen ab.",
-  "was_sich_geaendert_hat": "Die Lage verschärft sich wieder, doch Brent gab zuletzt um 0,72 % auf 90,15 Dollar nach.",
-  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Ohne Gesprächsbereitschaft bleibt das Risiko für Lieferungen bestehen. Der Markt preist es bisher kaum ein, Brent liegt bei 90,15 Dollar. Steigt Öl, hält das die Inflation hoch und die Fed unter Druck, während die 10-jährige US-Rendite schon bei 5,04 % liegt.",
-  "alltag": "Sprit und Heizöl könnten wieder teurer werden, wenn der Ölpreis steigt.",
-  "geldanlage": "Ölwerte wie Exxon könnten profitieren. Tech-Aktien und Bitcoin leiden bei höheren Zinsen eher.",
-  "beobachten": "Brent über 95 Dollar.",
+  "ausloeser": "Berichte über mögliche neue US-Schläge gegen den Iran ließen den Ölpreis laut Investing.com um 4 % steigen.",
+  "was_sich_geaendert_hat": "Die Gefahr neuer US-Schläge treibt den Ölpreis nach der Vorwoche (-7,3 %) wieder nach oben.",
+  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Schon Berichte über Schläge lassen den Preis steigen, obwohl Brent am 30.12. bei 87,03 Dollar lag. Teureres Öl könnte die Inflation hoch halten. Das gäbe der Fed noch mehr Grund für Zinserhöhungen. Die Folge wären hohe Renditen, die Tech-Aktien und Bitcoin belasten.",
+  "alltag": "Sprit und Heizöl könnten wieder teurer werden, falls sich der Preisanstieg hält.",
+  "geldanlage": "Ölwerte wie Exxon könnten profitieren, Gold als Absicherung ebenso. Tech-Aktien und Bitcoin leiden eher bei höheren Zinsen.",
+  "beobachten": "Ob Brent über die Marke von 90 Dollar steigt oder es tatsächlich zu Schlägen kommt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-29"
+  "zuletzt": "2026-12-31"
  },
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
@@ -54,15 +54,15 @@
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Trump nennt die Fed den „größten und gefährlichsten Feind“ der USA und fordert die weltweit niedrigsten Zinsen.",
-  "was_sich_geaendert_hat": "Die Wortwahl ist deutlich schärfer geworden, die 10-Jahres-Rendite bleibt bei 5,03 %.",
-  "kette": "Trump verlangt niedrigere Zinsen, die Fed hat zuletzt aber erhöht. Die 10-jährige US-Rendite steht bei 5,028 %. Misstrauen in die Unabhängigkeit der Fed könnte Anleger nach höheren Renditen als Ausgleich verlangen lassen. Das würde Kredite und Staatsschulden verteuern. Der nächste Prüfstein ist die Sitzung am 28. Januar 2027.",
+  "ausloeser": "Das Fed-Protokoll bestätigt weitere Zinserhöhungen 2027, einige Mitglieder wollten schon im Dezember 0,5 Prozentpunkte.",
+  "was_sich_geaendert_hat": "Die Fed signalisiert nun klar weitere Erhöhungen, während Trump niedrigere Zinsen fordert; der Konflikt wird schärfer.",
+  "kette": "Fast alle Notenbanker halten weitere Erhöhungen für nötig, der Inflationsfortschritt sei laut Protokoll ins Stocken geraten. Die US-10-Jahres-Rendite liegt bei 5,056 %. Zugleich verlangt Trump niedrigere Zinsen. Dieser Streit könnte Anleger nach höheren Renditen als Ausgleich verlangen lassen. Das würde Wachstumswerte und Bitcoin weiter belasten. Der Prüfstein ist die Sitzung am 28. Januar 2027.",
   "alltag": "Baufinanzierungen und Ratenkredite dürften bei hohen Weltzinsen teuer bleiben. Tages- und Festgeld bleiben eher attraktiv.",
-  "geldanlage": "Bitcoin und Wachstumswerte wie Nvidia leiden eher unter hohen Renditen. Anleihen werden relativ attraktiver, Gold könnte als Absicherung gefragt sein.",
-  "beobachten": "Ein Anstieg der 10-Jahres-Rendite deutlich über 5,03 % oder das Fed-Protokoll nach Xetra-Schluss.",
-  "wahrscheinlichkeit": "möglich",
+  "geldanlage": "Nasdaq-Werte wie Nvidia und Bitcoin leiden eher unter hohen Renditen. Anleihen werden relativ attraktiver, Gold könnte als Absicherung gefragt sein.",
+  "beobachten": "Ein Anstieg der US-10-Jahres-Rendite deutlich über 5,1 % oder ein Beschluss von 0,5 Prozentpunkten am 28. Januar 2027.",
+  "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-28"
+  "zuletzt": "2026-12-31"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
@@ -193,5 +193,18 @@
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-29",
   "zuletzt": "2026-12-30"
+ },
+ {
+  "titel": "US-Zölle: Kupfer 15 % ab 1. Januar",
+  "status": "neu",
+  "ausloeser": "Trump unterzeichnet einen Zoll von 15 % auf raffiniertes Kupfer ab 1. Januar, der Kupferpreis sprang laut Meldung um über 9 %.",
+  "was_sich_geaendert_hat": "",
+  "kette": "Der Zoll verteuert Kupfer-Importe in die USA. Der Preis sprang laut Meldung um über 9 %. Kupfer steckt in Stromnetzen, Rechenzentren und Elektroautos. Höhere Kosten könnten die Inflation befeuern und die Fed zu weiteren Erhöhungen drängen. Das trifft vor allem die KI-Investitionen, die schon unter hohen Zinsen leiden.",
+  "alltag": "Elektrogeräte, Autos und Bauprojekte könnten mit Verzögerung teurer werden. Der Effekt ist aber nicht sofort spürbar.",
+  "geldanlage": "Rohstoffwerte könnten profitieren. Tech-Konzerne mit hohen Rechenzentrums-Ausgaben wie Alphabet und Amazon könnten leiden.",
+  "beobachten": "Ob der Kupferpreis nach dem Start des Zolls am 1. Januar hoch bleibt.",
+  "wahrscheinlichkeit": "möglich",
+  "seit": "2026-12-31",
+  "zuletzt": "2026-12-31"
  }
 ]
