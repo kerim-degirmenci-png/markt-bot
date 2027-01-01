@@ -333,3 +333,15 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2026-12-31;Bericht;abo:sonnet;106314;22589;0.0
 2026-12-31;Auswirkungen;abo:sonnet;14124;1707;0.0
 2026-12-31;Lagebild;frei:google/gemini-3.1-flash-lite;20054;2444;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.5-flash-lite;3849;1413;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-robotics-er-2-preview;5152;769;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.1-flash-lite;4938;820;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-robotics-er-2-preview;5155;1069;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.1-flash-lite;5674;1868;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.1-flash-lite;4790;810;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.1-flash-lite;4386;561;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.1-flash-lite;3187;1017;0.0
+2027-01-01;Vorsortierung;frei:google/gemini-3.1-flash-lite;4345;1951;0.0
+2027-01-01;Bericht;abo:sonnet;46280;25211;0.0
+2027-01-01;Auswirkungen;abo:sonnet;18410;2403;0.0
+2027-01-01;Lagebild;frei:google/gemini-3.5-flash;25120;3755;0.0

@@ -28,41 +28,41 @@
  {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
   "status": "fortgeschrieben",
-  "ausloeser": "Berichte über mögliche neue US-Schläge gegen den Iran ließen den Ölpreis laut Investing.com um 4 % steigen.",
-  "was_sich_geaendert_hat": "Die Gefahr neuer US-Schläge treibt den Ölpreis nach der Vorwoche (-7,3 %) wieder nach oben.",
-  "kette": "Durch die Straße von Hormus fährt etwa ein Fünftel des weltweit gehandelten Öls. Schon Berichte über Schläge lassen den Preis steigen, obwohl Brent am 30.12. bei 87,03 Dollar lag. Teureres Öl könnte die Inflation hoch halten. Das gäbe der Fed noch mehr Grund für Zinserhöhungen. Die Folge wären hohe Renditen, die Tech-Aktien und Bitcoin belasten.",
-  "alltag": "Sprit und Heizöl könnten wieder teurer werden, falls sich der Preisanstieg hält.",
-  "geldanlage": "Ölwerte wie Exxon könnten profitieren, Gold als Absicherung ebenso. Tech-Aktien und Bitcoin leiden eher bei höheren Zinsen.",
-  "beobachten": "Ob Brent über die Marke von 90 Dollar steigt oder es tatsächlich zu Schlägen kommt.",
+  "ausloeser": "Berichte über mögliche neue US-Schläge gegen den Iran ließen Brent steigen, Trump sagte danach 'nichts unmittelbar'.",
+  "was_sich_geaendert_hat": "Brent stieg am Tag um 3,79 % auf 90,33 US-Dollar nach zuvor 87,03 US-Dollar am 30.12.",
+  "kette": "Laut Guardian ging es um einen möglichen großen Angriff in der Straße von Hormus, durch die etwa ein Fünftel des weltweit gehandelten Öls fährt. Brent liegt im Jahr 48,7 % im Plus. Teureres Öl könnte die Inflation hoch halten. Das stützt die Erwartung weiterer Fed-Erhöhungen und hohe Renditen. Trumps Aussagen widersprechen sich, daher bleibt die Lage offen.",
+  "alltag": "Sprit und Heizöl könnten teurer werden, falls der Preis hoch bleibt.",
+  "geldanlage": "Exxon profitiert eher (Kurs 163,73 US-Dollar, +1,19 %), Gold kann als Absicherung gefragt sein. Tech-Aktien und Bitcoin leiden eher über höhere Zinsen.",
+  "beobachten": "Ob Brent dauerhaft über 90 US-Dollar bleibt oder bei Entwarnung zurückfällt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-13",
-  "zuletzt": "2026-12-31"
+  "zuletzt": "2027-01-01"
  },
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
   "status": "fortgeschrieben",
-  "ausloeser": "Trump will das Chip-Exportgesetz nicht unterschreiben, aber auch nicht stoppen. Die Berichte dazu widersprechen sich teilweise.",
-  "was_sich_geaendert_hat": "Das Gesetz tritt laut BBC ohne Unterschrift in Kraft, Asiens Börsen und Halbleiterwerte gaben nach.",
-  "kette": "Strengere Exportkontrollen schränken Chip-Verkäufe nach China ein. China droht mit Gegenmaßnahmen, etwa über Seltene Erden. Das könnte Lieferketten für Chiphersteller verteuern. Asiens Halbleiterwerte gaben bereits nach, AMD fiel in einer Woche um 6,2 %. Die Zollpause mit China läuft laut Lagebild noch bis zum 10. Juli 2027.",
-  "alltag": "Elektronik und Maschinen könnten bei Lieferproblemen teurer werden. Deutsche Zulieferer könnten Unsicherheit bei Aufträgen spüren.",
-  "geldanlage": "Nvidia, AMD, ASML und TSM bleiben bei einer Eskalation anfällig. Seltene-Erden-Aktien stiegen zuletzt.",
-  "beobachten": "Konkrete Gegenmaßnahmen Chinas oder eine formale Bestätigung, dass das Gesetz in Kraft ist.",
+  "ausloeser": "Das Chip-Exportgesetz tritt am 1. Januar in Kraft, und Chinas Yttrium-Lizenzen laufen im Januar aus.",
+  "was_sich_geaendert_hat": "Das Gesetz gilt jetzt, und Chinas Yttrium-Lizenzen sind als neues Lieferkettenrisiko hinzugekommen.",
+  "kette": "Das Gesetz stoppt fast alle Exporte fortschrittlicher Chips nach China. Yttrium wird laut SemiAnalysis für Chip-Ätzanlagen gebraucht. Verlängert China die Lizenzen nicht, könnten Lam Research, Applied Materials und TSMC Engpässe bekommen. Applied Materials fiel in einem Monat um 12 %. Das könnte auch Nvidia treffen, das 2026 rund 28 % verlor.",
+  "alltag": "Elektronik und Maschinen könnten bei Lieferproblemen teurer werden.",
+  "geldanlage": "Chip-Ausrüster wie Applied Materials, Lam Research, TSMC und ASML (31,7 % unter dem Hoch) bleiben anfällig. Nvidia hat einen Cashflow-Deckungsgrad von nur 0,70.",
+  "beobachten": "Ob China die Yttrium-Lizenzen im Januar verlängert.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-16",
-  "zuletzt": "2026-12-28"
+  "zuletzt": "2027-01-01"
  },
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Das Fed-Protokoll bestätigt weitere Zinserhöhungen 2027, einige Mitglieder wollten schon im Dezember 0,5 Prozentpunkte.",
-  "was_sich_geaendert_hat": "Die Fed signalisiert nun klar weitere Erhöhungen, während Trump niedrigere Zinsen fordert; der Konflikt wird schärfer.",
-  "kette": "Fast alle Notenbanker halten weitere Erhöhungen für nötig, der Inflationsfortschritt sei laut Protokoll ins Stocken geraten. Die US-10-Jahres-Rendite liegt bei 5,056 %. Zugleich verlangt Trump niedrigere Zinsen. Dieser Streit könnte Anleger nach höheren Renditen als Ausgleich verlangen lassen. Das würde Wachstumswerte und Bitcoin weiter belasten. Der Prüfstein ist die Sitzung am 28. Januar 2027.",
-  "alltag": "Baufinanzierungen und Ratenkredite dürften bei hohen Weltzinsen teuer bleiben. Tages- und Festgeld bleiben eher attraktiv.",
-  "geldanlage": "Nasdaq-Werte wie Nvidia und Bitcoin leiden eher unter hohen Renditen. Anleihen werden relativ attraktiver, Gold könnte als Absicherung gefragt sein.",
-  "beobachten": "Ein Anstieg der US-10-Jahres-Rendite deutlich über 5,1 % oder ein Beschluss von 0,5 Prozentpunkten am 28. Januar 2027.",
+  "ausloeser": "Die 10-jährige US-Rendite schloss bei 5,2 %, erstmals seit 2001 zum Jahresende über 5 %.",
+  "was_sich_geaendert_hat": "Die Rendite stieg von 5,056 % auf 5,2 %, und Händler erwarten laut Reuters bis Juni drei Fed-Erhöhungen.",
+  "kette": "Die Rendite stieg am Tag um 2,85 % und in einer Woche um 3,4 %. Der Dollar-Index steht mit 107,44 auf dem 52-Wochen-Hoch. Das verteuert Kapital weltweit. Wachstumswerte und Bitcoin müssen dann höhere sichere Renditen schlagen. Der Nasdaq fiel am Tag um 0,96 %, der VIX stieg um 5,17 % auf 17,69. Die drei Erhöhungen sind eine Markterwartung und kein Beschluss. Trumps Ruf nach Zinssenkungen könnte die Renditen zusätzlich hochhalten.",
+  "alltag": "Baufinanzierungen und Ratenkredite könnten teuer bleiben. Tages- und Festgeld dürften attraktiv bleiben. Ein starker Dollar verteuert Reisen und Importe außerhalb des Euroraums.",
+  "geldanlage": "Bitcoin, Nvidia, Alphabet und Amazon leiden eher unter hohen Renditen. Anleihen und Tagesgeld werden relativ attraktiver, Gold kann als Absicherung gefragt sein.",
+  "beobachten": "Die Fed-Entscheidung am 28.01.2027 und ein Rendite-Stand über 5,2 %.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-19",
-  "zuletzt": "2026-12-31"
+  "zuletzt": "2027-01-01"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
@@ -196,15 +196,15 @@
  },
  {
   "titel": "US-Zölle: Kupfer 15 % ab 1. Januar",
-  "status": "neu",
-  "ausloeser": "Trump unterzeichnet einen Zoll von 15 % auf raffiniertes Kupfer ab 1. Januar, der Kupferpreis sprang laut Meldung um über 9 %.",
-  "was_sich_geaendert_hat": "",
-  "kette": "Der Zoll verteuert Kupfer-Importe in die USA. Der Preis sprang laut Meldung um über 9 %. Kupfer steckt in Stromnetzen, Rechenzentren und Elektroautos. Höhere Kosten könnten die Inflation befeuern und die Fed zu weiteren Erhöhungen drängen. Das trifft vor allem die KI-Investitionen, die schon unter hohen Zinsen leiden.",
-  "alltag": "Elektrogeräte, Autos und Bauprojekte könnten mit Verzögerung teurer werden. Der Effekt ist aber nicht sofort spürbar.",
-  "geldanlage": "Rohstoffwerte könnten profitieren. Tech-Konzerne mit hohen Rechenzentrums-Ausgaben wie Alphabet und Amazon könnten leiden.",
-  "beobachten": "Ob der Kupferpreis nach dem Start des Zolls am 1. Januar hoch bleibt.",
+  "status": "fortgeschrieben",
+  "ausloeser": "Der 15-%-Kupferzoll gilt ab heute, und die Zölle auf kanadische Autos steigen auf 35 %.",
+  "was_sich_geaendert_hat": "Kupfer stieg insgesamt um 10,11 % auf 5,9815, und neue Zölle auf kanadische Autos sowie ein China-Autoverbot kamen hinzu.",
+  "kette": "Kupfer sprang bei 2,2-fachem Normalvolumen um 10,11 %. Der Zoll soll 2028 auf 30 % steigen. Das könnte Kosten für Stromnetze, Rechenzentren und Elektroautos erhöhen. Die 35 % auf kanadische Autos und Teile könnten Autopreise in den USA treiben. Kanada und China drohen mit Gegenmaßnahmen. Das könnte die Inflation stützen und die Fed zu mehr Erhöhungen drängen.",
+  "alltag": "Autos, Elektrogeräte und Bauprojekte könnten mit Verzögerung teurer werden. Deutsche Autozulieferer könnten bei einem Handelskonflikt Aufträge verlieren.",
+  "geldanlage": "Rohstoffwerte könnten profitieren. Tesla ist laut Yahoo von Kupferkosten und dem China-Geschäft betroffen, und Tech-Konzerne mit hohen Rechenzentrumskosten könnten leiden.",
+  "beobachten": "Ob Kanada Gegenzölle verhängt und ob Kupfer über 5,98 bleibt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-31",
-  "zuletzt": "2026-12-31"
+  "zuletzt": "2027-01-01"
  }
 ]
