@@ -345,3 +345,13 @@ datum;schritt;modell;eingabe_tokens;ausgabe_tokens;kosten_usd
 2027-01-01;Bericht;abo:sonnet;46280;25211;0.0
 2027-01-01;Auswirkungen;abo:sonnet;18410;2403;0.0
 2027-01-01;Lagebild;frei:google/gemini-3.5-flash;25120;3755;0.0
+2027-01-02;Vorsortierung;frei:google/gemini-3.5-flash-lite;4403;2641;0.0
+2027-01-02;Vorsortierung;frei:google/gemini-3.5-flash-lite;4718;1960;0.0
+2027-01-02;Vorsortierung;frei:google/gemini-flash-lite-latest;4920;1078;0.0
+2027-01-02;Vorsortierung;frei:google/gemini-3.5-flash-lite;4538;806;0.0
+2027-01-02;Vorsortierung;frei:google/gemini-3.5-flash-lite;4767;1531;0.0
+2027-01-02;Vorsortierung;frei:google/gemini-3.5-flash-lite;2881;1007;0.0
+2027-01-02;Vorsortierung;frei:ovh/gpt-oss-20b;5057;6109;0.0
+2027-01-02;Bericht;abo:sonnet;48220;13022;0.0
+2027-01-02;Auswirkungen;abo:sonnet;14327;2392;0.0
+2027-01-02;Lagebild;frei:google/gemini-flash-lite-latest;21754;3457;0.0

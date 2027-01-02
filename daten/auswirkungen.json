@@ -1,42 +1,16 @@
 [
  {
-  "titel": "Zinserhöhungen: Fed und EZB setzen Aktien und KI unter Druck",
-  "status": "fortgeschrieben",
-  "ausloeser": "Die EZB erhöht den Einlagenzins auf 2,75 Prozent, während die Bank of Japan ihren Leitzins auf ein 31-Jahres-Hoch von 1,5 Prozent anhebt.",
-  "was_sich_geaendert_hat": "Die EZB und die Bank of Japan haben ihre Leitzinsen offiziell angehoben und signalisieren eine länger anhaltend restriktive Zinspolitik.",
-  "kette": "Die formellen Zinserhöhungen verteuern die Kreditaufnahme in Europa und Japan spürbar. Institutionelle Anleger passen ihre Risikomodelle an, da risikolose Renditen wie die 10-jährige US-Rendite bei fast 4,98 Prozent verharren. Dies führt zu einer Neubewertung von Wachstumsaktien, deren zukünftige Gewinne stärker diskontiert werden müssen. Zudem steigen die Refinanzierungskosten für hochverschuldete Rechenzentren und Technologieprojekte. Langfristig dämpft dies die Investitionsbereitschaft im gesamten Technologiesektor.",
-  "alltag": "Kredite für den privaten Hausbau oder Ratenkredite in Deutschland bleiben teuer und könnten weiter steigen. Sparer dürfen sich im Gegenzug auf stabilere Zinsen bei Tagesgeld und Festgeld einstellen.",
-  "geldanlage": "Zinslose Vermögenswerte wie Gold und Bitcoin leiden unter den höheren Opportunitätskosten, während Tech-Werte wie Nvidia unter Bewertungsdruck geraten können. Anleihen und Tagesgeld werden relativ attraktiver.",
-  "beobachten": "Die Rendite 10-jähriger US-Staatsanleihen bei Überschreiten der Marke von 5,1 Prozent.",
-  "wahrscheinlichkeit": "wahrscheinlich",
-  "seit": "2026-12-13",
-  "zuletzt": "2026-12-19"
- },
- {
-  "titel": "Bitcoin: Treasury-Firmen und ETF-Abflüsse als Risiko",
-  "status": "fortgeschrieben",
-  "ausloeser": "Der Bitcoin-Preis notiert bei rund 44.088,0 Euro nach anhaltenden ETF-Nettoabflüssen von über 1,1 Milliarden US-Dollar.",
-  "was_sich_geaendert_hat": "Die massiven ETF-Nettoabflüsse von über 1,1 Milliarden US-Dollar haben den Preis auf rund 44.088,0 Euro gedrückt und die Marktstimmung auf extreme Angst fallen lassen.",
-  "kette": "Die anhaltenden Nettoabflüsse entziehen dem Bitcoin-Markt kontinuierlich Liquidität, was den Verkaufsdruck erhöht. Das Verharren des Fear & Greed Index bei einem extrem ängstlichen Wert von 12 schreckt potenzielle Käufer und institutionelle Anleger vorerst ab. Hinzu kommen Sorgen über Quantencomputer-Risiken und hohe Papierverluste von MicroStrategy in Höhe von ca. 26 Milliarden US-Dollar, die das Vertrauen zusätzlich belasten. Dies erhöht das Risiko von Notverkäufen gehebelter Positionen oder institutioneller Halter, was den Kurs kurzfristig weiter nach unten drücken könnte.",
-  "alltag": "Privatanleger in Deutschland, die Sparpläne auf Bitcoin oder Krypto-ETPs besparen, sehen deutliche Buchverluste in ihren Depots. Die extreme Marktangst erfordert starke Nerven und Geduld.",
-  "geldanlage": "Bitcoin und krypto-nahe Aktien wie Coinbase bleiben hochgradig volatil und anfällig. Solide Sachwerte wie Gold oder defensive Qualitätsaktien mit stabilem Cashflow könnten zur Absicherung dienen.",
-  "beobachten": "Ein nachhaltiges Unterschreiten der runden Marke von 44.000 US-Dollar beim Bitcoin-Kurs.",
-  "wahrscheinlichkeit": "wahrscheinlich",
-  "seit": "2026-12-13",
-  "zuletzt": "2026-12-19"
- },
- {
   "titel": "Iran-Krieg: Angriffe auf Tanker bei Hormus",
   "status": "fortgeschrieben",
-  "ausloeser": "Berichte über mögliche neue US-Schläge gegen den Iran ließen Brent steigen, Trump sagte danach 'nichts unmittelbar'.",
-  "was_sich_geaendert_hat": "Brent stieg am Tag um 3,79 % auf 90,33 US-Dollar nach zuvor 87,03 US-Dollar am 30.12.",
-  "kette": "Laut Guardian ging es um einen möglichen großen Angriff in der Straße von Hormus, durch die etwa ein Fünftel des weltweit gehandelten Öls fährt. Brent liegt im Jahr 48,7 % im Plus. Teureres Öl könnte die Inflation hoch halten. Das stützt die Erwartung weiterer Fed-Erhöhungen und hohe Renditen. Trumps Aussagen widersprechen sich, daher bleibt die Lage offen.",
-  "alltag": "Sprit und Heizöl könnten teurer werden, falls der Preis hoch bleibt.",
-  "geldanlage": "Exxon profitiert eher (Kurs 163,73 US-Dollar, +1,19 %), Gold kann als Absicherung gefragt sein. Tech-Aktien und Bitcoin leiden eher über höhere Zinsen.",
-  "beobachten": "Ob Brent dauerhaft über 90 US-Dollar bleibt oder bei Entwarnung zurückfällt.",
-  "wahrscheinlichkeit": "möglich",
+  "ausloeser": "Die USA haben laut Trump mit Israel den Iran aus der Luft sowie mit Raketen und Drohnen angegriffen.",
+  "was_sich_geaendert_hat": "Aus der Drohlage ist ein offener Angriff der USA und Israels geworden, der Iran feuerte laut Meldungen Raketen Richtung Israel.",
+  "kette": "Brent schloss am 31.12. bei 90,33 US-Dollar (+3,79 %), noch vor dem Angriff. Die Preise sprangen im Handel auf Offshore-Plattformen, weil die US-Börsen geschlossen waren. Trump warnte Teheran vor Angriffen auf Energieanlagen. Trifft der Iran Energieanlagen oder Schiffe bei Hormus, könnte Öl weiter steigen. Das würde die Inflation hoch halten und die Fed-Erwartung weiterer Erhöhungen stützen. Die Märkte haben noch nicht normal reagiert, die Pressekonferenz um 9 Uhr kann die Lage ändern.",
+  "alltag": "Sprit und Heizöl könnten in den nächsten Wochen teurer werden, wenn Brent über 90 US-Dollar bleibt. Auch der schwächere Euro (1,0597 Dollar) verteuert Öl zusätzlich.",
+  "geldanlage": "Exxon und Gold profitieren eher, Gold stieg am Tag um 1,79 %. Bitcoin, Nvidia und andere Tech-Werte leiden eher über Risikoscheu und hohe Zinsen.",
+  "beobachten": "Brent über 95 US-Dollar oder Meldungen über Angriffe auf Energieanlagen bei Marktöffnung am Montag.",
+  "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-13",
-  "zuletzt": "2027-01-01"
+  "zuletzt": "2027-01-02"
  },
  {
   "titel": "Nvidia: China-Stopp und Untersuchung belasten KI-Werte",
@@ -54,15 +28,15 @@
  {
   "titel": "Politischer Druck auf die Unabhängigkeit der Fed",
   "status": "fortgeschrieben",
-  "ausloeser": "Die 10-jährige US-Rendite schloss bei 5,2 %, erstmals seit 2001 zum Jahresende über 5 %.",
-  "was_sich_geaendert_hat": "Die Rendite stieg von 5,056 % auf 5,2 %, und Händler erwarten laut Reuters bis Juni drei Fed-Erhöhungen.",
-  "kette": "Die Rendite stieg am Tag um 2,85 % und in einer Woche um 3,4 %. Der Dollar-Index steht mit 107,44 auf dem 52-Wochen-Hoch. Das verteuert Kapital weltweit. Wachstumswerte und Bitcoin müssen dann höhere sichere Renditen schlagen. Der Nasdaq fiel am Tag um 0,96 %, der VIX stieg um 5,17 % auf 17,69. Die drei Erhöhungen sind eine Markterwartung und kein Beschluss. Trumps Ruf nach Zinssenkungen könnte die Renditen zusätzlich hochhalten.",
-  "alltag": "Baufinanzierungen und Ratenkredite könnten teuer bleiben. Tages- und Festgeld dürften attraktiv bleiben. Ein starker Dollar verteuert Reisen und Importe außerhalb des Euroraums.",
-  "geldanlage": "Bitcoin, Nvidia, Alphabet und Amazon leiden eher unter hohen Renditen. Anleihen und Tagesgeld werden relativ attraktiver, Gold kann als Absicherung gefragt sein.",
-  "beobachten": "Die Fed-Entscheidung am 28.01.2027 und ein Rendite-Stand über 5,2 %.",
+  "ausloeser": "Die US-10-Jahres-Rendite liegt bei 5,2 %, der Dollar-Index bei 107,44, ein schwacher Arbeitsmarktbericht dämpft aber die Zinsangst.",
+  "was_sich_geaendert_hat": "Die Rendite stieg auf 5,2 %, zugleich dämpft ein schwacher Arbeitsmarktbericht die Erwartung weiterer Zinserhöhungen.",
+  "kette": "Ölpreis und Zölle treiben die Inflationssorge, das hält die Renditen hoch. Der Dollar-Index steht auf einem 52-Wochen-Hoch. Das verteuert Kapital weltweit und belastet Aktien und Bitcoin. Der schwache Arbeitsmarkt könnte die Fed vorsichtiger machen. Die Entscheidung fällt am 28. Januar.",
+  "alltag": "Baufinanzierungen könnten teuer bleiben, Tagesgeld bleibt attraktiv. Urlaub und Importe außerhalb des Euroraums werden durch den starken Dollar teurer.",
+  "geldanlage": "Bitcoin, Nvidia, Alphabet und Amazon leiden eher unter hohen Renditen. Anleihen und Gold werden relativ attraktiver.",
+  "beobachten": "Rendite über 5,3 % oder Fed-Entscheidung am 28. Januar.",
   "wahrscheinlichkeit": "wahrscheinlich",
   "seit": "2026-12-19",
-  "zuletzt": "2027-01-01"
+  "zuletzt": "2027-01-02"
  },
  {
   "titel": "EZB-Zinserhöhung und Inflationsprognose",
@@ -119,15 +93,15 @@
  {
   "titel": "Bitcoin: Tief womöglich noch nicht erreicht",
   "status": "fortgeschrieben",
-  "ausloeser": "Bitcoin fiel unter 48.500 Dollar zurück, nachdem er kurz 50.000 erreicht hatte. Der Angstindex sank auf 13.",
-  "was_sich_geaendert_hat": "Die kurze Erholung ist abgeebbt, der Angstindex fiel von 14 auf 13.",
-  "kette": "Bitcoin liegt bei 45.265 € (+6,0 % in 7 Tagen, -19,5 % in 30 Tagen). Die 50.000 Dollar waren eine Hürde, an der Verkäufer einstiegen. Zu den Belastungen zählen ETF-Abflüsse, der Coinbase-Hack und die hohen Renditen. Der Handel ist dünn, das Volumen liegt beim 0,45-Fachen des Schnitts. Kleine Verkäufe könnten daher große Ausschläge auslösen.",
-  "alltag": "Bitcoin-Sparpläne bleiben vorerst im Minus. Die Erholung der letzten Woche ist noch keine Trendwende.",
-  "geldanlage": "Bitcoin, Coinbase und Strategy bleiben stark schwankungsanfällig. Extreme Angst ist historisch oft ein Gegensignal, bestätigt aber keinen Boden.",
-  "beobachten": "Ein Tagesschluss über 50.000 Dollar oder ein Rückfall unter 48.000 Dollar sowie die Jahresend-Umschichtungen am 31. Dezember.",
+  "ausloeser": "Bitcoin fiel auf 44.444 € (-4,6 % in 24 Stunden), der Angstindex sank auf 12, US-ETFs schlossen 2026 mit 7,3 Mrd. US-Dollar Abflüssen.",
+  "was_sich_geaendert_hat": "Die Marke von 50.000 US-Dollar ist gebrochen, und 2026 endete erstmals mit ETF-Nettoabflüssen.",
+  "kette": "Der Kryptomarkt verlor 6,32 % an einem Tag, Bitcoin liegt 58,7 % unter dem Hoch. Die Unterstützung bei 50.000 US-Dollar ist weg, das könnte weitere Verkäufe auslösen. ETF-Abflüsse zeigen, dass große Anleger Bitcoin eher meiden. Dazu kommen hohe Renditen von 5,2 % und der starke Dollar. Extreme Angst kann aber auch eine Gegenbewegung einleiten, sie ist kein Boden-Beweis.",
+  "alltag": "Bitcoin-Sparpläne zeigen größere Buchverluste. Wer nur kurz plant, sollte mit starken Schwankungen rechnen.",
+  "geldanlage": "Bitcoin, Strategy (MSTR) und Coinbase bleiben sehr schwankungsanfällig. Gold und Anleihen hängen weniger am Kryptomarkt.",
+  "beobachten": "Ob Bitcoin wieder über 46.500 € steigt oder unter 42.000 € fällt, und ob ETF-Zuflüsse zurückkehren.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-26",
-  "zuletzt": "2026-12-28"
+  "zuletzt": "2027-01-02"
  },
  {
   "titel": "Coinbase-Hack: Vertrauen in Krypto-Börsen",
@@ -197,14 +171,14 @@
  {
   "titel": "US-Zölle: Kupfer 15 % ab 1. Januar",
   "status": "fortgeschrieben",
-  "ausloeser": "Der 15-%-Kupferzoll gilt ab heute, und die Zölle auf kanadische Autos steigen auf 35 %.",
-  "was_sich_geaendert_hat": "Kupfer stieg insgesamt um 10,11 % auf 5,9815, und neue Zölle auf kanadische Autos sowie ein China-Autoverbot kamen hinzu.",
-  "kette": "Kupfer sprang bei 2,2-fachem Normalvolumen um 10,11 %. Der Zoll soll 2028 auf 30 % steigen. Das könnte Kosten für Stromnetze, Rechenzentren und Elektroautos erhöhen. Die 35 % auf kanadische Autos und Teile könnten Autopreise in den USA treiben. Kanada und China drohen mit Gegenmaßnahmen. Das könnte die Inflation stützen und die Fed zu mehr Erhöhungen drängen.",
-  "alltag": "Autos, Elektrogeräte und Bauprojekte könnten mit Verzögerung teurer werden. Deutsche Autozulieferer könnten bei einem Handelskonflikt Aufträge verlieren.",
-  "geldanlage": "Rohstoffwerte könnten profitieren. Tesla ist laut Yahoo von Kupferkosten und dem China-Geschäft betroffen, und Tech-Konzerne mit hohen Rechenzentrumskosten könnten leiden.",
-  "beobachten": "Ob Kanada Gegenzölle verhängt und ob Kupfer über 5,98 bleibt.",
+  "ausloeser": "Trump unterschrieb die 35-%-Zölle auf kanadische Autos, laut einer Meldung gilt der höhere Satz aber noch nicht.",
+  "was_sich_geaendert_hat": "Die Autozölle sind unterschrieben, ihr Start ist aber unklar.",
+  "kette": "Kupfer stieg um 10,11 % auf 5,98 US-Dollar. Die Zölle auf kanadische Autos steigen von 25 auf 35 %, und chinesische Autos werden verboten. Kanada und China drohen mit Gegenmaßnahmen. Das könnte Preise in den USA erhöhen und die Fed unter Druck setzen.",
+  "alltag": "Autos und Elektrogeräte könnten mit Verzögerung teurer werden. Deutsche Zulieferer könnten bei einem Handelskonflikt Aufträge verlieren.",
+  "geldanlage": "Rohstoffwerte könnten profitieren, Autohersteller und Tech-Konzerne mit hohen Materialkosten eher leiden.",
+  "beobachten": "Ob Kanada oder China tatsächlich Gegenzölle verkünden und ab wann der 35-%-Satz gilt.",
   "wahrscheinlichkeit": "möglich",
   "seit": "2026-12-31",
-  "zuletzt": "2027-01-01"
+  "zuletzt": "2027-01-02"
  }
 ]
